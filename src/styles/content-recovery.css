@@ -30,3 +30,10 @@
   [data-case-slug="gotbit"] [data-source-node="87"] .media-placeholder{margin-inline:calc(-1 * max(12px,var(--recovery-gutter)));}
   [data-case-slug="elmento"] :is([data-source-node="110"],[data-source-node="152"],[data-source-node="161"],[data-source-node="184"],[data-source-node="194"],[data-source-node="204"],[data-source-node="215"],[data-source-node="218"]) .media-placeholder{aspect-ratio:345/259.86;}
 }
+
+/* V13 opt-in: nonzero observed case media bounds. No deliberate overflow or hidden assets. */
+[data-recovery-v13="1"] [data-case-slug="elmento"] :is([data-source-node="155"],[data-source-node="167"],[data-source-node="176"]) .media-placeholder{aspect-ratio:16/10;}
+[data-recovery-v13="1"] [data-case-slug="reso"] [data-source-node="161"] .media-placeholder{aspect-ratio:1280/980;}
+@media(min-width:768px) and (max-width:991px){
+ [data-recovery-v13="1"] [data-case-slug="elmento"] :is([data-source-node="98"],[data-source-node="110"],[data-source-node="155"],[data-source-node="167"],[data-source-node="176"]),[data-recovery-v13="1"] [data-case-slug="reso"] [data-source-node="98"]{padding-inline:2vw;}
+}

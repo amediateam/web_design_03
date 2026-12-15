@@ -1,0 +1,5 @@
+import test from "node:test";import assert from "node:assert/strict";import {advanceGroup,angularDistance,interpolate,isTap} from "../../src/features/scene/sphere-motion.ts";import {pointerGroup,identityGroup} from "../../src/features/scene/sphere-engine-math.ts";
+test("shortest arc and normalized quaternion",()=>{const q=pointerGroup(.7,-.7),neg=q.map(x=>-x);assert.ok(angularDistance(q,neg)<1e-6);const p=interpolate(identityGroup,q,.5);assert.ok(Math.abs(Math.hypot(...p)-1)<1e-12);assert.ok(Math.abs(angularDistance(identityGroup,p)-angularDistance(p,q))<1e-9);});
+test("frame interval invariant",()=>{const q=pointerGroup(1,1);let a=identityGroup,b=identityGroup;for(let i=0;i<10;i++)a=advanceGroup(a,q,10);for(let i=0;i<5;i++)b=advanceGroup(b,q,20);assert.ok(angularDistance(a,b)<1e-6);});
+test("bounded and convergent",()=>{const q=pointerGroup(1,1);let a=identityGroup;for(let i=0;i<100;i++)a=advanceGroup(a,q,16);assert.deepEqual(a,q);assert.deepEqual(advanceGroup(identityGroup,q,16,true),q);});
+test("tap vs drag",()=>{assert.equal(isTap(3,4),true);assert.equal(isTap(9,0),false);});

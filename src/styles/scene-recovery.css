@@ -7,7 +7,7 @@
 .scene-preview[data-scene-status=fallback] canvas,.scene-preview[data-scene-status=lost] canvas{visibility:hidden;}
 
 /* V12 optional neutral renderer controls. RC2 styles unchanged. */
-.scene-preview[data-sphere-engine="v12"] canvas{pointer-events:auto;touch-action:pan-y;}
+.scene-preview:is([data-sphere-engine="v12"],[data-sphere-engine="v13"]) canvas{pointer-events:auto;touch-action:pan-y;}
 .sphere-controls{z-index:2;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:4px;}
 .sphere-controls [role=group]{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:100%;pointer-events:auto;}
 .sphere-controls button{background:#fff;color:#222;border:1px solid #777;border-radius:4px;padding:5px 8px;font:inherit;min-height:32px;}
