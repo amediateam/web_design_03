@@ -5,3 +5,11 @@
 .scene-caption{position:absolute;bottom:1rem;left:1rem;right:1rem;text-align:center;font-size:max(12px,.875rem);color:var(--ink-home);}
 .header,.recovery-hero .hero{position:relative;z-index:1;}
 .scene-preview[data-scene-status=fallback] canvas,.scene-preview[data-scene-status=lost] canvas{visibility:hidden;}
+
+/* V12 optional neutral renderer controls. RC2 styles unchanged. */
+.scene-preview[data-sphere-engine="v12"] canvas{pointer-events:auto;touch-action:pan-y;}
+.sphere-controls{z-index:2;pointer-events:none;display:flex;flex-direction:column;align-items:center;gap:4px;}
+.sphere-controls [role=group]{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;max-width:100%;pointer-events:auto;}
+.sphere-controls button{background:#fff;color:#222;border:1px solid #777;border-radius:4px;padding:5px 8px;font:inherit;min-height:32px;}
+.sphere-controls button:focus-visible{outline:2px solid #222;outline-offset:2px;}
+.sphere-controls button:disabled{opacity:.55;}
