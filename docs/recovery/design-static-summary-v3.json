@@ -1,0 +1,381 @@
+{
+  "run": 49467912011,
+  "css": {
+    "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/css/relate-studio.webflow.shared.9b5058ad4.min.css",
+    "status": 200,
+    "bytes": 107911,
+    "sha256": "1a76f0340d7d372ac22254e79db3f53ed97859a650ffb0eb7a86b7b553c76254",
+    "v1_sha256": "1a76f0340d7d372ac22254e79db3f53ed97859a650ffb0eb7a86b7b553c76254",
+    "digest_match": true,
+    "analysis": {
+      "rules": 1173,
+      "declarations": 3988,
+      "parse_errors": 0,
+      "at_rules": {
+        "font-face": 3,
+        "supports": 1,
+        "media": 14,
+        "keyframes": 1
+      },
+      "media": {
+        "screen and (max-width:991px)": 4,
+        "screen and (max-width:767px)": 4,
+        "screen and (max-width:479px)": 4,
+        "(min-width:768px)": 1,
+        "screen and (min-width:1920px)": 1
+      },
+      "custom_properties": {
+        "--w-backdrop-animation": 1,
+        "--black": 1,
+        "--white": 1,
+        "--black-secondary": 1,
+        "--gray": 1
+      },
+      "fonts": [
+        {
+          "font-family": "webflow-icons",
+          "font-style": "normal",
+          "font-weight": "400",
+          "font-display": null,
+          "src_present": true
+        },
+        {
+          "font-family": "Suisse Intl",
+          "font-style": "normal",
+          "font-weight": "400",
+          "font-display": "swap",
+          "src_present": true
+        },
+        {
+          "font-family": "Nb International",
+          "font-style": "normal",
+          "font-weight": "400",
+          "font-display": "swap",
+          "src_present": true
+        }
+      ],
+      "selector_features": {
+        "attribute": 47,
+        "pseudo": 101,
+        "class": 1088,
+        "combinator": 20,
+        "id": 2
+      },
+      "layout": {
+        "block": 35,
+        "none": 68,
+        "flex": 108,
+        "grid": 7,
+        "inline-flex": 1
+      },
+      "property_count": 143,
+      "top_properties": [
+        [
+          "width",
+          410
+        ],
+        [
+          "position",
+          270
+        ],
+        [
+          "display",
+          258
+        ],
+        [
+          "z-index",
+          197
+        ],
+        [
+          "height",
+          193
+        ],
+        [
+          "transform",
+          151
+        ],
+        [
+          "align-items",
+          146
+        ],
+        [
+          "margin-left",
+          143
+        ],
+        [
+          "justify-content",
+          128
+        ],
+        [
+          "grid-row-gap",
+          105
+        ],
+        [
+          "grid-column-gap",
+          102
+        ],
+        [
+          "border-radius",
+          100
+        ],
+        [
+          "background-color",
+          95
+        ],
+        [
+          "font-size",
+          95
+        ],
+        [
+          "color",
+          79
+        ],
+        [
+          "overflow",
+          79
+        ],
+        [
+          "padding",
+          78
+        ],
+        [
+          "flex",
+          62
+        ],
+        [
+          "line-height",
+          61
+        ],
+        [
+          "margin-top",
+          53
+        ],
+        [
+          "letter-spacing",
+          48
+        ],
+        [
+          "top",
+          46
+        ],
+        [
+          "padding-left",
+          45
+        ],
+        [
+          "bottom",
+          43
+        ],
+        [
+          "flex-flow",
+          42
+        ]
+      ]
+    }
+  },
+  "pages": [
+    {
+      "url": "https://www.relate.studio/",
+      "status": 200,
+      "sha256": "90a1ad982f2aa82a8cb8bd14e1e49fde1977737ffcb0dc1b4fd7dafb49cde3c6",
+      "digest_match": true,
+      "analysis": {
+        "node_count": 1249,
+        "max_depth": 16,
+        "tags": {
+          "html": 1,
+          "head": 1,
+          "meta": 19,
+          "link": 6,
+          "title": 1,
+          "script": 26,
+          "style": 11,
+          "body": 1,
+          "div": 712,
+          "a": 48,
+          "{http://www.w3.org/2000/svg}svg": 92,
+          "{http://www.w3.org/2000/svg}path": 126,
+          "{http://www.w3.org/2000/svg}rect": 13,
+          "img": 87,
+          "h2": 1,
+          "br": 4,
+          "video": 31,
+          "source": 40,
+          "h3": 16,
+          "p": 11,
+          "noscript": 1,
+          "iframe": 1
+        },
+        "class_count": 172,
+        "landmarks": {
+          "header": 0,
+          "nav": 0,
+          "main": 0,
+          "section": 0,
+          "footer": 0,
+          "h1": 0,
+          "h2": 1,
+          "img": 87,
+          "video": 31,
+          "canvas": 0,
+          "a": 48,
+          "button": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.relate.studio/projects/elmento",
+      "status": 200,
+      "sha256": "db58046484d845db9ca7fe8522aaecd524b8a698955915d6d61095a89e7eb1c2",
+      "digest_match": true,
+      "analysis": {
+        "node_count": 349,
+        "max_depth": 11,
+        "tags": {
+          "html": 1,
+          "head": 1,
+          "meta": 12,
+          "link": 6,
+          "title": 1,
+          "script": 21,
+          "body": 1,
+          "div": 124,
+          "style": 16,
+          "a": 20,
+          "h5": 5,
+          "{http://www.w3.org/2000/svg}svg": 1,
+          "{http://www.w3.org/2000/svg}path": 1,
+          "span": 12,
+          "section": 33,
+          "p": 40,
+          "h1": 1,
+          "h3": 8,
+          "video": 6,
+          "source": 12,
+          "h4": 1,
+          "img": 21,
+          "h2": 2,
+          "br": 1,
+          "noscript": 1,
+          "iframe": 1
+        },
+        "class_count": 100,
+        "landmarks": {
+          "header": 0,
+          "nav": 0,
+          "main": 0,
+          "section": 33,
+          "footer": 0,
+          "h1": 1,
+          "h2": 2,
+          "img": 21,
+          "video": 6,
+          "canvas": 0,
+          "a": 20,
+          "button": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.relate.studio/projects/gotbit",
+      "status": 200,
+      "sha256": "36a5d4f6861a7982d583edd212f9086362dfdf0cdffa7353facb53ca459bfa07",
+      "digest_match": true,
+      "analysis": {
+        "node_count": 148,
+        "max_depth": 10,
+        "tags": {
+          "html": 1,
+          "head": 1,
+          "meta": 12,
+          "link": 6,
+          "title": 1,
+          "script": 19,
+          "body": 1,
+          "div": 44,
+          "style": 8,
+          "a": 9,
+          "h5": 5,
+          "{http://www.w3.org/2000/svg}svg": 1,
+          "{http://www.w3.org/2000/svg}path": 1,
+          "span": 4,
+          "section": 7,
+          "p": 14,
+          "h1": 1,
+          "img": 5,
+          "h4": 6,
+          "noscript": 1,
+          "iframe": 1
+        },
+        "class_count": 47,
+        "landmarks": {
+          "header": 0,
+          "nav": 0,
+          "main": 0,
+          "section": 7,
+          "footer": 0,
+          "h1": 1,
+          "h2": 0,
+          "img": 5,
+          "video": 0,
+          "canvas": 0,
+          "a": 9,
+          "button": 0
+        }
+      }
+    },
+    {
+      "url": "https://www.relate.studio/projects/reso",
+      "status": 200,
+      "sha256": "3e355aefdcae286af587fc0e2880283defbd29a656e7b0eb3eecfbc568c89a0c",
+      "digest_match": true,
+      "analysis": {
+        "node_count": 324,
+        "max_depth": 11,
+        "tags": {
+          "html": 1,
+          "head": 1,
+          "meta": 12,
+          "link": 6,
+          "title": 1,
+          "script": 21,
+          "body": 1,
+          "div": 113,
+          "style": 16,
+          "a": 20,
+          "h5": 17,
+          "{http://www.w3.org/2000/svg}svg": 1,
+          "{http://www.w3.org/2000/svg}path": 1,
+          "span": 12,
+          "section": 18,
+          "p": 50,
+          "h1": 1,
+          "h3": 8,
+          "video": 2,
+          "source": 4,
+          "h4": 6,
+          "img": 7,
+          "h2": 2,
+          "br": 1,
+          "noscript": 1,
+          "iframe": 1
+        },
+        "class_count": 85,
+        "landmarks": {
+          "header": 0,
+          "nav": 0,
+          "main": 0,
+          "section": 18,
+          "footer": 0,
+          "h1": 1,
+          "h2": 2,
+          "img": 7,
+          "video": 2,
+          "canvas": 0,
+          "a": 20,
+          "button": 0
+        }
+      }
+    }
+  ]
+}

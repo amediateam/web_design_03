@@ -14,5 +14,5 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ProjectPage({ params }: Props) {
   const project = getProject((await params).slug);
   if (!project) notFound();
-  return <section className="shell hero"><Link href="/#work">Back to projects</Link><p className="eyebrow">Route observed · content pending</p><h1>{project.name}</h1><p>This route is a placeholder. Original case content and interactions require source evidence.</p></section>;
+  return <section className="shell hero case-page"><Link href="/#work">Back to projects</Link><p className="eyebrow">Route observed · content pending</p><h1>{project.name}</h1><p>This route is a placeholder. Original case content and interactions require source evidence.</p></section>;
 }

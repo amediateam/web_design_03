@@ -1,0 +1,188 @@
+{
+  "version": "3.0",
+  "evidence": {
+    "run": 49467912011,
+    "cssSha256": "1a76f0340d7d372ac22254e79db3f53ed97859a650ffb0eb7a86b7b553c76254",
+    "profiles": 12
+  },
+  "tokens": [
+    {
+      "id": "surface.home",
+      "value": "#fff",
+      "status": "OBSERVED",
+      "target": "--surface-home"
+    },
+    {
+      "id": "surface.case",
+      "value": "#000",
+      "status": "OBSERVED",
+      "target": "--surface-case"
+    },
+    {
+      "id": "ink.case",
+      "value": "#fff",
+      "status": "OBSERVED",
+      "target": "--ink-case"
+    },
+    {
+      "id": "ink.home.content",
+      "value": "#000",
+      "status": "OBSERVED_ON_H2",
+      "target": "--ink-home",
+      "note": "Body computed white, scoped dark text for readable scaffold."
+    },
+    {
+      "id": "type.case.base",
+      "value": "16px",
+      "status": "OBSERVED",
+      "target": "--case-base"
+    },
+    {
+      "id": "type.home.desktop",
+      "value": "1.11118vw",
+      "status": "INFERRED_FROM_4_SAMPLES",
+      "target": "--home-base"
+    },
+    {
+      "id": "type.home.mobile",
+      "value": "4.26646vw",
+      "status": "INFERRED_FROM_2_SAMPLES",
+      "target": "--home-base"
+    },
+    {
+      "id": "type.body.line",
+      "value": 1.45,
+      "status": "OBSERVED_RATIO",
+      "target": "--body-leading"
+    },
+    {
+      "id": "type.body.tracking",
+      "value": "-0.03em",
+      "status": "OBSERVED_RATIO",
+      "target": "--body-tracking"
+    },
+    {
+      "id": "type.case.heading.desktop",
+      "value": "3.8rem",
+      "status": "OBSERVED_RATIO",
+      "target": "--case-heading"
+    },
+    {
+      "id": "type.case.heading.mobile",
+      "value": "1.9rem",
+      "status": "OBSERVED_RATIO",
+      "target": "--case-heading"
+    },
+    {
+      "id": "type.case.heading.line",
+      "value": 1,
+      "status": "OBSERVED_RATIO",
+      "target": "--case-heading-leading"
+    },
+    {
+      "id": "type.case.heading.tracking",
+      "value": "-0.48px",
+      "status": "OBSERVED",
+      "target": "--case-heading-tracking"
+    },
+    {
+      "id": "type.home.heading.desktop",
+      "value": "1.75rem",
+      "status": "OBSERVED_RATIO",
+      "target": "--home-heading"
+    },
+    {
+      "id": "type.home.heading.mobile",
+      "value": "1rem",
+      "status": "OBSERVED_RATIO",
+      "target": "--home-heading"
+    },
+    {
+      "id": "type.home.heading.line.desktop",
+      "value": 1.15,
+      "status": "OBSERVED_RATIO",
+      "target": "--home-heading-leading"
+    },
+    {
+      "id": "type.home.heading.line.mobile",
+      "value": 1.25,
+      "status": "OBSERVED_RATIO",
+      "target": "--home-heading-leading"
+    },
+    {
+      "id": "type.home.clock.line",
+      "value": 1,
+      "status": "OBSERVED_RATIO",
+      "target": "--clock-leading"
+    },
+    {
+      "id": "type.home.clock.tracking",
+      "value": "-0.02em",
+      "status": "OBSERVED_RATIO",
+      "target": "--clock-tracking"
+    },
+    {
+      "id": "layout.case.title.width.desktop",
+      "value": "70%",
+      "status": "OBSERVED_AT_1440",
+      "target": "--case-title-width"
+    },
+    {
+      "id": "layout.case.title.width.mobile",
+      "value": "92%",
+      "status": "OBSERVED_AT_390",
+      "target": "--case-title-width"
+    },
+    {
+      "id": "type.home.family",
+      "value": "Nb International",
+      "status": "HOLD_LICENSE",
+      "target": null
+    },
+    {
+      "id": "type.case.family",
+      "value": "Suisse Intl",
+      "status": "HOLD_LICENSE",
+      "target": null
+    },
+    {
+      "id": "type.fallback",
+      "value": "Arial, sans-serif",
+      "status": "INDEPENDENT_FALLBACK",
+      "target": "--font-recovery"
+    }
+  ],
+  "breakpoints": [
+    {
+      "value": 479,
+      "unit": "px",
+      "status": "STATIC_OBSERVED"
+    },
+    {
+      "value": 767,
+      "unit": "px",
+      "status": "STATIC_OBSERVED"
+    },
+    {
+      "value": 768,
+      "unit": "px",
+      "status": "STATIC_OBSERVED"
+    },
+    {
+      "value": 991,
+      "unit": "px",
+      "status": "STATIC_OBSERVED"
+    },
+    {
+      "value": 1920,
+      "unit": "px",
+      "status": "STATIC_OBSERVED"
+    }
+  ],
+  "limitations": [
+    "Home scaling formula inferred; only six widths measured.",
+    "Case title width extrapolation between sample widths is provisional.",
+    "No font binaries, original CSS, HTML or images included.",
+    "Home body foreground is overridden for legible placeholders; original body white on white requires section-level investigation."
+  ]
+}
