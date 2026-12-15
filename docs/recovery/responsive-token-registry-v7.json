@@ -1,0 +1,75 @@
+{
+  "run": 49471346788,
+  "status": "OBSERVED_AT_SAMPLES",
+  "tokens": [
+    {
+      "id": "home.font.mobile",
+      "range": "<=479",
+      "value": "4.26646vw",
+      "status": "INFERRED_FROM_SAMPLES"
+    },
+    {
+      "id": "home.font.other",
+      "range": ">=480",
+      "value": "min(16px, 1.11118vw)",
+      "status": "INFERRED_FROM_SAMPLES"
+    },
+    {
+      "id": "home.heading.other",
+      "value": "1.75rem / 1.15 / -0.05rem",
+      "status": "OBSERVED_RATIO"
+    },
+    {
+      "id": "home.heading.mobile",
+      "value": "1rem / 1.25 / -0.02em",
+      "status": "OBSERVED_RATIO"
+    },
+    {
+      "id": "case.font",
+      "value": "16px",
+      "status": "OBSERVED_45_PROFILES"
+    },
+    {
+      "id": "case.h1",
+      "values": [
+        {
+          "max": 479,
+          "size": "30.4px",
+          "width": "92%"
+        },
+        {
+          "min": 480,
+          "max": 767,
+          "size": "40px",
+          "width": "64.4%"
+        },
+        {
+          "min": 768,
+          "max": 991,
+          "size": "44.8px",
+          "width": "70%"
+        },
+        {
+          "min": 992,
+          "size": "60.8px",
+          "width": "70%"
+        }
+      ],
+      "status": "OBSERVED_45_PROFILES"
+    },
+    {
+      "id": "navigation.mobile",
+      "value": "<=479px",
+      "status": "OBSERVED_BOUNDARY"
+    },
+    {
+      "id": "canvas.height",
+      "value": "max(500px, 100vh)",
+      "status": "INFERRED_FROM_ORIENTATION_SAMPLES"
+    }
+  ],
+  "notes": [
+    "Original font assets not redistributed. Formula coefficients approximate measured values. Placeholder font floors retained for readability.",
+    "Do not reproduce original horizontal overflow."
+  ]
+}

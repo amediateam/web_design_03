@@ -5,7 +5,7 @@
   --ink-home: #000;
   --ink-case: #fff;
   --case-base: 16px;
-  --home-base: 1.11118vw;
+  --home-base: min(16px, 1.11118vw);
   --body-leading: 1.45;
   --body-tracking: -0.03em;
   --font-recovery: Arial, sans-serif;
@@ -14,7 +14,7 @@
   --case-heading-tracking: -0.48px;
   --home-heading: 1.75rem;
   --home-heading-leading: 1.15;
-  --home-heading-tracking: -0.8px;
+  --home-heading-tracking: -0.05rem;
   --clock-leading: 1;
   --clock-tracking: -0.02em;
   --case-title-width: 70%;
@@ -22,9 +22,12 @@
   --recovery-line: #d8d8d3;
 }
 @media (max-width: 991px) {
-  :root { --recovery-gutter: 4vw; }
+  :root { --recovery-gutter: 4vw; --case-heading: 2.8rem; }
 }
 @media (max-width: 767px) {
+  :root { --case-heading: 2.5rem; --case-title-width: 64.4%; }
+}
+@media (max-width: 479px) {
   :root {
     --home-base: 4.26646vw;
     --home-heading: 1rem;
@@ -34,4 +37,4 @@
     --case-title-width: 92%;
   }
 }
-/* Layout at 479/1920 has not been recovered beyond the original media-query presence. */
+/* V7: widths 479/480, 767/768 and 991/992 measured; values interpolated between observed points. */

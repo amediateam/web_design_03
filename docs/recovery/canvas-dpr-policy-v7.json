@@ -1,0 +1,420 @@
+{
+  "run": 49471346788,
+  "records": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1,
+      "buffer": [
+        390,
+        844
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "low-power",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1.5,
+      "buffer": [
+        585,
+        1266
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "low-power",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 2,
+      "buffer": [
+        585,
+        1266
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "low-power",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 3,
+      "buffer": [
+        585,
+        1266
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "low-power",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        479,
+        844
+      ],
+      "dpr": 3,
+      "buffer": [
+        718,
+        1266
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": false,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "low-power",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": false,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        480,
+        844
+      ],
+      "dpr": 3,
+      "buffer": [
+        960,
+        1688
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        767,
+        1024
+      ],
+      "dpr": 3,
+      "buffer": [
+        1534,
+        2048
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "dpr": 3,
+      "buffer": [
+        1536,
+        2048
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        991,
+        1024
+      ],
+      "dpr": 3,
+      "buffer": [
+        1982,
+        2048
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        992,
+        900
+      ],
+      "dpr": 3,
+      "buffer": [
+        1984,
+        1800
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "buffer": [
+        1440,
+        900
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1.5,
+      "buffer": [
+        2160,
+        1350
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 2,
+      "buffer": [
+        2880,
+        1800
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 3,
+      "buffer": [
+        2880,
+        1800
+      ],
+      "attributes": {
+        "alpha": true,
+        "antialias": true,
+        "depth": true,
+        "desynchronized": false,
+        "failIfMajorPerformanceCaveat": false,
+        "powerPreference": "default",
+        "premultipliedAlpha": true,
+        "preserveDrawingBuffer": true,
+        "stencil": true,
+        "xrCompatible": false
+      }
+    }
+  ],
+  "policy": {
+    "mobileInitialMaxWidth": 479,
+    "mobileCap": 1.5,
+    "desktopCap": 2,
+    "minimumObservedLandscapeHeight": 500,
+    "retainInitialPolicyOnResize": true,
+    "status": "OBSERVED_AT_SAMPLES"
+  },
+  "orientation": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "reduce",
+      "initial": [
+        585,
+        1266
+      ],
+      "landscape": [
+        1266,
+        750
+      ],
+      "restored": [
+        585,
+        1266
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "no-preference",
+      "initial": [
+        585,
+        1266
+      ],
+      "landscape": [
+        1266,
+        750
+      ],
+      "restored": [
+        585,
+        1266
+      ]
+    },
+    {
+      "viewport": [
+        414,
+        896
+      ],
+      "mode": "reduce",
+      "initial": [
+        621,
+        1344
+      ],
+      "landscape": [
+        1344,
+        750
+      ],
+      "restored": [
+        621,
+        1344
+      ]
+    },
+    {
+      "viewport": [
+        414,
+        896
+      ],
+      "mode": "no-preference",
+      "initial": [
+        621,
+        1344
+      ],
+      "landscape": [
+        1344,
+        750
+      ],
+      "restored": [
+        621,
+        1344
+      ]
+    }
+  ],
+  "holds": [
+    "DPR >3",
+    "orientation on real hardware",
+    "DPR changes on same document",
+    "exact original resize logic",
+    "original GPU cleanup"
+  ]
+}

@@ -1,0 +1,1832 @@
+{
+  "run": 49471346788,
+  "rows": [
+    {
+      "group": "home",
+      "route": "/",
+      "width": 320,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "13.6562px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        320,
+        844
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 375,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        375,
+        844
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        390,
+        844
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 414,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "17.662px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        414,
+        844
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 479,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "20.432px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        479,
+        844
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 52,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 480,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "5.33411px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        480,
+        844
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 91,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 767,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "8.52277px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        767,
+        1024
+      ],
+      "images": {
+        "count": 101,
+        "srcset": 1,
+        "selected": 55,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 768,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "8.53388px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        768,
+        1024
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 56,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 991,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "11.0115px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        991,
+        1024
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 91,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 992,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "11.0226px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        992,
+        900
+      ],
+      "images": {
+        "count": 101,
+        "srcset": 1,
+        "selected": 55,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "11.3781px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1024,
+        900
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 56,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 1280,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "14.2224px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1280,
+        900
+      ],
+      "images": {
+        "count": 101,
+        "srcset": 1,
+        "selected": 54,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1440,
+        900
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 48,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 1920,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1920,
+        900
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 52,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "home",
+      "route": "/",
+      "width": 2560,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        2560,
+        900
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 54,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 320,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 294.41,
+      "mobileVisible": false,
+      "overflow": 24,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 375,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 345,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 6,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 358.81,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 6,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 414,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 380.91,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 6,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 479,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 440.69,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 6,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 480,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "40px",
+      "headingWidth": 309.13,
+      "mobileVisible": false,
+      "overflow": 67,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 6,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 767,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "40px",
+      "headingWidth": 493.95,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 6,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 768,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "44.8px",
+      "headingWidth": 537.63,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 991,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "44.8px",
+      "headingWidth": 693.72,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 992,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 694.41,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 716.81,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 1280,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 896,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1008,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 1920,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1344,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "elmento",
+      "route": "/projects/elmento",
+      "width": 2560,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1792,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 21,
+        "srcset": 14,
+        "selected": 5,
+        "lazy": 21
+      },
+      "video": 6
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 320,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 294.41,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 375,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 345,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 358.81,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 414,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 380.91,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 479,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 440.69,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 480,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "40px",
+      "headingWidth": 309.13,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 767,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "40px",
+      "headingWidth": 493.95,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 768,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "44.8px",
+      "headingWidth": 537.63,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 991,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "44.8px",
+      "headingWidth": 693.72,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 992,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 694.41,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 716.81,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 1280,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 896,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1008,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 1920,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1344,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "gotbit",
+      "route": "/projects/gotbit",
+      "width": 2560,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1792,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 5,
+        "srcset": 5,
+        "selected": 5,
+        "lazy": 5
+      },
+      "video": 0
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 320,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 294.41,
+      "mobileVisible": false,
+      "overflow": 24,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 375,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 345,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 1,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 358.81,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 1,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 414,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 380.91,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 2,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 479,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "30.4px",
+      "headingWidth": 440.69,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 2,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 480,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "40px",
+      "headingWidth": 309.13,
+      "mobileVisible": false,
+      "overflow": 67,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 767,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "40px",
+      "headingWidth": 493.95,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 768,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "44.8px",
+      "headingWidth": 537.63,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 991,
+      "height": 1024,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "44.8px",
+      "headingWidth": 693.72,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 992,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 694.41,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 1024,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 716.81,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 1280,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 896,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 1,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1008,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 1,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 1920,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1344,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 1,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "reso",
+      "route": "/projects/reso",
+      "width": 2560,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 1,
+      "root": "16px",
+      "heading": "60.8px",
+      "headingWidth": 1792,
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": null,
+      "images": {
+        "count": 7,
+        "srcset": 3,
+        "selected": 0,
+        "lazy": 7
+      },
+      "video": 2
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        390,
+        844
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 1.5,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        585,
+        1266
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        585,
+        1266
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        585,
+        1266
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 479,
+      "height": 844,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "20.432px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        718,
+        1266
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 480,
+      "height": 844,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "5.33411px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        960,
+        1688
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 91,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 767,
+      "height": 1024,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "8.52277px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1534,
+        2048
+      ],
+      "images": {
+        "count": 101,
+        "srcset": 1,
+        "selected": 54,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 768,
+      "height": 1024,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "8.53388px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1536,
+        2048
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 55,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 991,
+      "height": 1024,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "11.0115px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1982,
+        2048
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 55,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 992,
+      "height": 900,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "11.0226px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1984,
+        1800
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        1440,
+        900
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 49,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 1.5,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        2160,
+        1350
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 51,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 2,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        2880,
+        1800
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 51,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "dpr",
+      "route": "/",
+      "width": 1440,
+      "height": 900,
+      "dpr": 3,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16px",
+      "mobileVisible": false,
+      "overflow": 0,
+      "canvas": [
+        2880,
+        1800
+      ],
+      "images": {
+        "count": 102,
+        "srcset": 1,
+        "selected": 51,
+        "lazy": 100
+      },
+      "video": 31
+    },
+    {
+      "group": "touch",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        585,
+        1266
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "touch",
+      "route": "/",
+      "width": 390,
+      "height": 844,
+      "dpr": 2,
+      "mode": "no-preference",
+      "http": 200,
+      "errors": 0,
+      "root": "16.6392px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        585,
+        1266
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "touch",
+      "route": "/",
+      "width": 414,
+      "height": 896,
+      "dpr": 2,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "root": "17.662px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        621,
+        1344
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    },
+    {
+      "group": "touch",
+      "route": "/",
+      "width": 414,
+      "height": 896,
+      "dpr": 2,
+      "mode": "no-preference",
+      "http": 200,
+      "errors": 0,
+      "root": "17.662px",
+      "mobileVisible": true,
+      "overflow": 0,
+      "canvas": [
+        621,
+        1344
+      ],
+      "images": {
+        "count": 115,
+        "srcset": 1,
+        "selected": 53,
+        "lazy": 113
+      },
+      "video": 31
+    }
+  ]
+}

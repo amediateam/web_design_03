@@ -1,7 +1,7 @@
 // Confirmed static camera/segment parameters. Plane dimensions and placement are independent placeholders.
 export const cameraParameters = { fov: 60, near: 1, far: 2000 } as const;
 export const planeSegments = { x: 8, y: 6 } as const;
-// Cap values are inferred from four observed profiles, not the full original DPR formula.
+// V7: caps and initial 479/480 boundary observed at DPR 1–3; higher DPR remains untested.
 export function scenePolicy(width: number, dpr: number) {
   const mobile = width <= 479;
   return { mobile, ratio: Math.min(Math.max(1, dpr || 1), mobile ? 1.5 : 2), attributes: {

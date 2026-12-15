@@ -27,7 +27,7 @@ def main():
                 if touch:
                     button=page.locator(".mobile-nav-toggle");r["navigation"]={"button_count":button.count(),"status":"HOLD"}
                     if button.count() and button.is_visible():
-                        button.tap();expect(button).to_have_attribute("aria-expanded","true");button.press("Escape");expect(button).to_have_attribute("aria-expanded","false")
+                        button.tap();expect(button).to_have_attribute("aria-expanded","true");expect(page.locator(".mobile-navigation")).to_be_visible();page.keyboard.press("Escape");expect(button).to_have_attribute("aria-expanded","false");expect(button).to_be_focused()
                         r["navigation"]["status"]="PASS"
                     page.set_viewport_size({"width":h,"height":w});page.wait_for_timeout(400);r["landscape"]=page.evaluate(READ)
                     page.set_viewport_size({"width":w,"height":h});page.wait_for_timeout(400);r["portraitRestored"]=page.evaluate(READ)
@@ -48,13 +48,25 @@ def main():
         def check(n,ok):checks.append({"profile":str(key),"name":n,"pass":bool(ok)})
         check("http",r.get("http")==200);check("no errors",r.get("pageErrors")==0);check("one main",i.get("main")==1);check("horizontal overflow",i.get("scrollWidth",1e9)<=i.get("width",0)+1)
         if r["route"]=="/":check("canvas buffer present",bool(i.get("canvas") and i["canvas"]["buffer"][0]>0))
-        if touch:
+        if r["touch"]:
+            check("accessible menu open and Escape",r.get("navigation",{}).get("status")=="PASS")
             for phase in ["landscape","portraitRestored"]:
                 v=r.get(phase,{});check(phase+" overflow",v.get("scrollWidth",1e9)<=v.get("width",0)+1)
             for k in ["Buffer","Texture","Program","Shader"]:
                 c=r.get("cleanup",{});check("cleanup "+k,c.get("create"+k,0)>0 and c.get("create"+k)==c.get("delete"+k))
         o=bykey.get(key,{}).get("initial",{})
         if o and i:
+            if r["route"]=="/":
+                expected=o.get("mobileVisible");actual=bool(i.get("mobileButton") and i["mobileButton"]["display"]!="none")
+                differences.append({"profile":str(key),"target":"navigation","property":"mobileVisible","actual":actual,"expected":expected,"match":actual==expected})
+                check("mobile breakpoint",actual==expected)
+            else:
+                a=i["heading"]["rect"][2];b=o["heading"]["rect"][2]
+                differences.append({"profile":str(key),"target":"heading","property":"width","actual":a,"expected":b,"match":abs(a-b)<1})
+            if r["touch"]:
+                for phase in ["landscape","portraitRestored"]:
+                    a=r.get(phase,{}).get("canvas",{}).get("buffer");b=bykey[key].get(phase,{}).get("canvas",{}).get("buffer")
+                    differences.append({"profile":str(key),"target":phase,"property":"buffer","actual":a,"expected":b,"match":a==b});check(phase+" buffer",a==b)
             for target in ["root","body","heading","clock"]:
                 if i.get(target) and o.get(target):
                     for prop in ["fontSize","lineHeight","letterSpacing"]:

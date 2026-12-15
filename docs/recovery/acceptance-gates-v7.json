@@ -1,0 +1,33 @@
+{
+  "base": "1537f0d77e860067efcffcf1c8abdaf8aa8c0862",
+  "original": {
+    "run": 49471346788,
+    "profiles": 78,
+    "status": "PASS_ACQUISITION"
+  },
+  "v6": {
+    "run": 49470791975,
+    "checks": 84,
+    "status": "PASS"
+  },
+  "local": {
+    "status": "PENDING",
+    "workflow": "Recovery V7 local responsive audit"
+  },
+  "holds": [
+    "full responsive layout parity",
+    "asset rights and content",
+    "original menu close and timing",
+    "touch swipe outcome",
+    "sphere interactions",
+    "font parity",
+    "physical-device validation",
+    "original GPU disposal",
+    "visual parity"
+  ],
+  "independentPolicies": [
+    "No intentional horizontal overflow",
+    "accessible native dialog with close/Escape/focus",
+    "neutral renderer; no original media"
+  ]
+}

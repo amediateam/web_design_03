@@ -1,0 +1,11 @@
+/* V7: original mobile menu opens at <=479px; accessible modal and close controls are independent. */
+.mobile-nav-toggle{display:none;}
+.mobile-navigation{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:1.25rem;border:0;background:var(--surface-home);color:var(--ink-home);overflow:auto;}
+.mobile-navigation:not([open]){display:none;}
+.mobile-navigation[open]{display:flex;flex-direction:column;gap:1rem;}
+.mobile-navigation::backdrop{background:var(--surface-home);}
+.mobile-navigation nav{display:flex;flex-direction:column;gap:1rem;}
+.mobile-nav-close,.mobile-nav-toggle{min-width:44px;min-height:44px;padding:8px 12px;border:1px solid currentColor;background:transparent;color:inherit;font-size:14px;}
+.mobile-nav-close{align-self:flex-end;}
+.mobile-navigation a{display:block;padding:8px 0;min-height:44px;}
+@media(max-width:479px){.header .desktop-navigation{display:none;}.mobile-nav-toggle{display:inline-flex;align-items:center;justify-content:center;}}

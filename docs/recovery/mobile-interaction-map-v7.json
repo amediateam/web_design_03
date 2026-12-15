@@ -1,0 +1,120 @@
+{
+  "run": 49471346788,
+  "profiles": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "reduce",
+      "menuStatus": "OBSERVED",
+      "before": [
+        0,
+        1097.2,
+        390,
+        844
+      ],
+      "after": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "second": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "gesture": "DISPATCHED"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "no-preference",
+      "menuStatus": "OBSERVED",
+      "before": [
+        0,
+        1097.2,
+        390,
+        844
+      ],
+      "after": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "second": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "gesture": "DISPATCHED"
+    },
+    {
+      "viewport": [
+        414,
+        896
+      ],
+      "mode": "reduce",
+      "menuStatus": "OBSERVED",
+      "before": [
+        0,
+        1164.8,
+        414,
+        896
+      ],
+      "after": [
+        0,
+        0,
+        414,
+        896
+      ],
+      "second": [
+        0,
+        0,
+        414,
+        896
+      ],
+      "gesture": "DISPATCHED"
+    },
+    {
+      "viewport": [
+        414,
+        896
+      ],
+      "mode": "no-preference",
+      "menuStatus": "OBSERVED",
+      "before": [
+        0,
+        1164.8,
+        414,
+        896
+      ],
+      "after": [
+        0,
+        0,
+        414,
+        896
+      ],
+      "second": [
+        0,
+        0,
+        414,
+        896
+      ],
+      "gesture": "DISPATCHED"
+    }
+  ],
+  "status": {
+    "opening": "OBSERVED_4_OF_4",
+    "closing": "HOLD",
+    "gestureOutcome": "HOLD",
+    "localCloseEscapeFocus": "INDEPENDENT_ACCESSIBILITY",
+    "originalMotionTiming": "HOLD"
+  }
+}

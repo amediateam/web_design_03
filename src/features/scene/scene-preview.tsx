@@ -10,9 +10,11 @@ export function ScenePreview(){
   useEffect(()=>{
     const canvas=ref.current;if(!canvas)return;
     let renderer:ReturnType<typeof makeNeutralRenderer>=null,frame=0,active=true,lost=false,failed=false;
+    // V7: the original context retained its initial DPR and attributes through portrait/landscape resize.
+    let initialPolicy:ReturnType<typeof scenePolicy>|null=null;
     const draw=()=>{frame=0;if(!active||lost||failed)return;
       const rect=canvas.getBoundingClientRect();if(rect.width<1||rect.height<1)return;
-      const policy=scenePolicy(rect.width,window.devicePixelRatio);
+      const policy=initialPolicy??=scenePolicy(rect.width,window.devicePixelRatio);
       try{renderer??=makeNeutralRenderer(canvas,policy.attributes);if(!renderer){failed=true;setStatus("fallback");return;}renderer.draw(rect.width,rect.height,policy.ratio);setStatus("ready");}
       catch{renderer?.dispose();renderer=null;failed=true;setStatus("fallback");}
     };
