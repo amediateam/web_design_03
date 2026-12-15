@@ -34,7 +34,8 @@
     {
       "id": "GAP-07",
       "description": "LCP budget four routes",
-      "status": "FAIL_BASELINE"
+      "status": "FAIL_RC1_ALL_ROUTES",
+      "details": "InlineCss isolated experiment rejected; no repeatable gain."
     },
     {
       "id": "GAP-08",
@@ -45,6 +46,12 @@
       "id": "GAP-09",
       "description": "Public SEO and deployment authorization",
       "status": "HOLD"
+    },
+    {
+      "id": "GAP-10",
+      "description": "Final cumulative regression of header-hardened code",
+      "status": "IN_PROGRESS",
+      "run": 49476266697
     }
   ]
 }

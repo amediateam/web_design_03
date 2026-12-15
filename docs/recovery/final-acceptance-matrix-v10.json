@@ -1,7 +1,7 @@
 {
   "release": "RC1-preview",
   "base": "1c85f15844fad69e8ce485d5ca758307e8a2be1c",
-  "status": "PARTIAL_ACCEPTANCE",
+  "status": "LOCAL_PREVIEW_PARTIAL_ACCEPTANCE",
   "verified": [
     {
       "gate": "V9 controlled variants",
@@ -30,13 +30,40 @@
       "gate": "V9 combined application CI",
       "commit": "9ef6259fbbbfb236aa9875b0068ce8946f00a16b",
       "status": "PASS_11_WORKFLOWS"
+    },
+    {
+      "gate": "V10 hardened release",
+      "run": 49475705061,
+      "status": "PASS_9_JOBS"
+    },
+    {
+      "gate": "Security and preview SEO",
+      "status": "PASS_78_OF_78"
+    },
+    {
+      "gate": "Lighthouse and accessibility",
+      "status": "PASS_ACQUISITION_20_RUNS_A11Y_100"
+    },
+    {
+      "gate": "Full page visual acquisition",
+      "status": "PASS_8_PAIRS_PARITY_HOLD"
+    },
+    {
+      "gate": "LCP isolated experiment",
+      "run": 49475885285,
+      "status": "REJECTED_FOR_PRODUCTION_20_RUNS"
+    },
+    {
+      "gate": "CLS and TBT budgets",
+      "status": "PASS_ALL_ROUTES"
+    },
+    {
+      "gate": "LCP budget",
+      "status": "FAIL_ALL_ROUTES"
     }
   ],
   "pending": [
-    "V10 LCP chain and 20 measurements",
-    "V10 visual paired audit",
-    "V10 security and preview SEO",
-    "Final source manifest verification"
+    "Cumulative RC regression 49476266697"
   ],
   "holds": [
     {
@@ -84,5 +111,6 @@
       "description": "Public SEO and deployment authorization",
       "status": "HOLD"
     }
-  ]
+  ],
+  "auditedCodeCommit": "03ffa3220af362943fc137936882b7205278f91d"
 }

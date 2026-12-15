@@ -954,5 +954,11 @@
   "absent": [],
   "mainAtVerification": "475c724a9616976eac9a3bad201dad34b3aa3154",
   "scope": "Manifest pins exact header-hardened audited code. Subsequent report-only commits do not redefine audited code.",
-  "status": "CODE_IDENTIFIED_ACCEPTANCE_IN_PROGRESS"
+  "status": "PINNED_LOCAL_PREVIEW_PARTIAL_ACCEPTANCE",
+  "evidence": {
+    "releaseRun": 49475705061,
+    "experimentalRun": 49475885285,
+    "cumulativeRun": 49476266697,
+    "cumulativeStatus": "IN_PROGRESS"
+  }
 }

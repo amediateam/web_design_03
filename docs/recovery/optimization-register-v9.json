@@ -18,11 +18,109 @@
     },
     {
       "id": "OPT-V9-03",
-      "status": "HOLD_LCP_CHAIN"
+      "status": "LCP_BUDGET_FAIL_CHAIN_ANALYZED"
     },
     {
       "id": "OPT-V9-04",
       "status": "HOLD_CAUSAL_ATTRIBUTION"
+    },
+    {
+      "id": "OPT-V10-01",
+      "status": "REJECTED_FOR_PRODUCTION",
+      "run": 49475885285,
+      "reason": "No stable LCP improvement, all routes remain above 2500ms; experimental Next feature; config not changed",
+      "routes": [
+        {
+          "route": "/",
+          "baselineLcpMs": 2594.9664000000002,
+          "experimentalLcpMs": 2698.6760999999997,
+          "deltaPct": 3.9965719787354193,
+          "baselineTbtMs": 48.00000000000023,
+          "baselineCls": 0.0032201182738244814,
+          "baselineAccessibility": 1,
+          "baselineTransferBytes": 308489,
+          "experimentalTransferBytes": 311154,
+          "experimentalRenderBlockingCount": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lcpBudget": "FAIL",
+          "clsBudget": "PASS",
+          "tbtBudget": "PASS"
+        },
+        {
+          "route": "/projects/elmento",
+          "baselineLcpMs": 2608.3941999999997,
+          "experimentalLcpMs": 2538.8939,
+          "deltaPct": -2.664486065794802,
+          "baselineTbtMs": 52,
+          "baselineCls": 0,
+          "baselineAccessibility": 1,
+          "baselineTransferBytes": 310453,
+          "experimentalTransferBytes": 313112,
+          "experimentalRenderBlockingCount": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lcpBudget": "FAIL",
+          "clsBudget": "PASS",
+          "tbtBudget": "PASS"
+        },
+        {
+          "route": "/projects/gotbit",
+          "baselineLcpMs": 2595.7057999999993,
+          "experimentalLcpMs": 2804.1297000000004,
+          "deltaPct": 8.029565600231003,
+          "baselineTbtMs": 58,
+          "baselineCls": 0,
+          "baselineAccessibility": 1,
+          "baselineTransferBytes": 309529,
+          "experimentalTransferBytes": 312057,
+          "experimentalRenderBlockingCount": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lcpBudget": "FAIL",
+          "clsBudget": "PASS",
+          "tbtBudget": "PASS"
+        },
+        {
+          "route": "/projects/reso",
+          "baselineLcpMs": 2626.1894,
+          "experimentalLcpMs": 2517.1189000000004,
+          "deltaPct": -4.153184838839108,
+          "baselineTbtMs": 53,
+          "baselineCls": 0,
+          "baselineAccessibility": 1,
+          "baselineTransferBytes": 309959,
+          "experimentalTransferBytes": 312511,
+          "experimentalRenderBlockingCount": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "lcpBudget": "FAIL",
+          "clsBudget": "PASS",
+          "tbtBudget": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "SEC-V10-01",
+      "status": "ACCEPTED",
+      "run": 49475705061,
+      "reason": "Missing headers corrected, 20 repeated checks PASS"
     }
   ],
   "design": "baseline, aria-only, draw-only, combined; five Lighthouse runs and ten startup/resize checks per variant plus scene/motion regressions; independent runners; no claim until actual results"
