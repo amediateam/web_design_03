@@ -1,0 +1,65 @@
+name: Recovery V9 controlled candidate
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/opt_v9.py','.github/workflows/recovery-opt-v9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  candidate:
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [baseline,aria-only,draw-only,combined]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Select isolated variant
+        shell: bash
+        run: |
+          set -euo pipefail
+          baseline=c373b7e554af0e3cd6466331ae479959a3990854
+          case "${{ matrix.variant }}" in
+            baseline) git restore --source="$baseline" -- src/features/motion/testimonial-tabs.tsx src/features/scene/scene-preview.tsx ;;
+            aria-only) git restore --source="$baseline" -- src/features/scene/scene-preview.tsx ;;
+            draw-only) git restore --source="$baseline" -- src/features/motion/testimonial-tabs.tsx ;;
+          esac
+      - run: npm ci
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: npm install --prefix /tmp/v9-lighthouse lighthouse@12.6.0
+      - name: Five-run Lighthouse and ten startup/resize profiles
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v9-opt.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          export LIGHTHOUSE_CLI=/tmp/v9-lighthouse/node_modules/lighthouse/cli/index.js
+          python scripts/recovery/perf_v9.py home
+          python scripts/recovery/opt_v9.py
+          python scripts/recovery/scene_compare.py
+          python scripts/recovery/motion_compare.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v9-opt-${{ matrix.variant }}
+          path: recovery-output/*.json
+          if-no-files-found: warn
