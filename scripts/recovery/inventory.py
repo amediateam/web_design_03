@@ -110,8 +110,9 @@ def main():
             meta["inline_signatures"]=[k for k,v in SIGNATURES.items() if any(re.search(v,t,re.I) for t in p.inline)]
         report["pages"].append(meta)
     def check_map(parent,target,method):
-        if target in seen_maps or len(seen_maps)>=MAX_MAPS: return
-        seen_maps.add(target)
+        key = (parent, target) if target.startswith("data:") else normalized(parent,target)
+        if key in seen_maps or len(seen_maps)>=MAX_MAPS: return
+        seen_maps.add(key)
         if target.startswith("data:"):
             try:
                 header,data=target.split(",",1)
@@ -130,6 +131,12 @@ def main():
         if meta["status"]==200 and "html" not in meta.get("type",""):
             txt=body.decode("utf-8","replace");base=meta["final_url"]
             meta["signatures"]=[k for k,v in SIGNATURES.items() if re.search(v,txt,re.I)]
+            if "webpack" in meta["signatures"]:
+                meta["webpack_factory_id_candidates"]=sorted(set(re.findall(r"(?:[{,])\s*(\d+)\s*:\s*(?:function\s*\(|\([^)]{0,100}\)\s*=>|[A-Za-z_$][\w$]*\s*=>)",txt)),key=int)
+            if "gsap" in meta["signatures"] and ("animations-footer" in base or urllib.parse.urlsplit(base).hostname in SITE):
+                meta["named_function_candidates"]=sorted(set(re.findall(r"\bfunction\s+([A-Za-z_$][\w$]*)\s*\(",txt)))[:300]
+                meta["gsap_calls"]={name:len(re.findall(r"\bgsap\."+name+r"\s*\(",txt)) for name in ("to","from","fromTo","timeline","set","registerPlugin","matchMedia")}
+                meta["dom_selector_candidates"]=sorted(set(re.findall(r"""(?:querySelectorAll|querySelector|closest)\(\s*["']([^"'\r\n]{1,160})["']""",txt)))[:300]
             for x in refs(base,txt):
                 assets.append(x);report["edges"].append({"from":url,"to":x,"kind":"candidate_import"})
             for target in MAP.findall(txt): check_map(base,target,"comment")

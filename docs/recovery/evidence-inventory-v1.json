@@ -1,0 +1,504 @@
+{
+  "pages": [
+    {
+      "url": "https://www.relate.studio/",
+      "final_url": "https://www.relate.studio/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "source_map": null,
+      "bytes": 180232,
+      "sha256": "90a1ad982f2aa82a8cb8bd14e1e49fde1977737ffcb0dc1b4fd7dafb49cde3c6",
+      "markers": {
+        "data-wf-domain": "www.relate.studio",
+        "data-wf-page": "6a158acba7b9ca1707e7eb11",
+        "data-wf-site": "64f5d4cc10cb604f0982d896"
+      },
+      "inline_scripts": 26,
+      "inline_signatures": [
+        "webflow",
+        "gsap"
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/elmento",
+      "final_url": "https://www.relate.studio/projects/elmento",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "source_map": null,
+      "bytes": 69701,
+      "sha256": "db58046484d845db9ca7fe8522aaecd524b8a698955915d6d61095a89e7eb1c2",
+      "markers": {
+        "data-wf-domain": "www.relate.studio",
+        "data-wf-page": "652540ca385eda1e661989c6",
+        "data-wf-site": "64f5d4cc10cb604f0982d896"
+      },
+      "inline_scripts": 21,
+      "inline_signatures": [
+        "webflow",
+        "gsap",
+        "lenis"
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/gotbit",
+      "final_url": "https://www.relate.studio/projects/gotbit",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "source_map": null,
+      "bytes": 24305,
+      "sha256": "36a5d4f6861a7982d583edd212f9086362dfdf0cdffa7353facb53ca459bfa07",
+      "markers": {
+        "data-wf-domain": "www.relate.studio",
+        "data-wf-page": "65031d3dccab9111a64648a4",
+        "data-wf-site": "64f5d4cc10cb604f0982d896"
+      },
+      "inline_scripts": 19,
+      "inline_signatures": [
+        "webflow",
+        "gsap",
+        "lenis"
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/reso",
+      "final_url": "https://www.relate.studio/projects/reso",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "source_map": null,
+      "bytes": 53931,
+      "sha256": "3e355aefdcae286af587fc0e2880283defbd29a656e7b0eb3eecfbc568c89a0c",
+      "markers": {
+        "data-wf-domain": "www.relate.studio",
+        "data-wf-page": "650319aeac3a210133fc3027",
+        "data-wf-site": "64f5d4cc10cb604f0982d896"
+      },
+      "inline_scripts": 21,
+      "inline_signatures": [
+        "webflow",
+        "gsap",
+        "lenis"
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/old-home",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://www.relate.studio/highlights",
+      "final_url": "https://uploads-ssl.webflow.com/64f5d4cc10cb604f0982d896/656368e5c5581e37fe36f895_Relate_Highlights.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "source_map": null,
+      "bytes": 4645659,
+      "sha256": "ac189e923e369cc1089b3af727067ca4290144c2395383889bf290f1d24c8705"
+    },
+    {
+      "url": "https://www.relate.studio/web3",
+      "final_url": "https://uploads-ssl.webflow.com/64f5d4cc10cb604f0982d896/653f7e93a9b18db2fa86a129_Relate%20Web3.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "source_map": null,
+      "bytes": 3640674,
+      "sha256": "6ba08701e2efe2edff61eccdbb215fbac18900d636f4a5506e2e2e1122e5016d"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/css/relate-studio.webflow.shared.9b5058ad4.min.css",
+      "final_url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/css/relate-studio.webflow.shared.9b5058ad4.min.css",
+      "status": 200,
+      "type": "text/css",
+      "source_map": null,
+      "bytes": 107911,
+      "sha256": "1a76f0340d7d372ac22254e79db3f53ed97859a650ffb0eb7a86b7b553c76254",
+      "signatures": [
+        "webflow"
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/xa5e8du3i6ydNjRmNWQ0Y2MxMGNiNjA0ZjA5ODJkODk2/31wojkxzQXWQSmtpITNH2AZfDTw",
+      "final_url": "https://www.relate.studio/xa5e8du3i6ydNjRmNWQ0Y2MxMGNiNjA0ZjA5ODJkODk2/31wojkxzQXWQSmtpITNH2AZfDTw",
+      "status": 200,
+      "type": "application/javascript; charset=UTF-8",
+      "source_map": null,
+      "bytes": 583068,
+      "sha256": "e9f596f8e582e9b0dd54cebc180ae1510f37f7c290d0f930668f403745689636",
+      "signatures": [
+        "jquery"
+      ]
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=64f5d4cc10cb604f0982d896",
+      "final_url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=64f5d4cc10cb604f0982d896",
+      "status": 200,
+      "type": "application/javascript",
+      "source_map": null,
+      "bytes": 89476,
+      "sha256": "f7f6a5894f1d19ddad6fa392b2ece2c5e578cbf7da4ea805b6885eb6985b6e3d",
+      "signatures": [
+        "jquery"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.36b8fb49256177c8.js",
+      "final_url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.36b8fb49256177c8.js",
+      "status": 200,
+      "type": "text/javascript",
+      "source_map": null,
+      "bytes": 41429,
+      "sha256": "8b7d0de9f3df9103d70ed000c17b348240623ac4e4053d56fa0d5cfd8d74d79d",
+      "signatures": [
+        "webpack"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.1f3d7ce60a582a1f.js",
+      "final_url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.1f3d7ce60a582a1f.js",
+      "status": 200,
+      "type": "text/javascript",
+      "source_map": null,
+      "bytes": 247754,
+      "sha256": "6512ee2f6a2bdaa9e2d1b13b0ceacebd69dc810a6ae1d47cdb5ccfb94d61cd86",
+      "signatures": [
+        "webflow",
+        "webpack",
+        "jquery"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.397c4c34.cac5e6a6a2ee548d.js",
+      "final_url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.397c4c34.cac5e6a6a2ee548d.js",
+      "status": 200,
+      "type": "text/javascript",
+      "source_map": null,
+      "bytes": 1829,
+      "sha256": "d644fef17f718bbee9bddc174463f3e8b1ec491aa67940687d0a08478f3d14c5",
+      "signatures": [
+        "webpack"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "final_url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "status": 200,
+      "type": "text/javascript",
+      "source_map": null,
+      "bytes": 72927,
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "signatures": [
+        "gsap"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "final_url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "status": 200,
+      "type": "text/javascript",
+      "source_map": null,
+      "bytes": 44575,
+      "sha256": "b0b14d67b55b0c43c756ac0b106cfcb09d0879945f6ead64451065b0672916a2",
+      "signatures": [
+        "gsap"
+      ]
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/InertiaPlugin.min.js",
+      "final_url": "https://cdn.prod.website-files.com/gsap/3.15.0/InertiaPlugin.min.js",
+      "status": 200,
+      "type": "text/javascript",
+      "source_map": null,
+      "bytes": 7335,
+      "sha256": "5ddbc518fe02e79d66713b8af6fab0b91ee5eb58ef3beaf589b70fdfb824733f",
+      "signatures": [
+        "gsap"
+      ]
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-CY4EH15GBF",
+      "status": "outside_scope"
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+      "final_url": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "source_map": null,
+      "bytes": 603445,
+      "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2",
+      "signatures": []
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+      "final_url": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "source_map": null,
+      "bytes": 143706,
+      "sha256": "f645b12f27c4e9c1210d5725cfa894b86464372e7b1becbe47126a5fe82f9ade",
+      "signatures": []
+    },
+    {
+      "url": "https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js",
+      "final_url": "https://unpkg.com/imagesloaded@5.0.0/imagesloaded.pkgd.min.js",
+      "status": 200,
+      "type": "text/javascript; charset=utf-8",
+      "source_map": null,
+      "bytes": 5485,
+      "sha256": "86dacb15f649eafe6e74e1bede434b20d20a87682fa0aab01211d87d34cc2027",
+      "signatures": [
+        "jquery"
+      ]
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/timothydesign/script/split-type.js",
+      "final_url": "https://cdn.jsdelivr.net/gh/timothydesign/script/split-type.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "source_map": null,
+      "bytes": 11804,
+      "sha256": "ecfd66df988864187fa585552870a88673e1b711b0800f90ee0506b7af501bcd",
+      "signatures": []
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/6ae9e62a0b5c3d0bee5882e2_animations-footer.txt",
+      "final_url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/6ae9e62a0b5c3d0bee5882e2_animations-footer.txt",
+      "status": 200,
+      "type": "text/plain",
+      "source_map": null,
+      "bytes": 120042,
+      "sha256": "eebcbb9f4b967fb9b5e2b6022b842d619bef5440d11c56c00993e844e6a8f258",
+      "signatures": [
+        "gsap"
+      ]
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js",
+      "final_url": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "source_map": null,
+      "bytes": 12719,
+      "sha256": "0ef869066c4bbe6153c34c5ba7308c826b4fa2f12796cc02bef6e9aa7ee26cf8",
+      "signatures": [
+        "lenis"
+      ]
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js",
+      "final_url": "https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js",
+      "status": 200,
+      "type": "application/javascript; charset=utf-8",
+      "source_map": null,
+      "bytes": 5417,
+      "sha256": "fee31474403c6f8d140b83d8db9d3eb855c48aea51a41bf273d1f61367c730fb",
+      "signatures": []
+    },
+    {
+      "url": "https://www.relate.studio/analytics.js",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "url": "https://www.relate.studio/gtm.js",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    }
+  ],
+  "maps": [
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/css/relate-studio.webflow.shared.9b5058ad4.min.css.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/css/relate-studio.webflow.shared.9b5058ad4.min.css",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js.map?site=64f5d4cc10cb604f0982d896",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=64f5d4cc10cb604f0982d896",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.36b8fb49256177c8.js.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.36b8fb49256177c8.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.1f3d7ce60a582a1f.js.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.schunk.1f3d7ce60a582a1f.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.397c4c34.cac5e6a6a2ee548d.js.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/js/webflow.397c4c34.cac5e6a6a2ee548d.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.prod.website-files.com/gsap/3.15.0/InertiaPlugin.min.js.map",
+      "status": 403,
+      "type": "application/xml",
+      "parent": "https://cdn.prod.website-files.com/gsap/3.15.0/InertiaPlugin.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js.map",
+      "status": 404,
+      "type": "text/plain;charset=UTF-8",
+      "parent": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js.map",
+      "final_url": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js.map",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "source_map": null,
+      "bytes": 540665,
+      "sha256": "0d8892152abf1b21fc703dc1e27adfa76e2a561859f969dc82756424216cc1bc",
+      "parent": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+      "method": "comment",
+      "summary": {
+        "valid": true,
+        "source_count": 102,
+        "embedded_content_count": 102,
+        "indexed_sections": 0
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js.map",
+      "final_url": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js.map",
+      "status": 200,
+      "type": "application/json; charset=utf-8",
+      "source_map": null,
+      "bytes": 540665,
+      "sha256": "0d8892152abf1b21fc703dc1e27adfa76e2a561859f969dc82756424216cc1bc",
+      "parent": "https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": true,
+        "source_count": 102,
+        "embedded_content_count": 102,
+        "indexed_sections": 0
+      }
+    },
+    {
+      "url": "https://unpkg.com/imagesloaded@5.0.0/imagesloaded.pkgd.min.js.map",
+      "status": 404,
+      "type": "text/plain;charset=UTF-8",
+      "parent": "https://unpkg.com/imagesloaded@5.0.0/imagesloaded.pkgd.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/timothydesign/script/split-type.js.map",
+      "status": 404,
+      "type": "text/plain; charset=utf-8",
+      "parent": "https://cdn.jsdelivr.net/gh/timothydesign/script/split-type.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js.map",
+      "status": 404,
+      "type": "text/plain; charset=utf-8",
+      "parent": "https://cdn.jsdelivr.net/gh/studio-freight/lenis@1/bundled/lenis.min.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js.map",
+      "status": 404,
+      "type": "text/plain; charset=utf-8",
+      "parent": "https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js",
+      "method": "comment",
+      "summary": {
+        "valid": false
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js.map",
+      "status": 404,
+      "type": "text/plain; charset=utf-8",
+      "parent": "https://cdn.jsdelivr.net/npm/@srexi/purecounterjs/dist/purecounter_vanilla.js",
+      "method": "adjacent",
+      "summary": {
+        "valid": false
+      }
+    }
+  ],
+  "discovery": [
+    {
+      "url": "https://www.relate.studio/robots.txt",
+      "final_url": "https://www.relate.studio/robots.txt",
+      "status": 200,
+      "type": "text/plain; charset=utf-8",
+      "source_map": null,
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://www.relate.studio/sitemap.xml",
+      "status": 404,
+      "type": "text/html; charset=utf-8"
+    }
+  ],
+  "remaining": {
+    "page_candidates": 0,
+    "asset_candidates": 0
+  }
+}
