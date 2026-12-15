@@ -33,11 +33,11 @@ def main():
                             r["ast"]=json.loads(q.stdout)
                             if r["ast"]["status"]=="MATCH_CALL":break
                 d=r.get("ast",{}).get("declarations",[])
-                if len(d)==1 and d[0].get("selector") and d[0]["method"] in ("querySelectorAll","getElementsByClassName"):
+                if len(d)==1 and d[0].get("selector") and d[0]["method"] in ("querySelectorAll","getElementsByClassName","getElementsByTagName") and d[0].get("collectionReceiver")=="document":
                     selector=d[0]["selector"];method=d[0]["method"]
                     page=b.new_page(viewport={"width":390,"height":844});page.goto(url,wait_until="domcontentloaded")
                     r["domCount"]=page.evaluate("([m,s])=>document[m](s).length",[method,selector]);page.close()
-                    idx=r["ast"].get("index")
+                    idx=d[0].get("index") if d[0].get("index") is not None else r["ast"].get("index")
                     r["indexOutOfBoundsObserved"]=idx is not None and idx>=r["domCount"]
             results.append(r)
         b.close()

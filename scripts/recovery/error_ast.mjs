@@ -13,5 +13,8 @@ const call=candidates.find(n=>n.loc.start.line===line&&n.loc.start.column<=colum
 if(!call){console.log(JSON.stringify({status:"HOLD_LOCATION",candidates:candidates.length}));process.exit(0)}
 const receiver=call.callee.object;const base=receiver.type==="MemberExpression"?key(receiver.object):key(receiver);
 const index=receiver.type==="MemberExpression"&&receiver.computed&&typeof receiver.property?.value==="number"?receiver.property.value:null;
-const declarations=decls.filter(d=>key(d.id)===base).map(d=>({type:d.init?.type,method:d.init?.type==="CallExpression"&&d.init.callee.type==="MemberExpression"?key(d.init.callee.property):null,selector:d.init?.type==="CallExpression"?safe(d.init.arguments[0]?.value):null,line:d.loc.start.line}));
+const declarations=decls.filter(d=>key(d.id)===base).map(d=>{
+ const init=d.init, collection=init?.type==="MemberExpression"?init.object:init;
+ return {type:init?.type,collectionType:collection?.type,collectionReceiver:collection?.type==="CallExpression"&&collection.callee.type==="MemberExpression"?key(collection.callee.object):null,method:collection?.type==="CallExpression"&&collection.callee.type==="MemberExpression"?key(collection.callee.property):null,selector:collection?.type==="CallExpression"?safe(collection.arguments[0]?.value):null,index:init?.type==="MemberExpression"&&init.computed&&typeof init.property?.value==="number"?init.property.value:null,line:d.loc.start.line}
+});
 console.log(JSON.stringify({status:"MATCH_CALL",receiverType:receiver.type,base,index,attribute:safe(call.arguments[0]?.value),declarations,loc:call.loc,lexicalResolution:"candidate; not full scope analysis"}));
