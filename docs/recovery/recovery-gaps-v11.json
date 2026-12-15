@@ -1,0 +1,51 @@
+{
+  "base": "599080e382e789fdd52ae18676b823d8f7d0d594",
+  "status": "RC2_PARTIAL",
+  "gaps": [
+    {
+      "id": "GAP-01",
+      "status": "HOLD",
+      "note": "No new source evidence"
+    },
+    {
+      "id": "GAP-02",
+      "status": "HOLD",
+      "note": "No new rights evidence"
+    },
+    {
+      "id": "GAP-03",
+      "status": "PARTIAL",
+      "note": "320 stable component pairs; aspect ratio candidate pending"
+    },
+    {
+      "id": "GAP-04",
+      "status": "PARTIAL",
+      "note": "Swiper cube speed and selection observed; exact GSAP/Lenis HOLD"
+    },
+    {
+      "id": "GAP-05",
+      "status": "PARTIAL",
+      "note": "39/26 meshes, camera and sampled centers measured; full sphere and tile/explode/preloader HOLD"
+    },
+    {
+      "id": "GAP-06",
+      "status": "HOLD",
+      "note": "98.6% median JIT-sensitive heap reduction in diagnostic control; residual causal attribution HOLD"
+    },
+    {
+      "id": "GAP-07",
+      "status": "FAIL",
+      "note": "Global prefetch disable not accepted"
+    },
+    {
+      "id": "GAP-08",
+      "status": "HOLD",
+      "note": "No physical hardware or hosting evidence"
+    },
+    {
+      "id": "GAP-09",
+      "status": "HOLD",
+      "note": "No public launch authorization"
+    }
+  ]
+}
