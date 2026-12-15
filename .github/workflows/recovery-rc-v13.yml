@@ -1,0 +1,79 @@
+name: Recovery V13 controlled motion and geometry acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['.github/workflows/recovery-rc-v13.yml','scripts/recovery/geometry_local_v13.py','scripts/recovery/sphere-motion.test.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [baseline-desktop,baseline-mobile,candidate-desktop,candidate-mobile,lcp-baseline,lcp-candidate,motion-desktop,motion-mobile,motion-control-desktop,motion-control-mobile,geometry-baseline-elmento,geometry-baseline-reso,geometry-candidate-elmento,geometry-candidate-reso,design,content,clock,motion,scene,runtime,responsive-home,responsive-elmento,responsive-gotbit,responsive-reso,responsive-dpr,responsive-touch,security]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: node --experimental-strip-types --test scripts/recovery/sphere-engine.test.mjs scripts/recovery/sphere-layout.test.mjs scripts/recovery/sphere-motion.test.mjs
+      - run: npm run lint
+      - run: npx next typegen
+      - run: npx tsc --noEmit
+      - name: Build isolated variant
+        shell: bash
+        run: |
+          group="${{ matrix.group }}"
+          export NEXT_PUBLIC_RECOVERY_SPHERE=1
+          export NEXT_PUBLIC_RECOVERY_V13=1
+          if [[ "$group" = baseline-* || "$group" = lcp-baseline || "$group" = motion-control-* || "$group" = geometry-baseline-* ]]; then export NEXT_PUBLIC_RECOVERY_V13=0; fi
+          npm run build
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - if: startsWith(matrix.group, 'lcp-')
+        run: npm install --prefix /tmp/v12-lighthouse lighthouse@12.6.0
+      - name: Probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          group="${{ matrix.group }}"
+          export NEXT_PUBLIC_RECOVERY_SPHERE=1
+          export NEXT_PUBLIC_RECOVERY_V13=1
+          if [[ "$group" = baseline-* || "$group" = lcp-baseline || "$group" = motion-control-* || "$group" = geometry-baseline-* ]]; then export NEXT_PUBLIC_RECOVERY_V13=0; fi
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v12-next.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          case "$group" in
+            baseline-*|candidate-*) python scripts/recovery/render_v12.py candidate "${group##*-}" ;;
+            geometry-*) python scripts/recovery/geometry_local_v13.py "${group##*-}" ;;
+            motion-*) python scripts/recovery/render_motion_v12.py "${group##*-}" ;;
+            lcp-*) export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+                   export LIGHTHOUSE_CLI=/tmp/v12-lighthouse/node_modules/lighthouse/cli/index.js
+                   python scripts/recovery/lcp_v10.py home ;;
+            design) python scripts/recovery/design_compare.py ;;
+            content) python scripts/recovery/content_compare.py ;;
+            clock) python scripts/recovery/local_clock_probe.py ;;
+            motion) python scripts/recovery/motion_compare.py ;;
+            scene) python scripts/recovery/scene_compare.py ;;
+            runtime) python scripts/recovery/runtime_local.py ;;
+            responsive-*) python scripts/recovery/responsive_local.py "${group#responsive-}" ;;
+            security) python scripts/recovery/release_v10.py ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v13-${{ matrix.group }}
+          path: recovery-output/*.json
+          if-no-files-found: warn
