@@ -15,7 +15,7 @@
     {
       "id": "GAP-03",
       "status": "PARTIAL",
-      "note": "320 stable component pairs; aspect ratio candidate pending"
+      "note": "320 stable component pairs; 10 selected nonzero media-slot geometries accepted within sampled widths; full geometry HOLD"
     },
     {
       "id": "GAP-04",
@@ -25,7 +25,7 @@
     {
       "id": "GAP-05",
       "status": "PARTIAL",
-      "note": "39/26 meshes, camera and sampled centers measured; full sphere and tile/explode/preloader HOLD"
+      "note": "325 center coordinates across ten trials match independent Fibonacci sphere model, max 0.000284; active neutral renderer unchanged; orientations, full shader, animation, selection and explode HOLD"
     },
     {
       "id": "GAP-06",
