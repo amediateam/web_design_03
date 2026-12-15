@@ -1,0 +1,100 @@
+{
+  "status": "RC2_LOCAL_PREVIEW_PARTIAL_ACCEPTED_PUBLIC_RELEASE_HOLD",
+  "baseline": "599080e382e789fdd52ae18676b823d8f7d0d594",
+  "auditedCode": "6b044076b522cc1e1bfce50036542fdf287fe149",
+  "workflows": [
+    {
+      "id": 49477941360,
+      "name": "Recovery V10 release acceptance",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941370,
+      "name": "Recovery V7 local responsive audit",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941602,
+      "name": "Recovery V11 targeted geometry and sphere model",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941429,
+      "name": "Recovery V2 AST",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941271,
+      "name": "Recovery V5 local motion comparison",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941465,
+      "name": "Recovery inventory",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941286,
+      "name": "Recovery V8 local runtime regression",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941364,
+      "name": "Recovery V6 local scene comparison",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941350,
+      "name": "Recovery V2 local clock verification",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941426,
+      "name": "Recovery V3 local design comparison",
+      "conclusion": "success"
+    },
+    {
+      "id": 49477941374,
+      "name": "Recovery V4 structural comparison",
+      "conclusion": "success"
+    }
+  ],
+  "regression": {
+    "local": 872,
+    "comparisons": 920,
+    "security": 78,
+    "total": 1870,
+    "design": 150,
+    "structure": 80,
+    "motion": 72,
+    "webgl": 84,
+    "responsiveLocal": 414,
+    "runtime": 72,
+    "contextLoss": "PASS"
+  },
+  "decisions": {
+    "geometry": "ACCEPTED_TARGETED_MEDIA_BOUNDS",
+    "sphere": "PASS_CENTER_MODEL_NOT_RENDERER",
+    "prefetch": "NOT_ACCEPTED",
+    "jitless": "DIAGNOSTIC_ONLY",
+    "lcp": "FAIL_ALL_ROUTES",
+    "visual": "HOLD",
+    "memory": "JIT_SENSITIVE_RESIDUAL_HOLD",
+    "publicRelease": "HOLD"
+  },
+  "integrity": {
+    "baselineBlobs": 194,
+    "unchanged": 192,
+    "changed": [
+      "src/app/projects/[slug]/page.tsx",
+      "src/styles/content-recovery.css"
+    ],
+    "absent": [],
+    "main": "475c724a9616976eac9a3bad201dad34b3aa3154"
+  },
+  "notes": [
+    "Only sampled bounds of 10 media slots accepted. Gotbit mobile raw diff worsens despite slot improvement.",
+    "No active sphere renderer change; no original shader or media rights.",
+    "No new public SEO or hosting evidence."
+  ]
+}
