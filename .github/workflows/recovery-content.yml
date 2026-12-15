@@ -1,0 +1,29 @@
+name: Recovery V4 content evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - 'scripts/recovery/content_audit.py'
+      - 'scripts/recovery/content_test.py'
+      - '.github/workflows/recovery-content.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install tinycss2==1.4.0 html5lib==1.1
+      - run: python scripts/recovery/content_test.py
+      - run: python scripts/recovery/content_audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-content-v4
+          path: recovery-output/*v4.json
+          if-no-files-found: error
