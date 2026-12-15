@@ -1,0 +1,1962 @@
+{
+  "run": 49474236832,
+  "chunks": [
+    {
+      "path": "static/2NGQb3M8VwzrW8IYApj3w/_buildManifest.js",
+      "bytes": 219,
+      "gzipBytes": 151
+    },
+    {
+      "path": "static/2NGQb3M8VwzrW8IYApj3w/_clientMiddlewareManifest.js",
+      "bytes": 96,
+      "gzipBytes": 66
+    },
+    {
+      "path": "static/2NGQb3M8VwzrW8IYApj3w/_ssgManifest.js",
+      "bytes": 108,
+      "gzipBytes": 88
+    },
+    {
+      "path": "static/chunks/0cz1d0mv5g_q7.js",
+      "bytes": 112594,
+      "gzipBytes": 39373
+    },
+    {
+      "path": "static/chunks/0rv3z29efv-iz.js",
+      "bytes": 229533,
+      "gzipBytes": 71980
+    },
+    {
+      "path": "static/chunks/0x487mlf8ato4.js",
+      "bytes": 282801,
+      "gzipBytes": 70741
+    },
+    {
+      "path": "static/chunks/12zzghlqdi8c5.js",
+      "bytes": 13756,
+      "gzipBytes": 3523
+    },
+    {
+      "path": "static/chunks/2-ue40fbvxqhl.js",
+      "bytes": 7871,
+      "gzipBytes": 3327
+    },
+    {
+      "path": "static/chunks/24zu3gca46fwd.js",
+      "bytes": 282707,
+      "gzipBytes": 71483
+    },
+    {
+      "path": "static/chunks/2kditb2q_1a8m.js",
+      "bytes": 170912,
+      "gzipBytes": 47257
+    },
+    {
+      "path": "static/chunks/2mq-pu4_mzyzw.js",
+      "bytes": 28724,
+      "gzipBytes": 7663
+    },
+    {
+      "path": "static/chunks/3873c7vm_fjwm.js",
+      "bytes": 17225,
+      "gzipBytes": 6881
+    },
+    {
+      "path": "static/chunks/3b2e2hlmp0878.js",
+      "bytes": 5361,
+      "gzipBytes": 1967
+    },
+    {
+      "path": "static/chunks/turbopack-2lihmh2pdnr2x.js",
+      "bytes": 10548,
+      "gzipBytes": 4158
+    }
+  ],
+  "measurements": [
+    {
+      "route": "/",
+      "run": 1,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 91.10000000000582,
+      "readyProxyMs": 287.30000000001746,
+      "interactionConfirmedMs": 332,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 32.89999999999418,
+          "load": 173
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 14.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 34.30000000001746
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 51.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 62
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 40.19999999998254
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 44.5
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 65.40000000002328
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 59.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 73.70000000001164
+          }
+        ],
+        "gpu": 2
+      },
+      "cdp": {
+        "JSEventListeners": 344,
+        "Nodes": 853,
+        "LayoutDuration": 0.036312,
+        "ScriptDuration": 0.078563,
+        "TaskDuration": 0.251218,
+        "JSHeapUsedSize": 4848340
+      }
+    },
+    {
+      "route": "/",
+      "run": 2,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 26.70000000001164,
+      "readyProxyMs": 228.39999999999418,
+      "interactionConfirmedMs": 258.20000000001164,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 18.39999999999418,
+          "load": 115.70000000001164
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.3999999999941792
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 9.799999999988358
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 25.39999999999418
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 34.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 20.699999999982538
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 20.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 34.80000000001746
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 35.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 34.39999999999418
+          }
+        ],
+        "gpu": 2
+      },
+      "cdp": {
+        "JSEventListeners": 344,
+        "Nodes": 853,
+        "LayoutDuration": 0.026239,
+        "ScriptDuration": 0.056884,
+        "TaskDuration": 0.167699,
+        "JSHeapUsedSize": 4823164
+      }
+    },
+    {
+      "route": "/",
+      "run": 3,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 70,
+      "readyProxyMs": 363.20000000001164,
+      "interactionConfirmedMs": 451.1000000000058,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 21.70000000001164,
+          "load": 134.89999999999418
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 6.399999999994179
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 29.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 32.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 33.80000000001746
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 27.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 32
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 35.20000000001164
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 36.5
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 56.10000000000582
+          }
+        ],
+        "gpu": 2
+      },
+      "cdp": {
+        "JSEventListeners": 344,
+        "Nodes": 853,
+        "LayoutDuration": 0.032599,
+        "ScriptDuration": 0.197144,
+        "TaskDuration": 0.411897,
+        "JSHeapUsedSize": 4812992
+      }
+    },
+    {
+      "route": "/",
+      "run": 4,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 105.70000000001164,
+      "readyProxyMs": 172.10000000000582,
+      "interactionConfirmedMs": 215,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 58.39999999999418,
+          "load": 105
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.1000000000058208
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 8.700000000011642
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 27.20000000001164
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 30.29999999998836
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 15.39999999999418
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 16
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 31.300000000017462
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 32.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 30.5
+          }
+        ],
+        "gpu": 2
+      },
+      "cdp": {
+        "JSEventListeners": 344,
+        "Nodes": 853,
+        "LayoutDuration": 0.035206,
+        "ScriptDuration": 0.055853,
+        "TaskDuration": 0.182874,
+        "JSHeapUsedSize": 4584692
+      }
+    },
+    {
+      "route": "/",
+      "run": 5,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 62,
+      "readyProxyMs": 231.39999999999418,
+      "interactionConfirmedMs": 262.6000000000058,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 16.29999999998836,
+          "load": 111.79999999998836
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.1000000000058208
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 9.5
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 26.199999999982538
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 28.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 14.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 13.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 29.20000000001164
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 30
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 23.199999999982538
+          }
+        ],
+        "gpu": 2
+      },
+      "cdp": {
+        "JSEventListeners": 344,
+        "Nodes": 853,
+        "LayoutDuration": 0.033265,
+        "ScriptDuration": 0.058408,
+        "TaskDuration": 0.178305,
+        "JSHeapUsedSize": 4822264
+      }
+    },
+    {
+      "route": "/projects/elmento",
+      "run": 1,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 98.29999999998836,
+      "readyProxyMs": 132.09999999997672,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 21.199999999982538,
+          "load": 104.29999999998836
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 2.7999999999883585
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 9.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 22.5
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 31
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 16.5
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 19.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 31
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 26
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 31.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.400000000023283
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 256,
+        "LayoutDuration": 0.027205,
+        "ScriptDuration": 0.022777,
+        "TaskDuration": 0.127108,
+        "JSHeapUsedSize": 3759384
+      }
+    },
+    {
+      "route": "/projects/elmento",
+      "run": 2,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 55.40000000002328,
+      "readyProxyMs": 121.40000000002328,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 17.60000000000582,
+          "load": 111.20000000001164
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 4.900000000023283
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 15
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 22.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 16.29999999998836
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 17.599999999976717
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 31.199999999982538
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 31.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 36.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 24.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.5
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 256,
+        "LayoutDuration": 0.003216,
+        "ScriptDuration": 0.021976,
+        "TaskDuration": 0.129251,
+        "JSHeapUsedSize": 3730440
+      }
+    },
+    {
+      "route": "/projects/elmento",
+      "run": 3,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 52.70000000001164,
+      "readyProxyMs": 122.5,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 18.39999999999418,
+          "load": 107
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 6.300000000017462
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 10.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 24.29999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 27.699999999982538
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 19.300000000017462
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 18.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 29.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 30.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 34.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.3000000000174623
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 256,
+        "LayoutDuration": 0.024878,
+        "ScriptDuration": 0.021269,
+        "TaskDuration": 0.120035,
+        "JSHeapUsedSize": 3744216
+      }
+    },
+    {
+      "route": "/projects/elmento",
+      "run": 4,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 30.5,
+      "readyProxyMs": 130.40000000002328,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 18.400000000023283,
+          "load": 120.90000000002328
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.7999999999883585
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 10.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 25
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 42.80000000001746
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 20.5
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 19.5
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 50.39999999999418
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 48
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 42.5
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.400000000023283
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 256,
+        "LayoutDuration": 0.026136,
+        "ScriptDuration": 0.021014,
+        "TaskDuration": 0.120818,
+        "JSHeapUsedSize": 3754388
+      }
+    },
+    {
+      "route": "/projects/elmento",
+      "run": 5,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 100.60000000000582,
+      "readyProxyMs": 128.60000000000582,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 51.30000000001746,
+          "load": 100
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.1000000000058208
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 10.10000000000582
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 23
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 27
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 16.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 15.800000000017462
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 28.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 29.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 27.099999999976717
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.3000000000174623
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 256,
+        "LayoutDuration": 0.024979,
+        "ScriptDuration": 0.020907,
+        "TaskDuration": 0.12632,
+        "JSHeapUsedSize": 3760804
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "run": 1,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 57,
+      "readyProxyMs": 120.39999999999418,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 44.70000000001164,
+          "load": 107.39999999999418
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 2.7999999999883585
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 8.5
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 21.800000000017462
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 16.39999999999418
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 28.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 16.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 32.29999999998836
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 28.599999999976717
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 33.69999999998254
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 316,
+        "Nodes": 103,
+        "LayoutDuration": 0.014584,
+        "ScriptDuration": 0.01921,
+        "TaskDuration": 0.119591,
+        "JSHeapUsedSize": 3605148
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "run": 2,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 22.5,
+      "readyProxyMs": 109.40000000002328,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 15.10000000000582,
+          "load": 109.10000000000582
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.8999999999941792
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 13.39999999999418
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 29.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 34.30000000001746
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 20.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 20.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 37.39999999999418
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 40.90000000002328
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 36.89999999999418
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 316,
+        "Nodes": 103,
+        "LayoutDuration": 0.018298,
+        "ScriptDuration": 0.019171,
+        "TaskDuration": 0.110002,
+        "JSHeapUsedSize": 3603404
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "run": 3,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 54.89999999999418,
+      "readyProxyMs": 119.60000000000582,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 14.39999999999418,
+          "load": 110.60000000000582
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.3000000000174623
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 10
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 26.5
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 35
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 13.5
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 15.300000000017462
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 38.60000000000582
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 39.5
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 31.5
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.1000000000058208
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 316,
+        "Nodes": 103,
+        "LayoutDuration": 0.020101,
+        "ScriptDuration": 0.020181,
+        "TaskDuration": 0.125248,
+        "JSHeapUsedSize": 3645128
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "run": 4,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 55.5,
+      "readyProxyMs": 120.29999999998836,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 48.399999999965075,
+          "load": 107.39999999996508
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.2000000000116415
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 8.700000000011642
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 24.29999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 32
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 17.100000000034925
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 15.5
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 29.5
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 30.399999999965075
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 28.599999999976717
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.7000000000116415
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 316,
+        "Nodes": 103,
+        "LayoutDuration": 0.027484,
+        "ScriptDuration": 0.019376,
+        "TaskDuration": 0.123591,
+        "JSHeapUsedSize": 3589980
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "run": 5,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 42.20000000001164,
+      "readyProxyMs": 108.5,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 29.5,
+          "load": 108.20000000001164
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.699999999953434
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 10.300000000046566
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 22.900000000023283
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 14.899999999965075
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 35.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 14
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 38.20000000001164
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 38.199999999953434
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 24.20000000001164
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 1.7999999999883585
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 316,
+        "Nodes": 103,
+        "LayoutDuration": 0.00368,
+        "ScriptDuration": 0.019182,
+        "TaskDuration": 0.10703,
+        "JSHeapUsedSize": 3591404
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "run": 1,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 51.40000000002328,
+      "readyProxyMs": 123.60000000003492,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 16.400000000023283,
+          "load": 108
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 2.8999999999650754
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 8
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 22
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 15.399999999965075
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 15.599999999976717
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 33
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 31.5
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 34
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 28.099999999976717
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.400000000023283
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 163,
+        "LayoutDuration": 0.015726,
+        "ScriptDuration": 0.020903,
+        "TaskDuration": 0.124859,
+        "JSHeapUsedSize": 3682152
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "run": 2,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 87,
+      "readyProxyMs": 123.70000000001164,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 15.099999999976717,
+          "load": 97.20000000001164
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.5
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 9.400000000023283
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 20.29999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 33.59999999997672
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 17.20000000001164
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 16.899999999965075
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 33.59999999997672
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 34.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 32
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 1.8999999999650754
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 163,
+        "LayoutDuration": 0.023135,
+        "ScriptDuration": 0.021312,
+        "TaskDuration": 0.125264,
+        "JSHeapUsedSize": 3664260
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "run": 3,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 28.79999999998836,
+      "readyProxyMs": 133.70000000001164,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 20.400000000023283,
+          "load": 124
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 4.300000000046566
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 12.200000000011642
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 45.90000000002328
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 48
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 16
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 15.599999999976717
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 49.5
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 51.70000000001164
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 46
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.400000000023283
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 163,
+        "LayoutDuration": 0.007609,
+        "ScriptDuration": 0.024472,
+        "TaskDuration": 0.113584,
+        "JSHeapUsedSize": 3650868
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "run": 4,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 29.899999999965075,
+      "readyProxyMs": 113.09999999997672,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 17.599999999976717,
+          "load": 112.79999999998836
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 2.699999999953434
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 9.299999999988358
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 24.300000000046566
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 19.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 31.399999999965075
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 19.900000000023283
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 35.40000000002328
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 31.900000000023283
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 27.5
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.2000000000116415
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 163,
+        "LayoutDuration": 0.00416,
+        "ScriptDuration": 0.018572,
+        "TaskDuration": 0.110327,
+        "JSHeapUsedSize": 3663772
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "run": 5,
+      "http": 200,
+      "errors": [],
+      "dclObservedMs": 48.300000000046566,
+      "readyProxyMs": 120.90000000002328,
+      "interactionConfirmedMs": null,
+      "performance": {
+        "navigation": {
+          "domContentLoaded": 15.200000000011642,
+          "load": 106.10000000003492
+        },
+        "scripts": [
+          {
+            "path": "/_next/static/chunks/3b2e2hlmp0878.js",
+            "transfer": 2280,
+            "encoded": 1980,
+            "decoded": 5361,
+            "duration": 3.2000000000116415
+          },
+          {
+            "path": "/_next/static/chunks/2mq-pu4_mzyzw.js",
+            "transfer": 7984,
+            "encoded": 7684,
+            "decoded": 28724,
+            "duration": 7.899999999965075
+          },
+          {
+            "path": "/_next/static/chunks/2kditb2q_1a8m.js",
+            "transfer": 47818,
+            "encoded": 47518,
+            "decoded": 170912,
+            "duration": 20.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/0rv3z29efv-iz.js",
+            "transfer": 72558,
+            "encoded": 72258,
+            "decoded": 229533,
+            "duration": 27.600000000034925
+          },
+          {
+            "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+            "transfer": 4465,
+            "encoded": 4165,
+            "decoded": 10548,
+            "duration": 12.799999999988358
+          },
+          {
+            "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+            "transfer": 3815,
+            "encoded": 3515,
+            "decoded": 13756,
+            "duration": 12.799999999988358
+          },
+          {
+            "path": "/_next/static/chunks/24zu3gca46fwd.js",
+            "transfer": 72008,
+            "encoded": 71708,
+            "decoded": 282707,
+            "duration": 28
+          },
+          {
+            "path": "/_next/static/chunks/0x487mlf8ato4.js",
+            "transfer": 71337,
+            "encoded": 71037,
+            "decoded": 282801,
+            "duration": 28
+          },
+          {
+            "path": "/_next/static/chunks/2-ue40fbvxqhl.js",
+            "transfer": 3658,
+            "encoded": 3358,
+            "decoded": 7871,
+            "duration": 24.79999999998836
+          },
+          {
+            "path": "/_next/static/chunks/3873c7vm_fjwm.js",
+            "transfer": 7238,
+            "encoded": 6938,
+            "decoded": 17225,
+            "duration": 2.300000000046566
+          }
+        ],
+        "gpu": 0
+      },
+      "cdp": {
+        "JSEventListeners": 317,
+        "Nodes": 163,
+        "LayoutDuration": 0.021087,
+        "ScriptDuration": 0.021469,
+        "TaskDuration": 0.123317,
+        "JSHeapUsedSize": 3687264
+      }
+    }
+  ]
+}

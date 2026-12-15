@@ -1,10 +1,23 @@
 {
   "v8Root": "PASS",
-  "v8Registries": "CREATED",
-  "visual": "PENDING",
-  "heap": "HOLD",
-  "performance": "PENDING",
-  "optimization": "NOT_RUN",
-  "fullParity": "HOLD",
+  "v8Registries": "PASS",
+  "visualAcquisition": "PASS_8_FULL_PAGE_PAIRS",
+  "visualParity": "HOLD",
+  "lighthouse": "PASS_20_MEASUREMENTS",
+  "lcpBudget": "FAIL_ALL_FOUR_ROUTES",
+  "clsBudget": "PASS",
+  "tbtBudget": "PASS",
+  "homeAccessibility": "FAIL_ARIA_ALLOWED_ROLE",
+  "bundle": "PASS_20_PROFILES",
+  "heapAnalysis": "PASS_8_SNAPSHOTS",
+  "memoryRoot": "HOLD",
+  "matchedControl": {
+    "run": 49474665389,
+    "status": "QUEUED"
+  },
+  "optimization": {
+    "run": 49474582266,
+    "status": "PENDING"
+  },
   "deployment": "NOT_AUTHORIZED"
 }

@@ -1,5 +1,21 @@
 {
-  "status": "BASELINE_PENDING",
-  "experiments": [],
-  "policy": "Five before and after, no changes before evidence"
+  "status": "CANDIDATES_PENDING_ACCEPTANCE",
+  "baseline": "c373b7e554af0e3cd6466331ae479959a3990854",
+  "candidate": "9ef6259fbbbfb236aa9875b0068ce8946f00a16b",
+  "run": 49474582266,
+  "experiments": [
+    {
+      "id": "OPT-V9-01",
+      "change": "article role=tabpanel to div role=tabpanel",
+      "evidence": "aria-allowed-role 5/5 failures on home",
+      "status": "IMPLEMENTED_PENDING_ACCEPTANCE"
+    },
+    {
+      "id": "OPT-V9-02",
+      "change": "skip duplicate draw for unchanged CSS width/height/DPR, reset key after context loss",
+      "evidence": "5/5 mobile startup measurements had two drawElements calls",
+      "status": "IMPLEMENTED_PENDING_ACCEPTANCE"
+    }
+  ],
+  "design": "baseline, aria-only, draw-only, combined; five Lighthouse runs and ten startup/resize checks per variant plus scene/motion regressions; independent runners; no claim until actual results"
 }

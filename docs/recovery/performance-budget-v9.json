@@ -1,11 +1,73 @@
 {
-  "status": "PROVISIONAL_TARGETS_NOT_MEASURED",
-  "scope": "local placeholder app",
+  "status": "BASELINE_MEASURED",
   "targets": {
     "lcpMs": 2500,
     "cls": 0.1,
     "tbtMs": 200
   },
-  "method": "median of five Lighthouse simulated mobile runs per route",
-  "note": "Independent target, not original performance."
+  "routes": [
+    {
+      "route": "/projects/elmento",
+      "runs": 5,
+      "lcp": 2657.137300000001,
+      "cls": 0,
+      "tbt": 86.00000000000045,
+      "performance": 0.96,
+      "accessibility": 1,
+      "accessibilityFailures": [],
+      "gates": {
+        "lcp": "FAIL",
+        "cls": "PASS",
+        "tbt": "PASS"
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "runs": 5,
+      "lcp": 2577.9193999999998,
+      "cls": 0,
+      "tbt": 47,
+      "performance": 0.97,
+      "accessibility": 1,
+      "accessibilityFailures": [],
+      "gates": {
+        "lcp": "FAIL",
+        "cls": "PASS",
+        "tbt": "PASS"
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "runs": 5,
+      "lcp": 2570.98995,
+      "cls": 0,
+      "tbt": 56,
+      "performance": 0.97,
+      "accessibility": 1,
+      "accessibilityFailures": [],
+      "gates": {
+        "lcp": "FAIL",
+        "cls": "PASS",
+        "tbt": "PASS"
+      }
+    },
+    {
+      "route": "/",
+      "runs": 5,
+      "lcp": 2652.0192,
+      "cls": 0.0032201182738244814,
+      "tbt": 38,
+      "performance": 0.96,
+      "accessibility": 0.99,
+      "accessibilityFailures": [
+        "aria-allowed-role"
+      ],
+      "gates": {
+        "lcp": "FAIL",
+        "cls": "PASS",
+        "tbt": "PASS"
+      }
+    }
+  ],
+  "scope": "Local placeholder app; not original-site performance."
 }

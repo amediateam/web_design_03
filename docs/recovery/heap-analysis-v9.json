@@ -1,0 +1,5422 @@
+{
+  "run": 49474129963,
+  "profiles": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "repeat",
+      "before": {
+        "nodes": 84257,
+        "strongReachable": 84257,
+        "selfBytes": 5813512,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:markTargetElements"
+              },
+              {
+                "node": "closure:markTargetElements",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:markTargetElements"
+              },
+              {
+                "node": "closure:markTargetElements",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:18"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:18"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 125000,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$w27nni9l4j"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 122332,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 60828,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:6 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59372,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 47684,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 47456,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "internal:global_proxy"
+              },
+              {
+                "node": "native:Window",
+                "edge": "element:5"
+              },
+              {
+                "node": "native:History",
+                "edge": "property:pushState"
+              },
+              {
+                "node": "closure:(withheld)",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "internal:previous"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:A"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:tree"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:slots"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:data"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:rsc"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "after": {
+        "nodes": 87993,
+        "strongReachable": 87993,
+        "selfBytes": 6446107,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:markTargetElements"
+              },
+              {
+                "node": "closure:markTargetElements",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:markTargetElements"
+              },
+              {
+                "node": "closure:markTargetElements",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 279164,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$w27nni9l4j"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 191516,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:cacheNormalizedWhitespaces"
+              },
+              {
+                "node": "closure:cacheNormalizedWhitespaces",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:18"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:18"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 91548,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 61392,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / blink::ScriptStateProtectingContext::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59588,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:7 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 51988,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:__next_f"
+              },
+              {
+                "node": "object:Array",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:H",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:e"
+              },
+              {
+                "node": "object:A",
+                "edge": "property:value"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:c"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:d"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:r"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "growth": [
+        {
+          "type": "code",
+          "deltaBytes": 603668,
+          "deltaCount": 2905
+        },
+        {
+          "type": "string",
+          "deltaBytes": 21744,
+          "deltaCount": -180
+        },
+        {
+          "type": "object shape",
+          "deltaBytes": 15388,
+          "deltaCount": 122
+        },
+        {
+          "type": "hidden",
+          "deltaBytes": 12872,
+          "deltaCount": 307
+        },
+        {
+          "type": "native:system / ExternalStringData",
+          "deltaBytes": 9467,
+          "deltaCount": 802
+        },
+        {
+          "type": "native:NavigationHistoryEntry",
+          "deltaBytes": 3072,
+          "deltaCount": 16
+        },
+        {
+          "type": "native:PerformanceScriptTiming",
+          "deltaBytes": 896,
+          "deltaCount": 8
+        },
+        {
+          "type": "native:PerformanceLongAnimationFrameTiming",
+          "deltaBytes": 576,
+          "deltaCount": 4
+        },
+        {
+          "type": "number",
+          "deltaBytes": 216,
+          "deltaCount": 18
+        },
+        {
+          "type": "synthetic:(withheld)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(GC roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Bootstrapper)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Builtins)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Client heap)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Code flusher)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Compilation cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Debugger)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Extensions)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Eternal handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(External strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Global handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Handle scope)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Micro tasks)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Read-only roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Relocatable)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Retain maps)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Shareable object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(SharedStruct type registry)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Smi roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Stack roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        }
+      ],
+      "samples": [
+        {
+          "heap": 4180100,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4336932,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4385272,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4472952,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4507564,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4556664,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4575140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4601628,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        }
+      ],
+      "cycleSeconds": [
+        0.551,
+        0.55,
+        0.54,
+        0.533,
+        0.54,
+        0.531,
+        0.539,
+        0.545
+      ],
+      "note": "Shortest strong paths, not necessarily unique or causal; weak edges excluded. Idle duration approximate."
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "idle",
+      "before": {
+        "nodes": 84172,
+        "strongReachable": 84172,
+        "selfBytes": 5803790,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 122332,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 115644,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$alsef5kefhc"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 60780,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:6 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59372,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 51156,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 47456,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:__next_f"
+              },
+              {
+                "node": "object:Array",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:H",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:e"
+              },
+              {
+                "node": "object:A",
+                "edge": "property:value"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:c"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:d"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:r"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "after": {
+        "nodes": 84176,
+        "strongReachable": 84176,
+        "selfBytes": 5804094,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:43"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:41"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:20"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 122332,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 115644,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$alsef5kefhc"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 60780,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:6 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59372,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 51156,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 47456,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:__next_f"
+              },
+              {
+                "node": "object:Array",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:H",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:e"
+              },
+              {
+                "node": "object:A",
+                "edge": "property:value"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:c"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:d"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:r"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "growth": [
+        {
+          "type": "code",
+          "deltaBytes": 304,
+          "deltaCount": 6
+        },
+        {
+          "type": "synthetic:(withheld)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(GC roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Bootstrapper)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Builtins)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Client heap)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Code flusher)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Compilation cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Debugger)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Extensions)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Eternal handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(External strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Global handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Handle scope)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Micro tasks)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Read-only roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Relocatable)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Retain maps)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Shareable object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(SharedStruct type registry)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Smi roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Stack roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Startup object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Internalized strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Strong root list)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Strong roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Thread manager)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Traced handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Weak roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Write barrier)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        }
+      ],
+      "samples": [
+        {
+          "heap": 4011096,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011096,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4011140,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        }
+      ],
+      "cycleSeconds": [
+        1.552,
+        1.55,
+        1.551,
+        1.552,
+        1.552,
+        1.552,
+        1.552,
+        1.552
+      ],
+      "note": "Shortest strong paths, not necessarily unique or causal; weak edges excluded. Idle duration approximate."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "repeat",
+      "before": {
+        "nodes": 84185,
+        "strongReachable": 84149,
+        "selfBytes": 5812378,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:38"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:38"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 126216,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$twy3rcps2"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 122332,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:cacheNormalizedWhitespaces"
+              },
+              {
+                "node": "closure:cacheNormalizedWhitespaces",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 60812,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:6 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59372,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 51156,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 47456,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "internal:global_proxy"
+              },
+              {
+                "node": "native:Window",
+                "edge": "element:5"
+              },
+              {
+                "node": "native:History",
+                "edge": "property:pushState"
+              },
+              {
+                "node": "closure:(withheld)",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "internal:previous"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:A"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:tree"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:slots"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:data"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:rsc"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "after": {
+        "nodes": 87899,
+        "strongReachable": 87863,
+        "selfBytes": 6440625,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:38"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:38"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 280120,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$twy3rcps2"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 191516,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 91528,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 61376,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:9 / blink::ScriptStateProtectingContext::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59588,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:7 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 51988,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "internal:global_proxy"
+              },
+              {
+                "node": "native:Window",
+                "edge": "element:5"
+              },
+              {
+                "node": "native:History",
+                "edge": "property:pushState"
+              },
+              {
+                "node": "closure:(withheld)",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "internal:previous"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:A"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:tree"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:slots"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:data"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:rsc"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "growth": [
+        {
+          "type": "code",
+          "deltaBytes": 600808,
+          "deltaCount": 2905
+        },
+        {
+          "type": "string",
+          "deltaBytes": 21744,
+          "deltaCount": -180
+        },
+        {
+          "type": "object shape",
+          "deltaBytes": 15396,
+          "deltaCount": 122
+        },
+        {
+          "type": "hidden",
+          "deltaBytes": 12760,
+          "deltaCount": 301
+        },
+        {
+          "type": "native:system / ExternalStringData",
+          "deltaBytes": 9467,
+          "deltaCount": 802
+        },
+        {
+          "type": "native:NavigationHistoryEntry",
+          "deltaBytes": 3072,
+          "deltaCount": 16
+        },
+        {
+          "type": "number",
+          "deltaBytes": 204,
+          "deltaCount": 17
+        },
+        {
+          "type": "synthetic:(withheld)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(GC roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Bootstrapper)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Builtins)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Client heap)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Code flusher)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Compilation cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Debugger)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Extensions)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Eternal handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(External strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Global handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Handle scope)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Micro tasks)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Read-only roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Relocatable)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Retain maps)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Shareable object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(SharedStruct type registry)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Smi roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Stack roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Startup object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Internalized strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        }
+      ],
+      "samples": [
+        {
+          "heap": 4181604,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4335236,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4385652,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4471940,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4504584,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4554504,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4573004,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4597780,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        }
+      ],
+      "cycleSeconds": [
+        0.539,
+        0.532,
+        0.534,
+        0.54,
+        0.542,
+        0.531,
+        0.533,
+        0.535
+      ],
+      "note": "Shortest strong paths, not necessarily unique or causal; weak edges excluded. Idle duration approximate."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "idle",
+      "before": {
+        "nodes": 84177,
+        "strongReachable": 84141,
+        "selfBytes": 5811578,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:40"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:40"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 125272,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$saaaw3z8j6m"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 122332,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 60812,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:6 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59372,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 51156,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 47456,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:__next_f"
+              },
+              {
+                "node": "object:Array",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:H",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:e"
+              },
+              {
+                "node": "object:A",
+                "edge": "property:value"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:c"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:d"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:r"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "after": {
+        "nodes": 84181,
+        "strongReachable": 84145,
+        "selfBytes": 5811882,
+        "topDominators": [
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565746,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 565558,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:40"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565546,
+            "retainedBytes": 565546,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:42"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 565358,
+            "retainedBytes": 565358,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:40"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "code",
+            "selfBytes": 76,
+            "retainedBytes": 300112,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              }
+            ],
+            "pathLength": 7,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "string",
+            "selfBytes": 296768,
+            "retainedBytes": 296768,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:parseAriaSnapshot"
+              },
+              {
+                "node": "closure:parseAriaSnapshot",
+                "edge": "internal:shared"
+              },
+              {
+                "node": "code",
+                "edge": "internal:script"
+              },
+              {
+                "node": "code",
+                "edge": "internal:source"
+              }
+            ],
+            "pathLength": 8,
+            "dominator": "code"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 229745,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 229545,
+            "retainedBytes": 229545,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:17"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "string",
+            "selfBytes": 48,
+            "retainedBytes": 171124,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "native:system / ExternalStringData",
+            "selfBytes": 170924,
+            "retainedBytes": 170924,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:9"
+              },
+              {
+                "node": "synthetic:(External strings)",
+                "edge": "internal:15"
+              },
+              {
+                "node": "string",
+                "edge": "internal:2 / backing_store"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "string"
+          },
+          {
+            "type": "object:Map",
+            "selfBytes": 16,
+            "retainedBytes": 150152,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              }
+            ],
+            "pathLength": 5,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "array:(withheld)",
+            "selfBytes": 3604,
+            "retainedBytes": 150136,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:TURBOPACK"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:W",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:l"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "object:Map"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 3164,
+            "retainedBytes": 125272,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:(withheld)"
+              },
+              {
+                "node": "native:HTMLDocument",
+                "edge": "property:__reactContainer$saaaw3z8j6m"
+              },
+              {
+                "node": "object:dy",
+                "edge": "property:__proto__"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:constructor"
+              },
+              {
+                "node": "closure:dy",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:system / Context",
+            "selfBytes": 1344,
+            "retainedBytes": 122332,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:utils"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:getAriaRole"
+              },
+              {
+                "node": "closure:getAriaRole",
+                "edge": "internal:context"
+              }
+            ],
+            "pathLength": 6,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 60812,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:6 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "hidden",
+            "selfBytes": 1220,
+            "retainedBytes": 59372,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:8 / gin::ContextHolder::context_"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 12,
+            "retainedBytes": 51156,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:1 / DevTools console"
+              },
+              {
+                "node": "object:InjectedScript",
+                "edge": "property:__proto__"
+              }
+            ],
+            "pathLength": 4,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:Window / http://127.0.0.1:3000",
+            "selfBytes": 20,
+            "retainedBytes": 50012,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              }
+            ],
+            "pathLength": 1,
+            "dominator": "synthetic:(withheld)"
+          },
+          {
+            "type": "object:UtilityScript",
+            "selfBytes": 60,
+            "retainedBytes": 47456,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "element:1"
+              },
+              {
+                "node": "synthetic:(GC roots)",
+                "edge": "element:10"
+              },
+              {
+                "node": "synthetic:(Global handles)",
+                "edge": "internal:2 / DevTools console"
+              }
+            ],
+            "pathLength": 3,
+            "dominator": "synthetic:(Global handles)"
+          },
+          {
+            "type": "object:Object",
+            "selfBytes": 32,
+            "retainedBytes": 46260,
+            "shortestStrongPath": [
+              {
+                "node": "synthetic:(withheld)",
+                "edge": "shortcut:2"
+              },
+              {
+                "node": "object:Window / http://127.0.0.1:3000",
+                "edge": "property:__next_f"
+              },
+              {
+                "node": "object:Array",
+                "edge": "property:push"
+              },
+              {
+                "node": "closure:H",
+                "edge": "internal:context"
+              },
+              {
+                "node": "object:system / Context",
+                "edge": "context:e"
+              },
+              {
+                "node": "object:A",
+                "edge": "property:value"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:t"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:c"
+              },
+              {
+                "node": "object:Map",
+                "edge": "internal:table"
+              },
+              {
+                "node": "array:(withheld)",
+                "edge": "internal:6"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:d"
+              },
+              {
+                "node": "object:Object",
+                "edge": "property:r"
+              }
+            ],
+            "pathLength": 13,
+            "dominator": "synthetic:(withheld)"
+          }
+        ]
+      },
+      "growth": [
+        {
+          "type": "code",
+          "deltaBytes": 304,
+          "deltaCount": 6
+        },
+        {
+          "type": "synthetic:(withheld)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(GC roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Bootstrapper)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Builtins)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Client heap)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Code flusher)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Compilation cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Debugger)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Extensions)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Eternal handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(External strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Global handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Handle scope)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Micro tasks)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Read-only roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Relocatable)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Retain maps)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Shareable object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(SharedStruct type registry)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Smi roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Stack roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Startup object cache)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Internalized strings)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Strong root list)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Strong roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Thread manager)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Traced handles)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Weak roots)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        },
+        {
+          "type": "synthetic:(Write barrier)",
+          "deltaBytes": 0,
+          "deltaCount": 0
+        }
+      ],
+      "samples": [
+        {
+          "heap": 4018760,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018760,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018804,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018804,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018804,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018804,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018804,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        },
+        {
+          "heap": 4018804,
+          "dom": {
+            "documents": 1,
+            "nodes": 725,
+            "jsEventListeners": 347
+          }
+        }
+      ],
+      "cycleSeconds": [
+        1.552,
+        1.553,
+        1.551,
+        1.552,
+        1.552,
+        1.552,
+        1.552,
+        1.553
+      ],
+      "note": "Shortest strong paths, not necessarily unique or causal; weak edges excluded. Idle duration approximate."
+    }
+  ],
+  "status": "GROWTH_OBSERVED_ROOT_CAUSE_HOLD"
+}
