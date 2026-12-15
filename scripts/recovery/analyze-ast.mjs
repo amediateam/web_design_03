@@ -38,7 +38,7 @@ export function analyze(text, label) {
   const parsed=parse(text);
   if (!parsed.tree) return {label,parse:"FAIL",error:parsed.error};
   const {tree,sourceType}=parsed;
-  const modules=[], chunks=[], functions=[], calls=[], edges=[], dynamic=[], timelines=[], refs={}, nodeTypes={};
+  const modules=[], chunks=[], functions=[], calls=[], edges=[], dynamic=[], timelines=[], refs={}, nodeTypes={}, bootstrapCandidates=[], timeZones=[], optionRecords=[], functionEdges=[];
   const owners=new Map();
   // Only structurally verified webpack chunk registrations, not arbitrary numeric object keys.
   walk(tree,(n,anc)=>{
@@ -50,7 +50,7 @@ export function analyze(text, label) {
       let webpack = false;
       walk(receiver,x=>{ if((x.type==="Identifier" && /^webpackChunk/.test(x.name)) || (x.type==="Literal" && typeof x.value==="string" && /^webpackChunk/.test(x.value))) webpack=true; });
       if(!webpack) return;
-      const ids=a.elements[0].elements.map(numberId).filter(x=>x!==null);
+      const ids=a.elements[0].elements.map(x=>numberId(x) ?? (x?.type==="Literal" && typeof x.value==="string" && /^[a-zA-Z0-9_.-]{1,100}$/.test(x.value) ? x.value:null)).filter(x=>x!==null);
       chunks.push({ids,loc:loc(n)});
       for(const p of a.elements[1].properties) {
         const id=p.type==="Property" && !p.computed ? key(p.key) : null;
@@ -58,6 +58,11 @@ export function analyze(text, label) {
         const rec={id,chunkIds:ids,loc:loc(p.value),arity:p.value.params.length,requires:[]};
         modules.push(rec);owners.set(p.value,rec);
       }
+    }
+    if(n.type==="ObjectExpression") {
+      const factories=n.properties.filter(p=>p.type==="Property"&&!p.computed&&/^\d+$/.test(key(p.key)||"")&&fn(p.value));
+      if(factories.length && !owners.has(factories[0].value)) bootstrapCandidates.push({loc:loc(n),ids:factories.map(p=>key(p.key)),propertyCount:n.properties.length,confidence:"numeric-factory-object-candidate"});
+      for(const p of n.properties) if(p.type==="Property"&&key(p.key)==="timeZone"&&typeof p.value?.value==="string"&&/^[A-Za-z_]+\/[A-Za-z_]+(?:\/[A-Za-z_]+)?$/.test(p.value.value)) timeZones.push({value:p.value.value,loc:loc(p)});
     }
     if(fn(n)) {
       const name=functionName(n,anc);
@@ -83,7 +88,10 @@ export function analyze(text, label) {
     const ownerNode=anc.findLast(fn);
     const owner=ownerNode ? functionName(ownerNode,anc.slice(0,anc.indexOf(ownerNode))) : null;
     const rec={callee:callee && callee.length<120 ? callee : m,owner,loc:loc(n)};
+    if(n.callee.type==="Identifier" && owner && functions.some(f=>f.name===callee)) functionEdges.push({from:owner,to:callee,loc:loc(n),confidence:"name-reference-candidate"});
     if(callee && lib.test(callee)) {
+      const optionKeys=n.arguments.filter(a=>a?.type==="ObjectExpression").map(a=>({keys:a.properties.map(p=>safeSymbol(key(p.key))).filter(Boolean),scrollTriggerKeys:a.properties.filter(p=>key(p.key)==="scrollTrigger"&&p.value?.type==="ObjectExpression").flatMap(p=>p.value.properties.map(q=>safeSymbol(key(q.key))).filter(Boolean))}));
+      if(optionKeys.length)optionRecords.push({...rec,optionKeys});
       const group=callee.split(".")[0];refs[group]=(refs[group]||0)+1;
       if(group==="gsap" && ["timeline","to","from","fromTo","set","matchMedia"].includes(m)) {
         const selectors=n.arguments.map(a=>a?.type==="Literal"?safeSelector(a.value):null).filter(Boolean);
@@ -99,7 +107,7 @@ export function analyze(text, label) {
     if(m==="e" && numberId(n.arguments[0])!==null) dynamic.push({kind:"possible-webpack-chunk-load",chunk:numberId(n.arguments[0]),loc:loc(n)});
   });
   const summary={nodes:Object.values(nodeTypes).reduce((a,b)=>a+b,0),modules:modules.length,edges:edges.length,functions:functions.length,calls:calls.length,timelines:timelines.length,dynamic:dynamic.length,libraryRefs:refs,selectors:[...new Set(calls.map(c=>c.selector).filter(Boolean))].length};
-  return {label,parse:"PASS",sourceType,summary,chunks,modules,edges,functions,calls,timelines,dynamic,nodeTypes};
+  return {label,parse:"PASS",sourceType,summary,chunks,modules,edges,functions,calls,timelines,dynamic,nodeTypes,bootstrapCandidates,timeZones,optionRecords,functionEdges};
 }
 if(process.argv[1] && import.meta.url===pathToFileURL(process.argv[1]).href) {
   const [input,output,label]=process.argv.slice(2);

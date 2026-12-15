@@ -1,0 +1,28 @@
+name: Recovery V2 browser evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - 'scripts/recovery/browser_probe.py'
+      - '.github/workflows/recovery-browser.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/recovery/browser_probe.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-browser-v2
+          path: recovery-output/browser-v2.json
+          if-no-files-found: error

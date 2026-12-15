@@ -34,7 +34,7 @@ def main():
         for a in assets:
             meta,body=fetch(a["url"])
             result={"url":a["url"],"status":meta["status"],"bytes":meta.get("bytes"),"sha256":meta.get("sha256"),"v1_sha256":a["sha256"],"digest_match":meta.get("sha256")==a["sha256"],"units":[]}
-            if meta["status"]==200 and result["digest_match"]:
+            if meta["status"]==200 and "html" not in meta.get("type",""):
                 txt=body.decode("utf-8","replace")
                 p=Scripts();p.feed(txt) if txt.lstrip().startswith("<") else None
                 units=p.units or [txt]
@@ -53,16 +53,17 @@ def main():
     for a in report["assets"]:
         for u in a["units"]:
             for e in u.get("edges",[]):e["target_in_inventory"]=e["to"] in ids
-    report["totals"]={"asset_digest_matches":sum(a["digest_match"] for a in report["assets"]),"inline_page_digest_matches":sum(a["digest_match"] for a in report["inline"]),"parse_pass":sum(u["parse"]=="PASS" for u in all_units),"parse_fail":sum(u["parse"]!="PASS" for u in all_units),"unique_module_ids":len(ids),"module_records":sum(len(u.get("modules",[])) for u in all_units),"require_candidates":sum(len(u.get("edges",[])) for u in all_units),"resolved_require_candidates":sum(e.get("target_in_inventory",False) for u in all_units for e in u.get("edges",[]))}
+    report["totals"]={"asset_digest_matches":sum(a["digest_match"] for a in report["assets"]),"asset_drift":sum(not a["digest_match"] for a in report["assets"]),"inline_page_digest_matches":sum(a["digest_match"] for a in report["inline"]),"parse_pass":sum(u["parse"]=="PASS" for u in all_units),"parse_fail":sum(u["parse"]!="PASS" for u in all_units),"unique_module_ids":len(ids),"module_records":sum(len(u.get("modules",[])) for u in all_units),"require_candidates":sum(len(u.get("edges",[])) for u in all_units),"resolved_require_candidates":sum(e.get("target_in_inventory",False) for u in all_units for e in u.get("edges",[]))}
     (OUT/"ast-v2.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     print("AST_TOTALS "+json.dumps(report["totals"]))
     for a in report["assets"]+report["inline"]:
-        print("AST_ASSET "+json.dumps({k:v for k,v in a.items() if k!="units"}|{"units":[{k:v for k,v in u.items() if k in ("label","parse","error","summary","chunks")} for u in a["units"]]}))
+        print("AST_ASSET "+json.dumps({k:v for k,v in a.items() if k!="units"}|{"units":[{k:v for k,v in u.items() if k in ("label","parse","error","summary","chunks","timeZones")} for u in a["units"]]}))
         if a in report["assets"]:
             for u in a["units"]:
-                print("AST_MODULES "+json.dumps({"url":a["url"],"unit":u["label"],"modules":u.get("modules",[])}))
+                print("AST_MODULES "+json.dumps({"url":a["url"],"unit":u["label"],"modules":u.get("modules",[]),"bootstrapCandidates":u.get("bootstrapCandidates",[])}))
                 if "animations-footer" in a["url"]:
-                    print("AST_CUSTOM "+json.dumps({"url":a["url"],"unit":u["label"],"functions":u.get("functions",[]),"timelines":u.get("timelines",[]),"selectors":sorted(set(c["selector"] for c in u.get("calls",[]) if c.get("selector"))),"events":sorted(set(c["event"] for c in u.get("calls",[]) if c.get("event"))),"libraries":sorted(set(c["callee"] for c in u.get("calls",[]) if c.get("kind")=="library" and c.get("callee")))}))
-    if report["totals"]["asset_digest_matches"]!=5 or any(not a["units"] or any(u["parse"]!="PASS" for u in a["units"]) for a in report["assets"]):
+                    print("AST_CUSTOM "+json.dumps({"url":a["url"],"unit":u["label"],"functions":u.get("functions",[]),"timelines":u.get("timelines",[]),"selectors":sorted(set(c["selector"] for c in u.get("calls",[]) if c.get("selector"))),"events":sorted(set(c["event"] for c in u.get("calls",[]) if c.get("event"))),"libraries":sorted(set(c["callee"] for c in u.get("calls",[]) if c.get("kind")=="library" and c.get("callee"))),"timeZones":u.get("timeZones",[]),"optionRecords":u.get("optionRecords",[]),"functionEdges":u.get("functionEdges",[])}))
+    if any(not a["units"] or any(u["parse"]!="PASS" for u in a["units"]) for a in report["assets"]):
         raise SystemExit("Target analysis incomplete; inspect report")
+    if report["totals"]["asset_drift"]: print("EVIDENCE HOLD: changed asset analyzed as separate current snapshot; V1 identity not established.")
 if __name__=="__main__":main()
