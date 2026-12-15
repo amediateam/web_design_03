@@ -2,7 +2,7 @@ name: Recovery V13 controlled motion and geometry acceptance
 on:
   push:
     branches: [recovery/production-audit]
-    paths: ['.github/workflows/recovery-rc-v13.yml','scripts/recovery/geometry_local_v13.py','scripts/recovery/sphere-motion.test.mjs']
+    paths: ['.github/workflows/recovery-rc-v13.yml','scripts/recovery/geometry_local_v13.py','scripts/recovery/sphere-motion.test.mjs','src/features/scene/sphere-motion.ts']
   workflow_dispatch:
 permissions:
   contents: read

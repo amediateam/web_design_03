@@ -98,6 +98,222 @@
       "node": 176,
       "width": 1382.41,
       "height": 864
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 133,
+      "width": 240,
+      "height": 43.41
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 133,
+      "width": 240,
+      "height": 43.41
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 133,
+      "width": 240,
+      "height": 43.41
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 152,
+      "width": 737.28,
+      "height": 414.72
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 161,
+      "width": 737.28,
+      "height": 332.69
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 184,
+      "width": 737.28,
+      "height": 460.8
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 194,
+      "width": 737.28,
+      "height": 460.8
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 204,
+      "width": 737.28,
+      "height": 460.8
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 215,
+      "width": 737.28,
+      "height": 332.69
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 218,
+      "width": 737.28,
+      "height": 332.69
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 133,
+      "width": 240,
+      "height": 43.41
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 161,
+      "width": 1228.81,
+      "height": 553.72
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 184,
+      "width": 1228.81,
+      "height": 768
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 194,
+      "width": 1228.81,
+      "height": 768
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 204,
+      "width": 1228.81,
+      "height": 768
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 215,
+      "width": 1228.81,
+      "height": 553.72
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 218,
+      "width": 1228.81,
+      "height": 553.72
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 133,
+      "width": 240,
+      "height": 43.41
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 161,
+      "width": 1382.41,
+      "height": 622.94
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 184,
+      "width": 1382.41,
+      "height": 864
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 194,
+      "width": 1382.41,
+      "height": 864
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 204,
+      "width": 1382.41,
+      "height": 864
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 215,
+      "width": 1382.41,
+      "height": 622.94
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 218,
+      "width": 1382.41,
+      "height": 622.94
     }
   ],
   "reso": [
@@ -143,6 +359,105 @@
         900
       ],
       "node": 161,
+      "width": 1382.38,
+      "height": 1058.39
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 166,
+      "width": 344.98,
+      "height": 264.27
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 171,
+      "width": 344.98,
+      "height": 264.27
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 166,
+      "width": 358.8,
+      "height": 274.84
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 171,
+      "width": 358.8,
+      "height": 274.84
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 161,
+      "width": 737.27,
+      "height": 564.94
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 166,
+      "width": 737.27,
+      "height": 564.94
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 171,
+      "width": 737.27,
+      "height": 564.94
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 166,
+      "width": 1228.78,
+      "height": 940.8
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 171,
+      "width": 1228.78,
+      "height": 940.8
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 166,
+      "width": 1382.38,
+      "height": 1058.39
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 171,
       "width": 1382.38,
       "height": 1058.39
     }

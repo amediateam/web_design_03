@@ -1,6 +1,6 @@
 import type {Quaternion} from "./sphere-engine-math.ts";
 // Independent bounded motion policy. Do not infer original damping from one sampled trajectory.
-export const motionPolicy={responseMs:100,epsilonRad:.001,dragThresholdPx:8,maxDtMs:50} as const;
+export const motionPolicy={responseMs:60,epsilonRad:.001,dragThresholdPx:8,maxDtMs:50} as const;
 export function angularDistance(a:Quaternion,b:Quaternion):number{
  const dot=Math.abs(a.reduce((n,v,i)=>n+v*b[i],0));return 2*Math.acos(Math.min(1,dot));
 }
