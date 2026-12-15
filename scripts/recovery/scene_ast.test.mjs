@@ -1,0 +1,4 @@
+import test from "node:test";import assert from "node:assert/strict";import {analyze} from "./scene_ast.mjs";
+test("constructors and parameters",()=>{const r=analyze('function init(){const r=new THREE.WebGLRenderer({alpha:true,antialias:false});const c=new THREE.PerspectiveCamera(45,1,0.1,100);r.setPixelRatio(2);r.dispose()}');assert.equal(r.constructors.length,2);assert.equal(r.constructors[1].args[0].value,45);assert.equal(r.calls.length,2)});
+test("events and expressions",()=>{const r=analyze('window.addEventListener("pointermove",fn);window.removeEventListener("pointermove",fn);new THREE.PlaneGeometry(w,h);');assert.equal(r.calls[0].event,"pointermove");assert.equal(r.constructors[0].args[0].kind,"expression")});
+test("no source execution or shader text",()=>{const r=analyze('throw new Error("never");new THREE.ShaderMaterial({vertexShader:"protected shader"});');assert.equal(r.constructors.length,1);assert.ok(!JSON.stringify(r).includes("protected shader"))});

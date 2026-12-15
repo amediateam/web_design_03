@@ -1,0 +1,46 @@
+name: Recovery V6 scene evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - 'scripts/recovery/scene_*'
+      - '.github/workflows/recovery-scene.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node --test scripts/recovery/scene_ast.test.mjs
+      - run: python3 scripts/recovery/scene_static.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-scene-static-v6
+          path: recovery-output/scene-static-v6.json
+          if-no-files-found: error
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/recovery/scene_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-scene-browser-v6
+          path: recovery-output/scene-browser-v6.json
+          if-no-files-found: error
