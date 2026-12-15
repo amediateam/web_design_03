@@ -54,7 +54,16 @@
       "evidence": [
         "s0u0:4382"
       ],
-      "note": "Swiper config observed; click transition pending browser evidence."
+      "note": "Active class and Swiper realIndex changed 0→1. Intermediate geometry, autoplay and other slide transitions HOLD.",
+      "status": "OBSERVED_SELECTION_SUBSET",
+      "transitions": [
+        {
+          "event": "click-second-tab",
+          "from": 0,
+          "to": 1,
+          "observedProfiles": 4
+        }
+      ]
     },
     {
       "id": "preloader",

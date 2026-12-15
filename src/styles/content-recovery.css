@@ -10,3 +10,11 @@
 @media(max-width:991px){.recovery-collection{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:767px){.recovery-collection,.testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
 @media(max-width:479px){.collection-projects,.testimonial-grid{grid-template-columns:minmax(0,1fr);}}
+
+/* Manual testimonial selection: no autoplay, no guessed 3D transition. */
+.testimonial-control .testimonial-grid{display:block;}
+.testimonial-control [role=tab]{border:1px solid var(--recovery-line);padding:.6rem .8rem;cursor:pointer;font-size:max(14px,1rem);}
+.testimonial-control [role=tab][aria-selected=true]{background:var(--ink-home);color:var(--surface-home);}
+.testimonial-control [hidden]{display:none!important;}
+.testimonial-control [role=tab]:focus-visible,.testimonial-control [role=tabpanel]:focus-visible{outline:2px solid currentColor;outline-offset:3px;}
+@media(prefers-reduced-motion:reduce){.testimonial-control *{animation:none!important;transition:none!important;}}
