@@ -1,0 +1,57 @@
+name: Recovery V11 targeted geometry and sphere model
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/sphere_v11.py','scripts/recovery/geometry_candidate_v11.py','.github/workflows/recovery-sphere-v11.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [sphere-desktop,sphere-mobile,baseline-elmento,baseline-gotbit,candidate-elmento,candidate-gotbit]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - if: startsWith(matrix.group, 'baseline-')
+        run: git restore --source=599080e382e789fdd52ae18676b823d8f7d0d594 -- 'src/app/projects/[slug]/page.tsx' src/styles/content-recovery.css
+      - run: npm ci
+      - run: node --experimental-strip-types --test scripts/recovery/sphere-layout.test.mjs
+      - run: npm run lint
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Probe
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v11-sphere.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          group="${{ matrix.group }}"
+          case "$group" in
+            sphere-*) python scripts/recovery/sphere_v11.py "${group#sphere-}" ;;
+            *) python scripts/recovery/geometry_candidate_v11.py "${group##*-}" ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v11-${{ matrix.group }}
+          path: recovery-output/*v11.json
+          if-no-files-found: warn

@@ -18,3 +18,15 @@
 .testimonial-control [hidden]{display:none!important;}
 .testimonial-control [role=tab]:focus-visible,.testimonial-control [role=tabpanel]:focus-visible{outline:2px solid currentColor;outline-offset:3px;}
 @media(prefers-reduced-motion:reduce){.testimonial-control *{animation:none!important;transition:none!important;}}
+
+/* V11 geometry candidate: measured nonzero aspect ratios; original media withheld.
+   Deliberately do not reproduce original overflow or zero-height unloaded images. */
+[data-case-slug="gotbit"] [data-source-node="87"] .media-placeholder{aspect-ratio:375/159;}
+[data-case-slug="gotbit"] [data-source-node="120"] .media-placeholder{aspect-ratio:344.98/178.02;}
+@media(min-width:768px) and (max-width:991px){
+  [data-case-slug="gotbit"] :is([data-source-node="87"],[data-source-node="120"]){padding-inline:2vw;}
+}
+@media(max-width:479px){
+  [data-case-slug="gotbit"] [data-source-node="87"] .media-placeholder{margin-inline:calc(-1 * max(12px,var(--recovery-gutter)));}
+  [data-case-slug="elmento"] :is([data-source-node="110"],[data-source-node="152"],[data-source-node="161"],[data-source-node="184"],[data-source-node="194"],[data-source-node="204"],[data-source-node="215"],[data-source-node="218"]) .media-placeholder{aspect-ratio:345/259.86;}
+}

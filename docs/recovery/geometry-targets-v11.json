@@ -1,0 +1,240 @@
+{
+  "elmento": [
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 110,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 152,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 161,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 184,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 194,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 204,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 215,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 218,
+      "width": 345,
+      "height": 259.86
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 110,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 152,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 161,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 184,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 194,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 204,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 215,
+      "width": 358.81,
+      "height": 270.08
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 218,
+      "width": 358.81,
+      "height": 270.08
+    }
+  ],
+  "gotbit": [
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 87,
+      "width": 375,
+      "height": 159
+    },
+    {
+      "viewport": [
+        375,
+        812
+      ],
+      "node": 120,
+      "width": 344.98,
+      "height": 178.02
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 87,
+      "width": 389.98,
+      "height": 165.34
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "node": 120,
+      "width": 358.77,
+      "height": 185.13
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 87,
+      "width": 737.27,
+      "height": 312.42
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "node": 120,
+      "width": 737.25,
+      "height": 379.69
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 87,
+      "width": 1228.75,
+      "height": 520.69
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "node": 120,
+      "width": 1228.78,
+      "height": 633.59
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 87,
+      "width": 1382.36,
+      "height": 585.78
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "node": 120,
+      "width": 1382.39,
+      "height": 712.8
+    }
+  ]
+}
