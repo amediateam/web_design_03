@@ -1,0 +1,30 @@
+name: Recovery V13 Lenis case runtime
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/lenis_v13.py','.github/workflows/recovery-lenis-v13.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        slug: [elmento,gotbit,reso]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/recovery/lenis_v13.py ${{ matrix.slug }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v13-lenis-${{ matrix.slug }}
+          path: recovery-output/lenis-*-v13.json
+          if-no-files-found: warn
