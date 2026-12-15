@@ -1,0 +1,49 @@
+name: Next.js bootstrap
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/bootstrap.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nextjs-bootstrap
+  cancel-in-progress: false
+jobs:
+  bootstrap:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Generate, validate and commit official starter
+        env:
+          CI: 'true'
+          NEXT_TELEMETRY_DISABLED: '1'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -f package.json ]; then
+            echo "Project already initialized; refusing to overwrite."
+            exit 0
+          fi
+          if [ "$(git ls-files | grep -v '^.github/workflows/bootstrap.yml$' | wc -l)" -ne 0 ]; then
+            echo "Repository has additional tracked files; refusing to overwrite."
+            exit 1
+          fi
+          cd "$RUNNER_TEMP"
+          npx --yes create-next-app@latest web-design-03 --typescript --tailwind --eslint --app --src-dir --use-npm --import-alias "@/*" --disable-git --yes
+          cd web-design-03
+          npm run lint
+          npx tsc --noEmit
+          npm run build
+          rsync -a --exclude=node_modules --exclude=.next --exclude='*.tsbuildinfo' ./ "$GITHUB_WORKSPACE/"
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --all
+          git commit -m "Initialize official Next.js starter"
+          git push origin HEAD:main
