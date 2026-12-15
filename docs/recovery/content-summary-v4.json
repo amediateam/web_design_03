@@ -1,0 +1,817 @@
+{
+  "run": 49468690673,
+  "pages": [
+    {
+      "url": "https://www.relate.studio/",
+      "status": 200,
+      "sha256": "90a1ad982f2aa82a8cb8bd14e1e49fde1977737ffcb0dc1b4fd7dafb49cde3c6",
+      "digest_match": true,
+      "node_count": 1249,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 19,
+        "link": 6,
+        "title": 1,
+        "script": 26,
+        "style": 11,
+        "body": 1,
+        "div": 712,
+        "a": 48,
+        "svg": 92,
+        "path": 126,
+        "rect": 13,
+        "img": 87,
+        "h2": 1,
+        "br": 4,
+        "video": 31,
+        "source": 40,
+        "h3": 16,
+        "p": 11,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 22,
+        "testimonials-tab": 4,
+        "swiper-partner-card": 13,
+        "cases_media-wrap": 16,
+        "new-header-wrapper": 1,
+        "small-menu": 1,
+        "team-wrapper": 1,
+        "mwg_effect020": 1,
+        "w-dyn-list": 5,
+        "w-dyn-items": 5,
+        "w-dyn-item": 59,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 39
+      },
+      "project_links": {},
+      "responsive": {
+        "srcset": 1
+      },
+      "image_attributes": {
+        "alt": 87,
+        "loading": 87,
+        "sizes": 1,
+        "srcset": 1,
+        "width": 12,
+        "height": 12
+      },
+      "video_attributes": {
+        "autoplay": 31,
+        "muted": 31,
+        "loop": 31,
+        "playsinline": 31,
+        "preload": 16,
+        "poster": 16
+      },
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 108,
+      "role_counts": {
+        "section": 7,
+        "interaction-anchor": 32,
+        "cms-list": 5,
+        "cms-items": 5,
+        "cms-item": 59
+      },
+      "section_candidates": [
+        {
+          "node": 40,
+          "classes": [
+            "section-partners-styles",
+            "w-embed"
+          ]
+        },
+        {
+          "node": 101,
+          "classes": [
+            "section-hero",
+            "section-hero-spehre"
+          ]
+        },
+        {
+          "node": 110,
+          "classes": [
+            "section-partners"
+          ]
+        },
+        {
+          "node": 543,
+          "classes": [
+            "section-about"
+          ]
+        },
+        {
+          "node": 688,
+          "classes": [
+            "section-cases"
+          ]
+        },
+        {
+          "node": 921,
+          "classes": [
+            "section-testimonials"
+          ]
+        },
+        {
+          "node": 1015,
+          "classes": [
+            "section-footer"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/elmento",
+      "status": 200,
+      "sha256": "db58046484d845db9ca7fe8522aaecd524b8a698955915d6d61095a89e7eb1c2",
+      "digest_match": true,
+      "node_count": 349,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 12,
+        "link": 6,
+        "title": 1,
+        "script": 21,
+        "body": 1,
+        "div": 124,
+        "style": 16,
+        "a": 20,
+        "h5": 5,
+        "svg": 1,
+        "path": 1,
+        "span": 12,
+        "section": 33,
+        "p": 40,
+        "h1": 1,
+        "h3": 8,
+        "video": 6,
+        "source": 12,
+        "h4": 1,
+        "img": 21,
+        "h2": 2,
+        "br": 1,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 0,
+        "testimonials-tab": 0,
+        "swiper-partner-card": 0,
+        "cases_media-wrap": 0,
+        "new-header-wrapper": 0,
+        "small-menu": 0,
+        "team-wrapper": 0,
+        "mwg_effect020": 0,
+        "w-dyn-list": 0,
+        "w-dyn-items": 0,
+        "w-dyn-item": 0,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 0
+      },
+      "project_links": {
+        "/projects/elmento": 5,
+        "/projects/reso": 1
+      },
+      "responsive": {
+        "srcset": 14
+      },
+      "image_attributes": {
+        "alt": 21,
+        "loading": 21,
+        "sizes": 14,
+        "srcset": 14
+      },
+      "video_attributes": {
+        "autoplay": 6,
+        "muted": 6,
+        "loop": 6,
+        "playsinline": 6
+      },
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 33,
+      "role_counts": {
+        "section": 33
+      },
+      "section_candidates": [
+        {
+          "node": 82,
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 98,
+          "classes": [
+            "section",
+            "section-image-case-cover"
+          ]
+        },
+        {
+          "node": 104,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 107,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 110,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 113,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 116,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 133,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 137,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 140,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 149,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 152,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 155,
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 161,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 164,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 167,
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 173,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 176,
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 182,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 184,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 187,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 192,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 194,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 197,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 202,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 204,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 207,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 212,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 215,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 218,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 221,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 235,
+          "classes": [
+            "section",
+            "section-projects-other-row"
+          ]
+        },
+        {
+          "node": 265,
+          "classes": [
+            "section",
+            "section-footer",
+            "footer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/gotbit",
+      "status": 200,
+      "sha256": "36a5d4f6861a7982d583edd212f9086362dfdf0cdffa7353facb53ca459bfa07",
+      "digest_match": true,
+      "node_count": 148,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 12,
+        "link": 6,
+        "title": 1,
+        "script": 19,
+        "body": 1,
+        "div": 44,
+        "style": 8,
+        "a": 9,
+        "h5": 5,
+        "svg": 1,
+        "path": 1,
+        "span": 4,
+        "section": 7,
+        "p": 14,
+        "h1": 1,
+        "img": 5,
+        "h4": 6,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 0,
+        "testimonials-tab": 0,
+        "swiper-partner-card": 0,
+        "cases_media-wrap": 0,
+        "new-header-wrapper": 0,
+        "small-menu": 0,
+        "team-wrapper": 0,
+        "mwg_effect020": 0,
+        "w-dyn-list": 0,
+        "w-dyn-items": 0,
+        "w-dyn-item": 0,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 0
+      },
+      "project_links": {
+        "/projects/gotbit": 5
+      },
+      "responsive": {
+        "srcset": 5
+      },
+      "image_attributes": {
+        "alt": 5,
+        "loading": 5,
+        "sizes": 5,
+        "srcset": 5,
+        "width": 3
+      },
+      "video_attributes": {},
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 7,
+      "role_counts": {
+        "section": 7
+      },
+      "section_candidates": [
+        {
+          "node": 82,
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 87,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 90,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 103,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 106,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 120,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 124,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/reso",
+      "status": 200,
+      "sha256": "3e355aefdcae286af587fc0e2880283defbd29a656e7b0eb3eecfbc568c89a0c",
+      "digest_match": true,
+      "node_count": 324,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 12,
+        "link": 6,
+        "title": 1,
+        "script": 21,
+        "body": 1,
+        "div": 113,
+        "style": 16,
+        "a": 20,
+        "h5": 17,
+        "svg": 1,
+        "path": 1,
+        "span": 12,
+        "section": 18,
+        "p": 50,
+        "h1": 1,
+        "h3": 8,
+        "video": 2,
+        "source": 4,
+        "h4": 6,
+        "img": 7,
+        "h2": 2,
+        "br": 1,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 0,
+        "testimonials-tab": 0,
+        "swiper-partner-card": 0,
+        "cases_media-wrap": 0,
+        "new-header-wrapper": 0,
+        "small-menu": 0,
+        "team-wrapper": 0,
+        "mwg_effect020": 0,
+        "w-dyn-list": 0,
+        "w-dyn-items": 0,
+        "w-dyn-item": 0,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 0
+      },
+      "project_links": {
+        "/projects/reso": 5
+      },
+      "responsive": {
+        "srcset": 3
+      },
+      "image_attributes": {
+        "alt": 7,
+        "loading": 7,
+        "sizes": 3,
+        "srcset": 3
+      },
+      "video_attributes": {
+        "autoplay": 2,
+        "muted": 2,
+        "loop": 2,
+        "playsinline": 2
+      },
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 18,
+      "role_counts": {
+        "section": 18
+      },
+      "section_candidates": [
+        {
+          "node": 82,
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 98,
+          "classes": [
+            "section",
+            "section-image-case-cover"
+          ]
+        },
+        {
+          "node": 104,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 114,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 117,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 130,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 146,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 159,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 161,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 164,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 166,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 169,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 171,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 174,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 191,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 204,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 214,
+          "classes": [
+            "section",
+            "section-projects-other-row"
+          ]
+        },
+        {
+          "node": 240,
+          "classes": [
+            "section",
+            "section-footer",
+            "footer-case"
+          ]
+        }
+      ]
+    }
+  ],
+  "css": {
+    "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/css/relate-studio.webflow.shared.9b5058ad4.min.css",
+    "status": 200,
+    "sha256": "1a76f0340d7d372ac22254e79db3f53ed97859a650ffb0eb7a86b7b553c76254",
+    "digest_match": true
+  },
+  "asset_count": 311,
+  "edge_count": 399,
+  "asset_extensions": {
+    ".css": 1,
+    ".png": 6,
+    ".svg": 30,
+    "(none)": 6,
+    ".avif": 59,
+    ".jpeg": 2,
+    ".jpg": 14,
+    ".mp4": 23,
+    ".webm": 15,
+    ".mov": 9,
+    ".js": 13,
+    ".html": 1,
+    ".txt": 1,
+    ".webp": 129,
+    ".otf": 2
+  },
+  "edge_kinds": {
+    "link:href": 20,
+    "script:src": 46,
+    "img:src": 120,
+    "img:srcset": 126,
+    "video:poster": 11,
+    "source:src": 51,
+    "iframe:src": 4,
+    "stylesheet:url": 21
+  },
+  "asset_hosts": {
+    "cdn.prod.website-files.com": 250,
+    "www.relate.studio": 1,
+    "pub-4850f00d2db54b57aacdbffc25357405.r2.dev": 11,
+    "pub-58acd61005124a0abff7ca5eb1adbe37.r2.dev": 24,
+    "d3e54v103j8qbb.cloudfront.net": 1,
+    "www.googletagmanager.com": 2,
+    "cdnjs.cloudflare.com": 1,
+    "cdn.jsdelivr.net": 4,
+    "unpkg.com": 1,
+    "relate-studio-website.s3.eu-north-1.amazonaws.com": 12,
+    "(inline)": 4
+  }
+}

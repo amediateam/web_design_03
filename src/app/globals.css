@@ -1,3 +1,4 @@
 @import "tailwindcss";
 @import "../styles/design-tokens.css";
 @import "../styles/recovery.css";
+@import "../styles/content-recovery.css";

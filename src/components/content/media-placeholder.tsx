@@ -1,0 +1,2 @@
+type Props = { kind: "image" | "video" | "cover" | "portrait" | "logo"; label: string };
+export function MediaPlaceholder({kind,label}:Props){return <div className={"media-placeholder media-"+kind} data-recovery-media={kind} role="img" aria-label={label+" — asset not licensed"}><span aria-hidden="true">{kind==="video"?"VIDEO":kind.toUpperCase()}</span><small>Asset pending rights clearance</small></div>}

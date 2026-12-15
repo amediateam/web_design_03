@@ -1,6 +1,4 @@
-import { StudioIntro } from "@/components/sections/studio-intro";
-import { ProjectGrid } from "@/components/sections/project-grid";
-import { PendingSection } from "@/components/sections/pending-section";
-export default function HomePage() {
-  return <><StudioIntro/><ProjectGrid/><PendingSection id="team" title="Team"/><PendingSection id="testimonials" title="Testimonials"/></>;
-}
+import { SiteHeader } from "@/components/layout/site-header";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { HomeSections } from "@/features/content/home-sections";
+export default function HomePage(){return <><SiteHeader/><main id="content"><HomeSections/></main><SiteFooter/></>}

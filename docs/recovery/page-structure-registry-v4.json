@@ -1,0 +1,2856 @@
+{
+  "run": 49468690673,
+  "summary": [
+    {
+      "url": "https://www.relate.studio/",
+      "status": 200,
+      "sha256": "90a1ad982f2aa82a8cb8bd14e1e49fde1977737ffcb0dc1b4fd7dafb49cde3c6",
+      "digest_match": true,
+      "node_count": 1249,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 19,
+        "link": 6,
+        "title": 1,
+        "script": 26,
+        "style": 11,
+        "body": 1,
+        "div": 712,
+        "a": 48,
+        "svg": 92,
+        "path": 126,
+        "rect": 13,
+        "img": 87,
+        "h2": 1,
+        "br": 4,
+        "video": 31,
+        "source": 40,
+        "h3": 16,
+        "p": 11,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 22,
+        "testimonials-tab": 4,
+        "swiper-partner-card": 13,
+        "cases_media-wrap": 16,
+        "new-header-wrapper": 1,
+        "small-menu": 1,
+        "team-wrapper": 1,
+        "mwg_effect020": 1,
+        "w-dyn-list": 5,
+        "w-dyn-items": 5,
+        "w-dyn-item": 59,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 39
+      },
+      "project_links": {},
+      "responsive": {
+        "srcset": 1
+      },
+      "image_attributes": {
+        "alt": 87,
+        "loading": 87,
+        "sizes": 1,
+        "srcset": 1,
+        "width": 12,
+        "height": 12
+      },
+      "video_attributes": {
+        "autoplay": 31,
+        "muted": 31,
+        "loop": 31,
+        "playsinline": 31,
+        "preload": 16,
+        "poster": 16
+      },
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 108,
+      "role_counts": {
+        "section": 7,
+        "interaction-anchor": 32,
+        "cms-list": 5,
+        "cms-items": 5,
+        "cms-item": 59
+      },
+      "section_candidates": [
+        {
+          "node": 40,
+          "classes": [
+            "section-partners-styles",
+            "w-embed"
+          ]
+        },
+        {
+          "node": 101,
+          "classes": [
+            "section-hero",
+            "section-hero-spehre"
+          ]
+        },
+        {
+          "node": 110,
+          "classes": [
+            "section-partners"
+          ]
+        },
+        {
+          "node": 543,
+          "classes": [
+            "section-about"
+          ]
+        },
+        {
+          "node": 688,
+          "classes": [
+            "section-cases"
+          ]
+        },
+        {
+          "node": 921,
+          "classes": [
+            "section-testimonials"
+          ]
+        },
+        {
+          "node": 1015,
+          "classes": [
+            "section-footer"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/elmento",
+      "status": 200,
+      "sha256": "db58046484d845db9ca7fe8522aaecd524b8a698955915d6d61095a89e7eb1c2",
+      "digest_match": true,
+      "node_count": 349,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 12,
+        "link": 6,
+        "title": 1,
+        "script": 21,
+        "body": 1,
+        "div": 124,
+        "style": 16,
+        "a": 20,
+        "h5": 5,
+        "svg": 1,
+        "path": 1,
+        "span": 12,
+        "section": 33,
+        "p": 40,
+        "h1": 1,
+        "h3": 8,
+        "video": 6,
+        "source": 12,
+        "h4": 1,
+        "img": 21,
+        "h2": 2,
+        "br": 1,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 0,
+        "testimonials-tab": 0,
+        "swiper-partner-card": 0,
+        "cases_media-wrap": 0,
+        "new-header-wrapper": 0,
+        "small-menu": 0,
+        "team-wrapper": 0,
+        "mwg_effect020": 0,
+        "w-dyn-list": 0,
+        "w-dyn-items": 0,
+        "w-dyn-item": 0,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 0
+      },
+      "project_links": {
+        "/projects/elmento": 5,
+        "/projects/reso": 1
+      },
+      "responsive": {
+        "srcset": 14
+      },
+      "image_attributes": {
+        "alt": 21,
+        "loading": 21,
+        "sizes": 14,
+        "srcset": 14
+      },
+      "video_attributes": {
+        "autoplay": 6,
+        "muted": 6,
+        "loop": 6,
+        "playsinline": 6
+      },
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 33,
+      "role_counts": {
+        "section": 33
+      },
+      "section_candidates": [
+        {
+          "node": 82,
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 98,
+          "classes": [
+            "section",
+            "section-image-case-cover"
+          ]
+        },
+        {
+          "node": 104,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 107,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 110,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 113,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 116,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 133,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 137,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 140,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 149,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 152,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 155,
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 161,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 164,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 167,
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 173,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 176,
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 182,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 184,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 187,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 192,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 194,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 197,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 202,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 204,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 207,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 212,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 215,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 218,
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 221,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 235,
+          "classes": [
+            "section",
+            "section-projects-other-row"
+          ]
+        },
+        {
+          "node": 265,
+          "classes": [
+            "section",
+            "section-footer",
+            "footer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/gotbit",
+      "status": 200,
+      "sha256": "36a5d4f6861a7982d583edd212f9086362dfdf0cdffa7353facb53ca459bfa07",
+      "digest_match": true,
+      "node_count": 148,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 12,
+        "link": 6,
+        "title": 1,
+        "script": 19,
+        "body": 1,
+        "div": 44,
+        "style": 8,
+        "a": 9,
+        "h5": 5,
+        "svg": 1,
+        "path": 1,
+        "span": 4,
+        "section": 7,
+        "p": 14,
+        "h1": 1,
+        "img": 5,
+        "h4": 6,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 0,
+        "testimonials-tab": 0,
+        "swiper-partner-card": 0,
+        "cases_media-wrap": 0,
+        "new-header-wrapper": 0,
+        "small-menu": 0,
+        "team-wrapper": 0,
+        "mwg_effect020": 0,
+        "w-dyn-list": 0,
+        "w-dyn-items": 0,
+        "w-dyn-item": 0,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 0
+      },
+      "project_links": {
+        "/projects/gotbit": 5
+      },
+      "responsive": {
+        "srcset": 5
+      },
+      "image_attributes": {
+        "alt": 5,
+        "loading": 5,
+        "sizes": 5,
+        "srcset": 5,
+        "width": 3
+      },
+      "video_attributes": {},
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 7,
+      "role_counts": {
+        "section": 7
+      },
+      "section_candidates": [
+        {
+          "node": 82,
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 87,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 90,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 103,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 106,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 120,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 124,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/reso",
+      "status": 200,
+      "sha256": "3e355aefdcae286af587fc0e2880283defbd29a656e7b0eb3eecfbc568c89a0c",
+      "digest_match": true,
+      "node_count": 324,
+      "counts": {
+        "html": 1,
+        "head": 1,
+        "meta": 12,
+        "link": 6,
+        "title": 1,
+        "script": 21,
+        "body": 1,
+        "div": 113,
+        "style": 16,
+        "a": 20,
+        "h5": 17,
+        "svg": 1,
+        "path": 1,
+        "span": 12,
+        "section": 18,
+        "p": 50,
+        "h1": 1,
+        "h3": 8,
+        "video": 2,
+        "source": 4,
+        "h4": 6,
+        "img": 7,
+        "h2": 2,
+        "br": 1,
+        "noscript": 1,
+        "iframe": 1
+      },
+      "anchors": {
+        "team-item": 0,
+        "testimonials-tab": 0,
+        "swiper-partner-card": 0,
+        "cases_media-wrap": 0,
+        "new-header-wrapper": 0,
+        "small-menu": 0,
+        "team-wrapper": 0,
+        "mwg_effect020": 0,
+        "w-dyn-list": 0,
+        "w-dyn-items": 0,
+        "w-dyn-item": 0,
+        "w-dyn-empty": 0,
+        "project-card": 0,
+        "swiper-slide": 0
+      },
+      "project_links": {
+        "/projects/reso": 5
+      },
+      "responsive": {
+        "srcset": 3
+      },
+      "image_attributes": {
+        "alt": 7,
+        "loading": 7,
+        "sizes": 3,
+        "srcset": 3
+      },
+      "video_attributes": {
+        "autoplay": 2,
+        "muted": 2,
+        "loop": 2,
+        "playsinline": 2
+      },
+      "cms_status": "MARKUP_ONLY",
+      "group_count": 18,
+      "role_counts": {
+        "section": 18
+      },
+      "section_candidates": [
+        {
+          "node": 82,
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 98,
+          "classes": [
+            "section",
+            "section-image-case-cover"
+          ]
+        },
+        {
+          "node": 104,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 114,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 117,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 130,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 146,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 159,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 161,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 164,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 166,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 169,
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 171,
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 174,
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 191,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 204,
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 214,
+          "classes": [
+            "section",
+            "section-projects-other-row"
+          ]
+        },
+        {
+          "node": 240,
+          "classes": [
+            "section",
+            "section-footer",
+            "footer-case"
+          ]
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "url": "https://www.relate.studio/",
+      "groups": [
+        {
+          "node": 40,
+          "parent": 35,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-partners-styles",
+            "w-embed"
+          ]
+        },
+        {
+          "node": 46,
+          "parent": 45,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "new-header-wrapper"
+          ]
+        },
+        {
+          "node": 76,
+          "parent": 45,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "small-menu"
+          ]
+        },
+        {
+          "node": 101,
+          "parent": 45,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-hero",
+            "section-hero-spehre"
+          ]
+        },
+        {
+          "node": 110,
+          "parent": 45,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-partners"
+          ]
+        },
+        {
+          "node": 112,
+          "parent": 111,
+          "role": "cms-list",
+          "tag": "div",
+          "classes": [
+            "carousel-horizontal",
+            "w-dyn-list"
+          ]
+        },
+        {
+          "node": 113,
+          "parent": 112,
+          "role": "cms-items",
+          "tag": "div",
+          "classes": [
+            "carousel-horizontal-content",
+            "w-dyn-items"
+          ]
+        },
+        {
+          "node": 114,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 115,
+          "parent": 114,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 147,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 148,
+          "parent": 147,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 180,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 181,
+          "parent": 180,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 213,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 214,
+          "parent": 213,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 246,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 247,
+          "parent": 246,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 279,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 280,
+          "parent": 279,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 312,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 313,
+          "parent": 312,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 345,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 346,
+          "parent": 345,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 378,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 379,
+          "parent": 378,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 411,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 412,
+          "parent": 411,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 444,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 445,
+          "parent": 444,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 477,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 478,
+          "parent": 477,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 510,
+          "parent": 113,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "partner-slide",
+            "swiper-slide-active",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 511,
+          "parent": 510,
+          "role": "interaction-anchor",
+          "tag": "a",
+          "classes": [
+            "swiper-partner-card",
+            "w-inline-block"
+          ]
+        },
+        {
+          "node": 543,
+          "parent": 45,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-about"
+          ]
+        },
+        {
+          "node": 551,
+          "parent": 550,
+          "role": "cms-list",
+          "tag": "div",
+          "classes": [
+            "team-cms",
+            "w-dyn-list"
+          ]
+        },
+        {
+          "node": 552,
+          "parent": 551,
+          "role": "cms-items",
+          "tag": "div",
+          "classes": [
+            "swiper-wrapper",
+            "team-wrapper",
+            "w-dyn-items"
+          ]
+        },
+        {
+          "node": 553,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 559,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 565,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 571,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 577,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 583,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 589,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 595,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 601,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 607,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 613,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 619,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 625,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 631,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 637,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 643,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 649,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 655,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 661,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 667,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 673,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 679,
+          "parent": 552,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "team-item",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 688,
+          "parent": 45,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-cases"
+          ]
+        },
+        {
+          "node": 695,
+          "parent": 694,
+          "role": "cms-list",
+          "tag": "div",
+          "classes": [
+            "collection-list-wrapper",
+            "w-dyn-list"
+          ]
+        },
+        {
+          "node": 696,
+          "parent": 695,
+          "role": "cms-items",
+          "tag": "div",
+          "classes": [
+            "cases_grid-wrap",
+            "w-dyn-items"
+          ]
+        },
+        {
+          "node": 697,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-70-1"
+          ]
+        },
+        {
+          "node": 699,
+          "parent": 698,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 711,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-33-3"
+          ]
+        },
+        {
+          "node": 713,
+          "parent": 712,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 725,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-full"
+          ]
+        },
+        {
+          "node": 727,
+          "parent": 726,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 739,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-30-1"
+          ]
+        },
+        {
+          "node": 741,
+          "parent": 740,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 753,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-30-2"
+          ]
+        },
+        {
+          "node": 755,
+          "parent": 754,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 767,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-full"
+          ]
+        },
+        {
+          "node": 769,
+          "parent": 768,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 781,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-70-1"
+          ]
+        },
+        {
+          "node": 783,
+          "parent": 782,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 795,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-33-3"
+          ]
+        },
+        {
+          "node": 797,
+          "parent": 796,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 809,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-full"
+          ]
+        },
+        {
+          "node": 811,
+          "parent": 810,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 823,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-50-1"
+          ]
+        },
+        {
+          "node": 825,
+          "parent": 824,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 837,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-50-2"
+          ]
+        },
+        {
+          "node": 839,
+          "parent": 838,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 851,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-33-1"
+          ]
+        },
+        {
+          "node": 853,
+          "parent": 852,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 865,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-30-2"
+          ]
+        },
+        {
+          "node": 867,
+          "parent": 866,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 879,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-full"
+          ]
+        },
+        {
+          "node": 881,
+          "parent": 880,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 893,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-70-1"
+          ]
+        },
+        {
+          "node": 895,
+          "parent": 894,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 907,
+          "parent": 696,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "cases_grid-item",
+            "w-dyn-item",
+            "grid-span-33-3"
+          ]
+        },
+        {
+          "node": 909,
+          "parent": 908,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "cases_media-wrap"
+          ]
+        },
+        {
+          "node": 921,
+          "parent": 45,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-testimonials"
+          ]
+        },
+        {
+          "node": 926,
+          "parent": 924,
+          "role": "cms-list",
+          "tag": "div",
+          "classes": [
+            "testimonials-slider",
+            "w-dyn-list"
+          ]
+        },
+        {
+          "node": 927,
+          "parent": 926,
+          "role": "cms-items",
+          "tag": "div",
+          "classes": [
+            "swiper-wrapper",
+            "testimonial-swiper-wrapper",
+            "w-dyn-items"
+          ]
+        },
+        {
+          "node": 928,
+          "parent": 927,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "swiper-slide-testimonials",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 933,
+          "parent": 927,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "swiper-slide-testimonials",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 941,
+          "parent": 927,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "swiper-slide-testimonials",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 944,
+          "parent": 927,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "swiper-slide",
+            "swiper-slide-testimonials",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 947,
+          "parent": 924,
+          "role": "cms-list",
+          "tag": "div",
+          "classes": [
+            "testimonial-slider-tabs",
+            "w-dyn-list"
+          ]
+        },
+        {
+          "node": 948,
+          "parent": 947,
+          "role": "cms-items",
+          "tag": "div",
+          "classes": [
+            "testimonials-tabs-wrapper",
+            "w-dyn-items"
+          ]
+        },
+        {
+          "node": 949,
+          "parent": 948,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "testimonials-tab",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 965,
+          "parent": 948,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "testimonials-tab",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 981,
+          "parent": 948,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "testimonials-tab",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 997,
+          "parent": 948,
+          "role": "cms-item",
+          "tag": "div",
+          "classes": [
+            "testimonials-tab",
+            "w-dyn-item"
+          ]
+        },
+        {
+          "node": 1015,
+          "parent": 45,
+          "role": "section",
+          "tag": "div",
+          "classes": [
+            "section-footer"
+          ]
+        },
+        {
+          "node": 1018,
+          "parent": 1017,
+          "role": "interaction-anchor",
+          "tag": "div",
+          "classes": [
+            "mwg_effect020"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/elmento",
+      "groups": [
+        {
+          "node": 82,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 98,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case-cover"
+          ]
+        },
+        {
+          "node": 104,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 107,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 110,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 113,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 116,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 133,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 137,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 140,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 149,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 152,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 155,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 161,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 164,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 167,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 173,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 176,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-video-case"
+          ]
+        },
+        {
+          "node": 182,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 184,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 187,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 192,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 194,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 197,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 202,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 204,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 207,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 212,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 215,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 218,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case",
+            "image-zoom-in"
+          ]
+        },
+        {
+          "node": 221,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 235,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-projects-other-row"
+          ]
+        },
+        {
+          "node": 265,
+          "parent": 25,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-footer",
+            "footer-case"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/gotbit",
+      "groups": [
+        {
+          "node": 82,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 87,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 90,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 103,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 106,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 120,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 124,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/reso",
+      "groups": [
+        {
+          "node": 82,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "hero-case"
+          ]
+        },
+        {
+          "node": 98,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case-cover"
+          ]
+        },
+        {
+          "node": 104,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 114,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 117,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 130,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 146,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 159,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 161,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 164,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 166,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 169,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text",
+            "padding-bot"
+          ]
+        },
+        {
+          "node": 171,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-image-case"
+          ]
+        },
+        {
+          "node": 174,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-text"
+          ]
+        },
+        {
+          "node": 191,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 204,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-case-highlight"
+          ]
+        },
+        {
+          "node": 214,
+          "parent": 81,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-projects-other-row"
+          ]
+        },
+        {
+          "node": 240,
+          "parent": 25,
+          "role": "section",
+          "tag": "section",
+          "classes": [
+            "section",
+            "section-footer",
+            "footer-case"
+          ]
+        }
+      ]
+    }
+  ],
+  "caseKinds": {
+    "elmento": [
+      {
+        "node": 82,
+        "kind": "hero",
+        "zoomCandidate": false
+      },
+      {
+        "node": 98,
+        "kind": "cover",
+        "zoomCandidate": false
+      },
+      {
+        "node": 104,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 107,
+        "kind": "highlight",
+        "zoomCandidate": false
+      },
+      {
+        "node": 110,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 113,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 116,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 133,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 137,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 140,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 149,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 152,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 155,
+        "kind": "video",
+        "zoomCandidate": false
+      },
+      {
+        "node": 161,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 164,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 167,
+        "kind": "video",
+        "zoomCandidate": false
+      },
+      {
+        "node": 173,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 176,
+        "kind": "video",
+        "zoomCandidate": false
+      },
+      {
+        "node": 182,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 184,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 187,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 192,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 194,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 197,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 202,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 204,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 207,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 212,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 215,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 218,
+        "kind": "image",
+        "zoomCandidate": true
+      },
+      {
+        "node": 221,
+        "kind": "highlight",
+        "zoomCandidate": false
+      },
+      {
+        "node": 235,
+        "kind": "related",
+        "zoomCandidate": false
+      },
+      {
+        "node": 265,
+        "kind": "footer",
+        "zoomCandidate": false
+      }
+    ],
+    "gotbit": [
+      {
+        "node": 82,
+        "kind": "hero",
+        "zoomCandidate": false
+      },
+      {
+        "node": 87,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 90,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 103,
+        "kind": "highlight",
+        "zoomCandidate": false
+      },
+      {
+        "node": 106,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 120,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 124,
+        "kind": "image",
+        "zoomCandidate": false
+      }
+    ],
+    "reso": [
+      {
+        "node": 82,
+        "kind": "hero",
+        "zoomCandidate": false
+      },
+      {
+        "node": 98,
+        "kind": "cover",
+        "zoomCandidate": false
+      },
+      {
+        "node": 104,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 114,
+        "kind": "highlight",
+        "zoomCandidate": false
+      },
+      {
+        "node": 117,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 130,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 146,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 159,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 161,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 164,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 166,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 169,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 171,
+        "kind": "image",
+        "zoomCandidate": false
+      },
+      {
+        "node": 174,
+        "kind": "text",
+        "zoomCandidate": false
+      },
+      {
+        "node": 191,
+        "kind": "highlight",
+        "zoomCandidate": false
+      },
+      {
+        "node": 204,
+        "kind": "highlight",
+        "zoomCandidate": false
+      },
+      {
+        "node": 214,
+        "kind": "related",
+        "zoomCandidate": false
+      },
+      {
+        "node": 240,
+        "kind": "footer",
+        "zoomCandidate": false
+      }
+    ]
+  },
+  "homeCollections": [
+    {
+      "node": 113,
+      "classes": [
+        "carousel-horizontal-content",
+        "w-dyn-items"
+      ],
+      "count": 13
+    },
+    {
+      "node": 552,
+      "classes": [
+        "swiper-wrapper",
+        "team-wrapper",
+        "w-dyn-items"
+      ],
+      "count": 22
+    },
+    {
+      "node": 696,
+      "classes": [
+        "cases_grid-wrap",
+        "w-dyn-items"
+      ],
+      "count": 16
+    },
+    {
+      "node": 927,
+      "classes": [
+        "swiper-wrapper",
+        "testimonial-swiper-wrapper",
+        "w-dyn-items"
+      ],
+      "count": 4
+    },
+    {
+      "node": 948,
+      "classes": [
+        "testimonials-tabs-wrapper",
+        "w-dyn-items"
+      ],
+      "count": 4
+    }
+  ],
+  "fullNodeRows": "recovery-content-v4 workflow artifact"
+}
