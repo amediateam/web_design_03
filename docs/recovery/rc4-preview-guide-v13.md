@@ -1,0 +1,2 @@
+# RC4 local opt-in preview
+Audited code `0efa2586571a37f81270fe112066de347a8acfdc`. Node 22, `npm ci`. RC4: `NEXT_PUBLIC_RECOVERY_V13=1 NEXT_PUBLIC_RECOVERY_SPHERE=1 npm run build`; `NEXT_PUBLIC_RECOVERY_V13=1 NEXT_PUBLIC_RECOVERY_SPHERE=1 npm run start -- --hostname 127.0.0.1 --port 3000`. RC3: unset V13 and set sphere=1 at build/start. RC2: unset both. Rebuild when switching. Private technical previews; noindex is not authentication. Original exact controller/auto-rotation/explode/GSAP/Lenis/visual parity remain HOLD, LCP FAIL. No public deploy.
