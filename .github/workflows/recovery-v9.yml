@@ -1,0 +1,57 @@
+name: Recovery V9 visual and performance baseline
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/visual_v9.py','scripts/recovery/perf_v9.py','scripts/recovery/heap_v9.py','.github/workflows/recovery-v9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [visual-home,visual-elmento,visual-gotbit,visual-reso,perf-home,perf-elmento,perf-gotbit,perf-reso,heap]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0 pillow==11.3.0 networkx==3.4.2
+      - run: python -m playwright install --with-deps chromium
+      - name: Install pinned Lighthouse
+        if: startsWith(matrix.group, 'perf-')
+        run: npm install --prefix /tmp/v9-lighthouse lighthouse@12.6.0
+      - name: Run audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v9-next.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          group="${{ matrix.group }}"
+          case "$group" in
+            visual-*) python scripts/recovery/visual_v9.py "${group#visual-}" ;;
+            perf-*) export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+                    export LIGHTHOUSE_CLI=/tmp/v9-lighthouse/node_modules/lighthouse/cli/index.js
+                    python scripts/recovery/perf_v9.py "${group#perf-}" ;;
+            heap) python scripts/recovery/heap_v9.py ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v9-${{ matrix.group }}
+          path: recovery-output/*v9.json
+          if-no-files-found: warn

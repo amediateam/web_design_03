@@ -1,0 +1,10 @@
+{
+  "v8Root": "PASS",
+  "v8Registries": "CREATED",
+  "visual": "PENDING",
+  "heap": "HOLD",
+  "performance": "PENDING",
+  "optimization": "NOT_RUN",
+  "fullParity": "HOLD",
+  "deployment": "NOT_AUTHORIZED"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PROVISIONAL_TARGETS_NOT_MEASURED",
+  "scope": "local placeholder app",
+  "targets": {
+    "lcpMs": 2500,
+    "cls": 0.1,
+    "tbtMs": 200
+  },
+  "method": "median of five Lighthouse simulated mobile runs per route",
+  "note": "Independent target, not original performance."
+}
