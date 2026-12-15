@@ -7,3 +7,6 @@ Run 49475422962 release job 152305733215: 58/58 checks PASS, npm production audi
 
 ## LCP chain baseline
 All nine jobs 49475422962 PASS acquisition; 20 Lighthouse runs, 8 visual pairs. LCP element is hero paragraph in all 20; HTML→one CSS chain (2386 B transfer), simulated render delay 82–83%; no LCP image delay. CSS render-blocking opportunity approximately 154–164 ms per item (estimated, not measured gain). Isolated experimental Next inlineCss workflow added; setting only patched inside CI, not persisted in application. Next official documentation https://nextjs.org/docs/app/api-reference/config/next-config-js/inlineCss explicitly calls experimental and not recommended for production. LCP budget still failed, no improvement claimed. Use post-header baseline for candidate comparison.
+
+## Hardened preview acceptance
+Release job 152306624198 on 03ffa322 PASS 78/78, including 20 repeated header samples and zero known production dependency advisories. Security header changes accepted. Main verified 475c724a9616976eac9a3bad201dad34b3aa3154. Manifest binds 185 blobs at audited code commit; historical baseline 173 blobs, 170 unchanged, 3 updated, 0 absent. No original media or public deploy. Remaining LCP and visual jobs plus isolated experimental CSS pending.

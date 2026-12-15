@@ -1,9 +1,9 @@
 {
-  "type": "historical-baseline-manifest",
-  "baseCommit": "1c85f15844fad69e8ce485d5ca758307e8a2be1c",
-  "tree": "f66fb782860c9a2f646a31d817a9e72c84ab0997",
-  "mainAtCheck": "475c724a9616976eac9a3bad201dad34b3aa3154",
-  "hashAlgorithm": "Git blob SHA (not SHA-256)",
+  "type": "audited-code-commit-manifest",
+  "releaseCandidate": "RC1-preview",
+  "commit": "03ffa3220af362943fc137936882b7205278f91d",
+  "tree": "e8d31e2d96088c04a1bf963fc3fb116a09d76efe",
+  "hashAlgorithm": "Git blob SHA",
   "blobs": [
     {
       "path": ".github/workflows/bootstrap.yml",
@@ -81,6 +81,11 @@
       "size": 2542
     },
     {
+      "path": ".github/workflows/recovery-release-v10.yml",
+      "sha": "6601df1176a4d229396faa974e7d194509f21e7b",
+      "size": 2237
+    },
+    {
       "path": ".github/workflows/recovery-responsive-local.yml",
       "sha": "51d8af3821b77cfa112d2d8a0999bed0a4a66638",
       "size": 1616
@@ -141,6 +146,11 @@
       "size": 3518
     },
     {
+      "path": "RECOVERY_V10.md",
+      "sha": "c4c4984e04a1b976178ceeca45810bba54fe09a5",
+      "size": 1802
+    },
+    {
       "path": "RECOVERY_V2.md",
       "sha": "9682765b87e80f6b4f65b2466bd05907747f8688",
       "size": 4869
@@ -177,8 +187,8 @@
     },
     {
       "path": "RECOVERY_V9.md",
-      "sha": "31b5c70b0872496cd74d99f7eb731f3305ec5e04",
-      "size": 2558
+      "sha": "397bead1de0eb41801c6d4410e58dea8b148289d",
+      "size": 2824
     },
     {
       "path": "docs/recovery/acceptance-gates-v7.json",
@@ -251,6 +261,11 @@
       "size": 17000
     },
     {
+      "path": "docs/recovery/deployment-guide-v10.md",
+      "sha": "067720818d210e455b618932fbd580c8b238b4f8",
+      "size": 690
+    },
+    {
       "path": "docs/recovery/design-browser-v3.json",
       "sha": "3d9f6e14dcc8519c975c7c970e8a9cba7b7b1349",
       "size": 99266
@@ -286,6 +301,11 @@
       "size": 17674
     },
     {
+      "path": "docs/recovery/final-acceptance-matrix-v10.json",
+      "sha": "71efd8dcc0fe72df9f233b25e78c85a971087fb2",
+      "size": 1997
+    },
+    {
       "path": "docs/recovery/functional-parity-matrix-v8.json",
       "sha": "905d5a6d2ec1766ba753323d5804303180fe109b",
       "size": 791
@@ -304,6 +324,11 @@
       "path": "docs/recovery/interaction-state-machine-v5.json",
       "sha": "269a8ad01a667f42984bbef57e332d6a477286b7",
       "size": 2366
+    },
+    {
+      "path": "docs/recovery/matched-memory-v10.json",
+      "sha": "985c54e7124ad64f01bb3e760b21964b302dbb20",
+      "size": 95471
     },
     {
       "path": "docs/recovery/material-texture-registry-v6.json",
@@ -341,9 +366,14 @@
       "size": 16693
     },
     {
+      "path": "docs/recovery/optimization-evidence-v10.json",
+      "sha": "84ee2cd95a439213378af513ee132cccd18d035d",
+      "size": 92089
+    },
+    {
       "path": "docs/recovery/optimization-register-v9.json",
-      "sha": "3e1cd786846cdd80c056c1cce7a18bee25f67916",
-      "size": 891
+      "sha": "e617e37a4f7c6e107a139623567a5485bc0206e9",
+      "size": 1017
     },
     {
       "path": "docs/recovery/page-structure-registry-v4.json",
@@ -361,9 +391,24 @@
       "size": 1480
     },
     {
+      "path": "docs/recovery/production-readiness-v10.md",
+      "sha": "1f4ff9d8320f04858626db7408d1f1bfd07537b9",
+      "size": 297
+    },
+    {
       "path": "docs/recovery/regression-suite-v8.json",
       "sha": "52b01f9596db1a0e7e0ffd5125ce61a291dff2c3",
       "size": 46153
+    },
+    {
+      "path": "docs/recovery/release-manifest-v10.json",
+      "sha": "185a0d73a510ae7bb7e94d254a5e62e6b713feba",
+      "size": 24633
+    },
+    {
+      "path": "docs/recovery/remaining-recovery-gaps-v10.json",
+      "sha": "0c411f05af1f8e4e18bfbc1aea03e00b71d1e2e2",
+      "size": 1100
     },
     {
       "path": "docs/recovery/render-lifecycle-map-v6.json",
@@ -421,6 +466,11 @@
       "size": 77206
     },
     {
+      "path": "docs/recovery/security-seo-baseline-v10.json",
+      "sha": "55d9b5dc4e7d2bb1c0d6004fa7a5aec081c66e6d",
+      "size": 9838
+    },
+    {
       "path": "docs/recovery/subsystem-map-v2.md",
       "sha": "4f7d9d01acc29ae330feb89b567ff9ce45ba30c4",
       "size": 1164
@@ -447,8 +497,8 @@
     },
     {
       "path": "next.config.ts",
-      "sha": "a48134d7ad0c6caf12fc6ba58979acaa2b8d7723",
-      "size": 589
+      "sha": "3af773fd9b278f408b7b046902666c2345a56617",
+      "size": 1025
     },
     {
       "path": "package-lock.json",
@@ -566,6 +616,11 @@
       "size": 9463
     },
     {
+      "path": "scripts/recovery/lcp_v10.py",
+      "sha": "5190f80e227ccb1ff80b22f693d19c72d1c363a4",
+      "size": 2640
+    },
+    {
       "path": "scripts/recovery/local_clock_probe.py",
       "sha": "1dacbf6c839ce0ea90c8d57a22eeaaa7439bdf10",
       "size": 1630
@@ -609,6 +664,11 @@
       "path": "scripts/recovery/perf_v9.py",
       "sha": "53b90951ff2169cfd87640dda138017fabf48a26",
       "size": 2338
+    },
+    {
+      "path": "scripts/recovery/release_v10.py",
+      "sha": "a442cad2956870c4d2f786273324aa4a1eaaa560",
+      "size": 5024
     },
     {
       "path": "scripts/recovery/responsive_local.py",
@@ -871,5 +931,28 @@
       "size": 670
     }
   ],
-  "note": "Manifest binds the pre-V10 tree, not a self-referential final commit. Final RC manifest to bind audited code commit."
+  "base": "1c85f15844fad69e8ce485d5ca758307e8a2be1c",
+  "baseBlobs": 173,
+  "unchangedBaseBlobs": 170,
+  "changed": [
+    {
+      "path": "RECOVERY_V9.md",
+      "before": "31b5c70b0872496cd74d99f7eb731f3305ec5e04",
+      "after": "397bead1de0eb41801c6d4410e58dea8b148289d"
+    },
+    {
+      "path": "docs/recovery/optimization-register-v9.json",
+      "before": "3e1cd786846cdd80c056c1cce7a18bee25f67916",
+      "after": "e617e37a4f7c6e107a139623567a5485bc0206e9"
+    },
+    {
+      "path": "next.config.ts",
+      "before": "a48134d7ad0c6caf12fc6ba58979acaa2b8d7723",
+      "after": "3af773fd9b278f408b7b046902666c2345a56617"
+    }
+  ],
+  "absent": [],
+  "mainAtVerification": "475c724a9616976eac9a3bad201dad34b3aa3154",
+  "scope": "Manifest pins exact header-hardened audited code. Subsequent report-only commits do not redefine audited code.",
+  "status": "CODE_IDENTIFIED_ACCEPTANCE_IN_PROGRESS"
 }
