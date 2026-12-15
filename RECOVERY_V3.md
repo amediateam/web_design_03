@@ -1,0 +1,4 @@
+# RECOVERY V3 — HTML, CSS & Design System
+Status: evidence collection / parity HOLD.
+Base 784d0175dc6cd49f7e00e1a8fdac7a643e107e6c. Prior runs 49467353701, 49467353636, 49467353591 all successful. Inputs RECOVERY_V1.md, RECOVERY_V2.md, ast-v2-revised.json, browser-v2.json and V1 inventory. Historical files retained.
+CSS parser tinycss2; HTML5 tree parser html5lib. CSS selector records contain hashes, source positions, property names and enclosing at-rule categories, not stylesheet copies. DOM maps contain tag, depth, parent and hashed class groups; no text, images, original HTML or scripts published. Browser captures computed values for selected nodes, not entire original stylesheet. 12 route/viewport profiles planned, reduced motion, Chromium only. Digest drift, font rights, visual parity and full original behavior remain HOLD.
