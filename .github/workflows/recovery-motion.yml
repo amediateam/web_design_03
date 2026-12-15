@@ -1,0 +1,46 @@
+name: Recovery V5 motion evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - 'scripts/recovery/motion_*'
+      - '.github/workflows/recovery-motion.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node --test scripts/recovery/motion_ast.test.mjs
+      - run: python3 scripts/recovery/motion_static.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-motion-static-v5
+          path: recovery-output/motion-static-v5.json
+          if-no-files-found: error
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/recovery/motion_browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-motion-browser-v5
+          path: recovery-output/motion-browser-v5.json
+          if-no-files-found: error

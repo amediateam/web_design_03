@@ -1,0 +1,3 @@
+# RECOVERY V5 — GSAP, ScrollTrigger & Motion System
+Status: evidence acquisition / motion parity HOLD.
+Base 27e826cfcf6475bd75f3f4d94f410510c99b3c53. All five V4 workflows PASS (49468933089, 49468933049, 49468933031, 49468933394, 49468933035). V4 structural comparison 80/80 checks, 8 paired profiles. Historical V1–V4 documents retained. Motion parser extracts allowlisted literal parameters and callback/expression markers without executing source; timeline receiver names are candidates, not full lexical scope analysis. Browser observations in 2 widths × 2 motion preferences; startup samples and bounded scroll, one testimonial click only. No original source or media published, no public deployment. Exact timing, geometry and behavioral parity remain HOLD until supported.
