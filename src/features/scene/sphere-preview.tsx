@@ -3,7 +3,7 @@ import {useEffect,useRef,useState} from "react";
 import {useReducedMotion} from "@/hooks/use-reduced-motion";
 import {scenePolicy} from "./scene-math";
 import {makeSphereRenderer} from "./sphere-renderer";
-import {tilesFor,pickTile} from "./sphere-engine-math";
+import {tilesFor,pickTile,pointerGroup,identityGroup,type Quaternion} from "./sphere-engine-math";
 type Command="next"|"previous"|"toggle"|"reset";
 export function SpherePreview(){
   const ref=useRef<HTMLCanvasElement>(null),command=useRef<(c:Command)=>void>(()=>{});
@@ -13,6 +13,7 @@ export function SpherePreview(){
   useEffect(()=>{
     const canvas=ref.current;if(!canvas)return;
     let renderer:ReturnType<typeof makeSphereRenderer>=null,policy:ReturnType<typeof scenePolicy>|null=null;
+    let group:Quaternion=identityGroup;
     let frame=0,active=true,lost=false,failed=false,lastKey="",selectedId:number|null=null,hoverId:number|null=null,spread=1,target=1,startSpread=1,startTime=0;
     const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
     const schedule=()=>{if(active&&!lost&&!failed&&!frame)frame=requestAnimationFrame(draw)};
@@ -21,27 +22,27 @@ export function SpherePreview(){
       const rect=canvas!.getBoundingClientRect();if(rect.width<1||rect.height<1)return;
       policy??=scenePolicy(rect.width,window.devicePixelRatio);
       if(spread!==target){const p=motion.matches?1:Math.min(1,(now-startTime)/240);spread=startSpread+(target-startSpread)*(1-(1-p)**3);if(p===1)spread=target;}
-      const key=[rect.width,rect.height,policy.ratio,selectedId,hoverId,spread].join(":");
+      const key=[rect.width,rect.height,policy.ratio,selectedId,hoverId,spread,...group].join(":");
       if(renderer&&key===lastKey)return;
       try{
         renderer??=makeSphereRenderer(canvas!,policy.attributes);
         if(!renderer){failed=true;setStatus("fallback");return;}
-        const tiles=tilesFor(policy.mobile,spread);
+        const tiles=tilesFor(policy.mobile,spread,group);
         renderer.draw(rect.width,rect.height,policy.ratio,tiles,selectedId,hoverId);
         lastKey=key;setCount(tiles.length);setStatus("ready");
         if(spread!==target)schedule();
       }catch{renderer?.dispose();renderer=null;failed=true;setStatus("fallback")}
     }
-    const hit=(event:PointerEvent)=>{const r=canvas.getBoundingClientRect();if(!policy||r.width<1||r.height<1)return null;return pickTile(tilesFor(policy.mobile,spread),2*(event.clientX-r.left)/r.width-1,1-2*(event.clientY-r.top)/r.height,r.width/r.height)};
+    const hit=(event:PointerEvent)=>{const r=canvas.getBoundingClientRect();if(!policy||r.width<1||r.height<1)return null;return pickTile(tilesFor(policy.mobile,spread,group),2*(event.clientX-r.left)/r.width-1,1-2*(event.clientY-r.top)/r.height,r.width/r.height)};
     const select=(id:number|null)=>{selectedId=id;setSelected(id);schedule()};
-    const onMove=(event:PointerEvent)=>{const id=hit(event);if(id!==hoverId){hoverId=id;schedule()}};
-    const onLeave=()=>{if(hoverId!==null){hoverId=null;schedule()}};
+    const onMove=(event:PointerEvent)=>{if(!policy)return;const r=canvas.getBoundingClientRect();if(!motion.matches&&event.pointerType==="mouse"&&r.width>0&&r.height>0){group=pointerGroup(2*(event.clientX-r.left)/r.width-1,1-2*(event.clientY-r.top)/r.height);schedule()}const id=hit(event);if(id!==hoverId){hoverId=id;schedule()}};
+    const onLeave=()=>{group=identityGroup;hoverId=null;schedule()};
     const onClick=(event:PointerEvent)=>{const id=hit(event);if(id!==null)select(id)};
     const expand=(next:number)=>{target=next;startSpread=spread;startTime=performance.now();if(motion.matches)spread=target;setExpanded(next>1);schedule()};
-    command.current=(c)=>{if(!policy||lost||failed)return;const n=policy.mobile?26:39;if(c==="toggle")expand(target===1?1.2:1);else if(c==="reset"){select(null);expand(1)}else select(selectedId===null?(c==="next"?0:n-1):(selectedId+(c==="next"?1:n-1))%n)};
+    command.current=(c)=>{if(!policy||lost||failed)return;const n=policy.mobile?26:39;if(c==="toggle")expand(target===1?1.2:1);else if(c==="reset"){group=identityGroup;select(null);expand(1)}else select(selectedId===null?(c==="next"?0:n-1):(selectedId+(c==="next"?1:n-1))%n)};
     const onLost=(event:Event)=>{event.preventDefault();lost=true;if(frame)cancelAnimationFrame(frame);frame=0;renderer?.dispose();renderer=null;lastKey="";setStatus("lost")};
     const onRestored=()=>{lost=false;failed=false;schedule()};
-    const onMotion=()=>{if(motion.matches&&spread!==target){spread=target;schedule()}};
+    const onMotion=()=>{if(motion.matches){group=identityGroup;spread=target;schedule()}};
     const observer=new ResizeObserver(schedule);observer.observe(canvas);
     window.addEventListener("resize",schedule);motion.addEventListener("change",onMotion);
     canvas.addEventListener("pointermove",onMove);canvas.addEventListener("pointerleave",onLeave);canvas.addEventListener("pointerup",onClick);canvas.addEventListener("webglcontextlost",onLost);canvas.addEventListener("webglcontextrestored",onRestored);schedule();

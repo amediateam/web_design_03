@@ -5,3 +5,21 @@ for(const mobile of [false,true]){
  test("ray and projection "+mobile,()=>{const tiles=tilesFor(mobile),near=tiles.slice().sort((a,b)=>b.center[2]-a.center[2])[0],aspect=mobile?390/844:1.6;const p=projectPoint(near.center,aspect);assert.equal(pickTile(tiles,...p,aspect),near.id);assert.equal(pickTile(tiles,10,10,aspect),null)});
  test("expansion preserves count "+mobile,()=>{const t=tilesFor(mobile,1.2);assert.ok(t.every(x=>Math.abs(Math.hypot(...x.center)-(mobile?192:360))<1e-8))});
 }
+
+import {readFileSync} from "node:fs";
+test("all original camera-facing transforms and ordered dimensions",()=>{
+ for(const profile of ["desktop","mobile"]){
+  const records=JSON.parse(readFileSync("docs/recovery/transforms-"+profile+"-v12.json","utf8")).records;
+  assert.equal(records.length,5);
+  for(const r of records){
+   const s=r.settled.scene,tiles=tilesFor(profile==="mobile",1,s.groups[0].quaternion);
+   assert.equal(tiles.length,s.meshes.length);
+   for(const [i,t] of tiles.entries()){
+    const m=s.meshes[i];
+    assert.deepEqual([t.width,t.height],[m.width,m.height]);
+    for(const [a,b] of [[t.center,m.world.slice(12,15)],[t.right,m.world.slice(0,3)],[t.up,m.world.slice(4,7)],[t.normal,m.world.slice(8,11)]])assert.ok(Math.hypot(...a.map((x,k)=>x-b[k]))<.021);
+    const p=projectPoint(t.center,s.camera.aspect);assert.ok(Math.hypot(...p.map((x,k)=>x-m.projected[k]))<.0002);
+   }
+  }
+ }
+});
