@@ -4,3 +4,6 @@ Base 1c85f15844fad69e8ce485d5ca758307e8a2be1c; main verified unchanged at 475c72
 
 ## Local security baseline
 Run 49475422962 release job 152305733215: 58/58 checks PASS, npm production audit zero known vulnerabilities. All four pages noindex and valid basic metadata; private path probes 404; fixed redirects 307. Missing X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, X-Robots-Tag; framework header exposed. Added independent minimal response header hardening and disabled powered-by header. Five samples/route verify exact headers; post-change release CI pending. CSP, HSTS, TLS, public hosting and public SEO HOLD. No deployment.
+
+## LCP chain baseline
+All nine jobs 49475422962 PASS acquisition; 20 Lighthouse runs, 8 visual pairs. LCP element is hero paragraph in all 20; HTML→one CSS chain (2386 B transfer), simulated render delay 82–83%; no LCP image delay. CSS render-blocking opportunity approximately 154–164 ms per item (estimated, not measured gain). Isolated experimental Next inlineCss workflow added; setting only patched inside CI, not persisted in application. Next official documentation https://nextjs.org/docs/app/api-reference/config/next-config-js/inlineCss explicitly calls experimental and not recommended for production. LCP budget still failed, no improvement claimed. Use post-header baseline for candidate comparison.

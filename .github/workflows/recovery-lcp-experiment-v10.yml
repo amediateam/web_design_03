@@ -1,0 +1,60 @@
+name: Recovery V10 isolated LCP experiment
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['.github/workflows/recovery-lcp-experiment-v10.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  experiment:
+    strategy:
+      fail-fast: false
+      matrix:
+        route: [home,elmento,gotbit,reso]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - name: Experimental variant only (not committed to application)
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("next.config.ts")
+          s=p.read_text()
+          assert "cacheComponents: false," in s
+          p.write_text(s.replace("cacheComponents: false,", "cacheComponents: false,\n  experimental: { inlineCss: true },"))
+          PY
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0 pillow==11.3.0
+      - run: python -m playwright install --with-deps chromium
+      - run: npm install --prefix /tmp/v10-lighthouse lighthouse@12.6.0
+      - name: Five experimental measurements and local comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v10-lcp-experiment.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          export LIGHTHOUSE_CLI=/tmp/v10-lighthouse/node_modules/lighthouse/cli/index.js
+          python scripts/recovery/lcp_v10.py "${{ matrix.route }}"
+          python scripts/recovery/visual_v9.py "${{ matrix.route }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-inline-css-${{ matrix.route }}
+          path: recovery-output/*.json
+          if-no-files-found: warn
