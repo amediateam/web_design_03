@@ -1,0 +1,49 @@
+name: Recovery V9 matched CDP memory control
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/matched_v9.py','.github/workflows/recovery-matched-v9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  matched:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Restore unchanged baseline application
+        run: |
+          git fetch origin recovery/production-audit
+          git restore --source=6d8e469d5fe941553de62d88c57b05cca56bee3b -- src
+      - run: npm ci
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0 networkx==3.4.2
+      - run: python -m playwright install --with-deps chromium
+      - name: Matched control
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v9-matched.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          python scripts/recovery/matched_v9.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v9-matched-memory
+          path: recovery-output/matched-memory-v9.json
+          if-no-files-found: warn
