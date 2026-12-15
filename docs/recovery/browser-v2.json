@@ -1,0 +1,614 @@
+{
+  "run": 49467152984,
+  "commit": "0d1f7c8922add6484308dc3e7cc9b184244324b8",
+  "observations": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "status": 200,
+      "before": {
+        ".small-menu": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 59.9016)",
+            "ariaExpanded": null
+          }
+        },
+        ".new-header-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, -58.8)",
+            "ariaExpanded": null
+          }
+        },
+        ".icon-button.is-mob": {
+          "count": 1,
+          "visible": 0,
+          "first": {
+            "display": "none",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".section-testimonials": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".testimonials-tab": {
+          "count": 4,
+          "visible": 4,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-item": {
+          "count": 22,
+          "visible": 22,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".mwg_effect020": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#sphere-embed-root": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "canvas": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "video.footer-video": {
+          "count": 15,
+          "visible": 0,
+          "first": {
+            "display": "inline-block",
+            "visibility": "hidden",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-barcelona": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-belgrade": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        }
+      },
+      "after_scroll": {
+        ".small-menu": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".new-header-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".icon-button.is-mob": {
+          "count": 1,
+          "visible": 0,
+          "first": {
+            "display": "none",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".section-testimonials": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".testimonials-tab": {
+          "count": 4,
+          "visible": 4,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-item": {
+          "count": 22,
+          "visible": 22,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".mwg_effect020": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#sphere-embed-root": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "canvas": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "video.footer-video": {
+          "count": 15,
+          "visible": 0,
+          "first": {
+            "display": "inline-block",
+            "visibility": "hidden",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-barcelona": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-belgrade": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        }
+      },
+      "scrollY": 1200,
+      "clocks": {
+        "#time-barcelona": "05:58",
+        "#time-belgrade": "05:58"
+      },
+      "clock_reference": "2026-12-15T04:58:30.630Z",
+      "page_error_count": 0
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "status": 200,
+      "before": {
+        ".small-menu": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".new-header-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".icon-button.is-mob": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".section-testimonials": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".testimonials-tab": {
+          "count": 4,
+          "visible": 4,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-item": {
+          "count": 22,
+          "visible": 22,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".mwg_effect020": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#sphere-embed-root": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "canvas": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "video.footer-video": {
+          "count": 15,
+          "visible": 0,
+          "first": {
+            "display": "inline-block",
+            "visibility": "hidden",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-barcelona": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-belgrade": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        }
+      },
+      "after_scroll": {
+        ".small-menu": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".new-header-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, 0, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".icon-button.is-mob": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".section-testimonials": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".testimonials-tab": {
+          "count": 4,
+          "visible": 4,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-item": {
+          "count": 66,
+          "visible": 66,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        ".team-wrapper": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "flex",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "matrix(1, 0, 0, 1, -918.729, 0)",
+            "ariaExpanded": null
+          }
+        },
+        ".mwg_effect020": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#sphere-embed-root": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "canvas": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "video.footer-video": {
+          "count": 15,
+          "visible": 0,
+          "first": {
+            "display": "inline-block",
+            "visibility": "hidden",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-barcelona": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        },
+        "#time-belgrade": {
+          "count": 1,
+          "visible": 1,
+          "first": {
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "transform": "none",
+            "ariaExpanded": null
+          }
+        }
+      },
+      "scrollY": 1200,
+      "clocks": {
+        "#time-barcelona": "05:58",
+        "#time-belgrade": "05:58"
+      },
+      "clock_reference": "2026-12-15T04:58:39.520Z",
+      "page_error_count": 0
+    }
+  ]
+}
