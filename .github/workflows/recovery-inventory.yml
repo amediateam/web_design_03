@@ -1,0 +1,34 @@
+name: Recovery inventory
+on:
+  push:
+    branches: [recovery/production-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: Public frontend inventory
+        run: python3 scripts/recovery/inventory.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovery-inventory
+          path: recovery-output/inventory.json
+          if-no-files-found: error
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npx tsc --noEmit
+      - run: npm run build
