@@ -20,3 +20,7 @@ h3 { font-size: 1.5rem; margin-block: 1rem; }
 .project-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 1rem; }
 .project-card { border: 1px solid var(--line); padding: 1.5rem; }
 .pending { color: #555; }
+
+.studio-clocks { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin-block: 1rem; }
+.studio-clock { display: grid; gap: .25rem; }
+.studio-clock time { font-variant-numeric: tabular-nums; }

@@ -25,3 +25,8 @@ for path,expected,needle in cases:
         assert actual==expected,(path,actual,expected)
         assert needle in content,(path,needle)
     print("PASS",path,actual)
+
+with urllib.request.urlopen("http://127.0.0.1:3000/",timeout=15) as response:
+    html=response.read().decode("utf-8")
+    assert 'id="time-barcelona"' in html and 'id="time-belgrade"' in html
+    print("PASS clock SSR markers")
