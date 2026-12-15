@@ -1,0 +1,59 @@
+name: Recovery V10 cumulative RC regression
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['.github/workflows/recovery-rc-regression-v10.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [design,content,clock,motion,scene,runtime,responsive-home,responsive-elmento,responsive-gotbit,responsive-reso,responsive-dpr,responsive-touch]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run lint
+      - run: npx next typegen
+      - run: npx tsc --noEmit
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Cumulative regression
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/rc-next.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          group="${{ matrix.group }}"
+          case "$group" in
+            design) python scripts/recovery/design_compare.py ;;
+            content) python scripts/recovery/content_compare.py ;;
+            clock) python scripts/recovery/local_clock_probe.py ;;
+            motion) python scripts/recovery/motion_compare.py ;;
+            scene) python scripts/recovery/scene_compare.py ;;
+            runtime) python scripts/recovery/runtime_local.py ;;
+            responsive-*) python scripts/recovery/responsive_local.py "${group#responsive-}" ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rc1-${{ matrix.group }}
+          path: recovery-output/*.json
+          if-no-files-found: warn
