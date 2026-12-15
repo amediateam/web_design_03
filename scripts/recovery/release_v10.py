@@ -32,6 +32,11 @@ def main():
     for path,wanted in [("/projects/unknown-recovery-route",404),("/old-home",404),("/highlights",307),("/web3",307),("/.env",404),("/.git/config",404),("/package.json",404)]:
         status,headers,body=request(path);check(path+" status",status==wanted,status)
         if wanted==307:check(path+" fixed HTTPS redirect",headers.get("location","").startswith("https://uploads-ssl.webflow.com/"),headers.get("location"))
+    expected={"x-content-type-options":"nosniff","x-frame-options":"DENY","referrer-policy":"strict-origin-when-cross-origin","permissions-policy":"camera=(), microphone=(), geolocation=()","x-robots-tag":"noindex, nofollow"}
+    for route in routes:
+        for i in range(5):
+            status,headers,body=request(route)
+            check(route+" header sample "+str(i+1),status==200 and all(headers.get(k)==v for k,v in expected.items()) and "x-powered-by" not in headers,{k:headers.get(k) for k in list(expected)+["x-powered-by"]})
     for path in ["/robots.txt","/sitemap.xml"]:
         status,headers,body=request(path);observations.append({"route":path,"status":status,"contentType":headers.get("content-type")})
     proc=subprocess.run(["npm","audit","--omit=dev","--json"],capture_output=True,text=True,timeout=120)

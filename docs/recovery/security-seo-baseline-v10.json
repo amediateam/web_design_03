@@ -1,0 +1,441 @@
+{
+  "run": 49475422962,
+  "job": 152305733215,
+  "checks": [
+    {
+      "name": "/ HTTP 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "/ title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ description",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ preview noindex",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ language",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ one main",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ one h1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ no external scripts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ no broken images",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ skip target",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ no overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/ no pageerror",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento HTTP 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "/projects/elmento title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento description",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento preview noindex",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento language",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento one main",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento one h1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento no external scripts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento no broken images",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento skip target",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento no overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/elmento no pageerror",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit HTTP 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "/projects/gotbit title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit description",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit preview noindex",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit language",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit one main",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit one h1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit no external scripts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit no broken images",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit skip target",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit no overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/gotbit no pageerror",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso HTTP 200",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "name": "/projects/reso title",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso description",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso preview noindex",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso language",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso one main",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso one h1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso no external scripts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso no broken images",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso skip target",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso no overflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/reso no pageerror",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "/projects/unknown-recovery-route status",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "/old-home status",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "/highlights status",
+      "pass": true,
+      "detail": 307
+    },
+    {
+      "name": "/highlights fixed HTTPS redirect",
+      "pass": true,
+      "detail": "https://uploads-ssl.webflow.com/64f5d4cc10cb604f0982d896/656368e5c5581e37fe36f895_Relate_Highlights.pdf"
+    },
+    {
+      "name": "/web3 status",
+      "pass": true,
+      "detail": 307
+    },
+    {
+      "name": "/web3 fixed HTTPS redirect",
+      "pass": true,
+      "detail": "https://uploads-ssl.webflow.com/64f5d4cc10cb604f0982d896/653f7e93a9b18db2fa86a129_Relate%20Web3.pdf"
+    },
+    {
+      "name": "/.env status",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "/.git/config status",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "/package.json status",
+      "pass": true,
+      "detail": 404
+    },
+    {
+      "name": "npm audit production dependencies",
+      "pass": true,
+      "detail": {
+        "exit": 0,
+        "counts": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        }
+      }
+    }
+  ],
+  "observations": [
+    {
+      "route": "/",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "s-maxage=31536000",
+        "x-powered-by": "Next.js",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "x-frame-options": null,
+        "content-security-policy": null,
+        "permissions-policy": null,
+        "strict-transport-security": null,
+        "x-robots-tag": null
+      },
+      "seo": {
+        "title": "Studio — recovery preview",
+        "description": "Independent technical migration scaffold",
+        "robots": "noindex, nofollow",
+        "lang": "en",
+        "main": 1,
+        "h1": 1,
+        "externalScripts": 0,
+        "brokenImages": 0,
+        "skip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/projects/elmento",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "s-maxage=31536000",
+        "x-powered-by": "Next.js",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "x-frame-options": null,
+        "content-security-policy": null,
+        "permissions-policy": null,
+        "strict-transport-security": null,
+        "x-robots-tag": null
+      },
+      "seo": {
+        "title": "Elmento — recovery preview",
+        "description": "Independent technical migration scaffold",
+        "robots": "noindex, nofollow",
+        "lang": "en",
+        "main": 1,
+        "h1": 1,
+        "externalScripts": 0,
+        "brokenImages": 0,
+        "skip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/projects/gotbit",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "s-maxage=31536000",
+        "x-powered-by": "Next.js",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "x-frame-options": null,
+        "content-security-policy": null,
+        "permissions-policy": null,
+        "strict-transport-security": null,
+        "x-robots-tag": null
+      },
+      "seo": {
+        "title": "Gotbit — recovery preview",
+        "description": "Independent technical migration scaffold",
+        "robots": "noindex, nofollow",
+        "lang": "en",
+        "main": 1,
+        "h1": 1,
+        "externalScripts": 0,
+        "brokenImages": 0,
+        "skip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/projects/reso",
+      "headers": {
+        "content-type": "text/html; charset=utf-8",
+        "cache-control": "s-maxage=31536000",
+        "x-powered-by": "Next.js",
+        "x-content-type-options": null,
+        "referrer-policy": null,
+        "x-frame-options": null,
+        "content-security-policy": null,
+        "permissions-policy": null,
+        "strict-transport-security": null,
+        "x-robots-tag": null
+      },
+      "seo": {
+        "title": "RESO — recovery preview",
+        "description": "Independent technical migration scaffold",
+        "robots": "noindex, nofollow",
+        "lang": "en",
+        "main": 1,
+        "h1": 1,
+        "externalScripts": 0,
+        "brokenImages": 0,
+        "skip": true,
+        "overflow": 0
+      }
+    },
+    {
+      "route": "/robots.txt",
+      "status": 404,
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 404,
+      "contentType": "text/html; charset=utf-8"
+    }
+  ],
+  "auditCounts": {
+    "info": 0,
+    "low": 0,
+    "moderate": 0,
+    "high": 0,
+    "critical": 0,
+    "total": 0
+  },
+  "status": "PASS_SUBSET",
+  "limitations": [
+    "No public deployment; TLS/HSTS and hosting perimeter untested",
+    "Security header inventory is observational, not penetration test",
+    "Preview noindex intentional; public SEO remains HOLD",
+    "npm audit limited to registry advisories"
+  ]
+}
