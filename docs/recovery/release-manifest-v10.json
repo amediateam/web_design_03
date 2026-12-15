@@ -954,11 +954,16 @@
   "absent": [],
   "mainAtVerification": "475c724a9616976eac9a3bad201dad34b3aa3154",
   "scope": "Manifest pins exact header-hardened audited code. Subsequent report-only commits do not redefine audited code.",
-  "status": "PINNED_LOCAL_PREVIEW_PARTIAL_ACCEPTANCE",
+  "status": "LOCAL_PREVIEW_RC1_ACCEPTED_PUBLIC_RELEASE_HOLD",
   "evidence": {
     "releaseRun": 49475705061,
     "experimentalRun": 49475885285,
     "cumulativeRun": 49476266697,
-    "cumulativeStatus": "IN_PROGRESS"
+    "cumulativeStatus": "PASS_12_JOBS"
+  },
+  "sourceVerification": {
+    "at": "d7b0ffbbc54a0faf371842efed22a3f8670baf01",
+    "codeBlobs": 46,
+    "differences": 0
   }
 }

@@ -1,7 +1,7 @@
 {
   "release": "RC1-preview",
   "base": "1c85f15844fad69e8ce485d5ca758307e8a2be1c",
-  "status": "LOCAL_PREVIEW_PARTIAL_ACCEPTANCE",
+  "status": "RC1_LOCAL_PREVIEW_ACCEPTED_PUBLIC_RELEASE_HOLD",
   "verified": [
     {
       "gate": "V9 controlled variants",
@@ -60,11 +60,27 @@
     {
       "gate": "LCP budget",
       "status": "FAIL_ALL_ROUTES"
+    },
+    {
+      "gate": "Cumulative RC1 regression",
+      "run": 49476266697,
+      "status": "PASS_12_JOBS",
+      "checks": {
+        "design": 150,
+        "structural": 80,
+        "motion": 72,
+        "webgl": 84,
+        "responsiveLocal": 414,
+        "responsiveComparisons": 920,
+        "runtime": 72
+      }
+    },
+    {
+      "gate": "Audited source/config integrity",
+      "status": "PASS_46_GIT_BLOBS"
     }
   ],
-  "pending": [
-    "Cumulative RC regression 49476266697"
-  ],
+  "pending": [],
   "holds": [
     {
       "id": "GAP-01",
@@ -99,7 +115,7 @@
     {
       "id": "GAP-07",
       "description": "LCP budget four routes",
-      "status": "FAIL_BASELINE"
+      "status": "FAIL_RC1_ALL_ROUTES"
     },
     {
       "id": "GAP-08",

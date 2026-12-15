@@ -50,7 +50,7 @@
     {
       "id": "GAP-10",
       "description": "Final cumulative regression of header-hardened code",
-      "status": "IN_PROGRESS",
+      "status": "CLOSED_PASS_12_JOBS",
       "run": 49476266697
     }
   ]

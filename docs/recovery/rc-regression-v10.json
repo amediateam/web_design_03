@@ -1,0 +1,84 @@
+{
+  "run": 49476266697,
+  "head": "6440a790232043f07ffa2012ac3a7e32b2e25bc8",
+  "codeCommit": "03ffa3220af362943fc137936882b7205278f91d",
+  "jobs": [
+    {
+      "id": 152308492368,
+      "name": "regression (runtime)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492539,
+      "name": "regression (motion)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492601,
+      "name": "regression (responsive-touch)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492620,
+      "name": "regression (design)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492691,
+      "name": "regression (clock)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492739,
+      "name": "regression (responsive-elmento)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492744,
+      "name": "regression (scene)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492754,
+      "name": "regression (responsive-dpr)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492802,
+      "name": "regression (responsive-gotbit)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492803,
+      "name": "regression (responsive-reso)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308492836,
+      "name": "regression (responsive-home)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152308493016,
+      "name": "regression (content)",
+      "conclusion": "success"
+    }
+  ],
+  "checks": {
+    "design": 150,
+    "structural": 80,
+    "motion": 72,
+    "webgl": 84,
+    "responsiveLocal": 414,
+    "responsiveComparisons": 920,
+    "runtime": 72
+  },
+  "responsiveProfiles": 78,
+  "contextLoss": "PASS",
+  "clock": "PASS",
+  "codeVerification": {
+    "blobs": 46,
+    "differences": 0
+  },
+  "status": "PASS_SUBSET"
+}
