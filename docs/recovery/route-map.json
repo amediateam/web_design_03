@@ -1,0 +1,31 @@
+{
+  "status": "observed public text; source not recovered",
+  "routes": [
+    {
+      "path": "/",
+      "target": "src/app/page.tsx"
+    },
+    {
+      "path": "/projects/elmento",
+      "target": "src/app/projects/[slug]/page.tsx"
+    },
+    {
+      "path": "/projects/gotbit",
+      "target": "src/app/projects/[slug]/page.tsx"
+    },
+    {
+      "path": "/projects/reso",
+      "target": "src/app/projects/[slug]/page.tsx"
+    }
+  ],
+  "sourceModuleMap": [],
+  "unverified": [
+    "Original routes beyond listed URLs",
+    "React Router",
+    "Vite",
+    "original API",
+    "animation",
+    "original styles",
+    "lazy chunk boundaries"
+  ]
+}
