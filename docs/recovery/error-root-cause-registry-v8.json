@@ -1,0 +1,136 @@
+{
+  "run": 49473250633,
+  "records": [
+    {
+      "route": "/projects/gotbit",
+      "sha256": "36a5d4f6861a7982d583edd212f9086362dfdf0cdffa7353facb53ca459bfa07",
+      "digestMatch": true,
+      "stack": {
+        "host": "www.relate.studio",
+        "path_sha256": "196d0aea7c134769b5a90e2e294b11f25f382bf5ab0eb89b39e8d126e09255d0",
+        "page_path": "/projects/gotbit",
+        "line": 485,
+        "column": 13
+      },
+      "ast": {
+        "status": "MATCH_CALL",
+        "receiverType": "Identifier",
+        "base": "mobilevideo",
+        "index": null,
+        "attribute": "playsinline",
+        "declarations": [
+          {
+            "type": "MemberExpression",
+            "collectionType": "CallExpression",
+            "collectionReceiver": "document",
+            "method": "getElementsByTagName",
+            "selector": "background-video",
+            "index": 0,
+            "line": 2
+          }
+        ],
+        "loc": {
+          "start": {
+            "line": 3,
+            "column": 0
+          },
+          "end": {
+            "line": 3,
+            "column": 43
+          }
+        },
+        "lexicalResolution": "candidate; not full scope analysis"
+      },
+      "domCount": 0,
+      "indexOutOfBoundsObserved": true
+    },
+    {
+      "route": "/projects/reso",
+      "sha256": "3e355aefdcae286af587fc0e2880283defbd29a656e7b0eb3eecfbc568c89a0c",
+      "digestMatch": true,
+      "stack": {
+        "host": "www.relate.studio",
+        "path_sha256": "f1b2736e4323262a3fc25d512526b22da7b0b67aedef10d832485189b0133933",
+        "page_path": "/projects/reso",
+        "line": 827,
+        "column": 13
+      },
+      "ast": {
+        "status": "MATCH_CALL",
+        "receiverType": "Identifier",
+        "base": "mobilevideo",
+        "index": null,
+        "attribute": "playsinline",
+        "declarations": [
+          {
+            "type": "MemberExpression",
+            "collectionType": "CallExpression",
+            "collectionReceiver": "document",
+            "method": "getElementsByTagName",
+            "selector": "background-video",
+            "index": 0,
+            "line": 2
+          }
+        ],
+        "loc": {
+          "start": {
+            "line": 3,
+            "column": 0
+          },
+          "end": {
+            "line": 3,
+            "column": 43
+          }
+        },
+        "lexicalResolution": "candidate; not full scope analysis"
+      },
+      "domCount": 0,
+      "indexOutOfBoundsObserved": true
+    },
+    {
+      "route": "/projects/elmento",
+      "sha256": "db58046484d845db9ca7fe8522aaecd524b8a698955915d6d61095a89e7eb1c2",
+      "digestMatch": true,
+      "stack": {
+        "host": "www.relate.studio",
+        "path_sha256": "74e15257cc45f5a4a9bbfbfe8c4b4aa610577ef5725cfd405b07050e9910b3dc",
+        "page_path": "/projects/elmento",
+        "line": 861,
+        "column": 13
+      },
+      "ast": {
+        "status": "MATCH_CALL",
+        "receiverType": "Identifier",
+        "base": "mobilevideo",
+        "index": null,
+        "attribute": "playsinline",
+        "declarations": [
+          {
+            "type": "MemberExpression",
+            "collectionType": "CallExpression",
+            "collectionReceiver": "document",
+            "method": "getElementsByTagName",
+            "selector": "background-video",
+            "index": 0,
+            "line": 2
+          }
+        ],
+        "loc": {
+          "start": {
+            "line": 3,
+            "column": 0
+          },
+          "end": {
+            "line": 3,
+            "column": 43
+          }
+        },
+        "lexicalResolution": "candidate; not full scope analysis"
+      },
+      "domCount": 0,
+      "indexOutOfBoundsObserved": true
+    }
+  ],
+  "profiles": 45,
+  "status": "CONFIRMED_MISSING_TAG_INDEX"
+}

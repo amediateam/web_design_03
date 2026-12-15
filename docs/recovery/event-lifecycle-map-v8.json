@@ -1,0 +1,1869 @@
+{
+  "original": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "listeners": [
+        {
+          "target": "window",
+          "events": [
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "orientationchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "orientationchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "hashchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "hashchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "__wf_destroy",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "wheel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "wheel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "wheel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "popstate",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pageshow",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pageshow",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "focus",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "blur",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scrollend",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousemove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            }
+          ]
+        },
+        {
+          "target": "document",
+          "events": [
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": true
+            },
+            {
+              "type": "touchmove",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchend",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchend",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchcancel",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchcancel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "mousedown",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousedown",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "mousemove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousemove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseup",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "readystatechange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pointerdown",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "pointerup",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "pointerup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": true
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "auxclick",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "change",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "submit",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pointermove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseover",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseover",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            }
+          ]
+        },
+        {
+          "target": "sphere",
+          "events": []
+        },
+        {
+          "target": "canvas",
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "webglcontextrestored",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousedown",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchmove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchend",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            }
+          ]
+        }
+      ],
+      "visibility": [
+        "visible",
+        "visible",
+        "visible"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "listeners": [
+        {
+          "target": "window",
+          "events": [
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "load",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "orientationchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "orientationchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "resize",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "hashchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "hashchange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "__wf_destroy",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "wheel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "wheel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "wheel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "pageshow",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pageshow",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousemove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pagehide",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "popstate",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "focus",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "blur",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scrollend",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            }
+          ]
+        },
+        {
+          "target": "document",
+          "events": [
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "DOMContentLoaded",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchstart",
+              "useCapture": false,
+              "passive": true,
+              "once": true
+            },
+            {
+              "type": "touchmove",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchend",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchend",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "touchcancel",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "touchcancel",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "mousedown",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousedown",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "mousemove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousemove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseup",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseout",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseover",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mouseover",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "scroll",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "pointerdown",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "pointerup",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "pointerup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pointerup",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": true,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "visibilitychange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": true
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "click",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "readystatechange",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pointermove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "pointermove",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "auxclick",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "change",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "submit",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            }
+          ]
+        },
+        {
+          "target": "sphere",
+          "events": []
+        },
+        {
+          "target": "canvas",
+          "events": [
+            {
+              "type": "webglcontextlost",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "webglcontextrestored",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            },
+            {
+              "type": "mousedown",
+              "useCapture": false,
+              "passive": false,
+              "once": false
+            }
+          ]
+        }
+      ],
+      "visibility": [
+        "visible",
+        "visible",
+        "visible"
+      ]
+    }
+  ],
+  "local": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "mode": "reduce",
+      "samples": [
+        {
+          "phase": "initial-home",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 3,
+            "add:window:resize": 1,
+            "add:canvas:webglcontextlost": 1,
+            "add:canvas:webglcontextrestored": 1,
+            "add:window:focus": 1,
+            "add:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 1,
+            "createShader": 2,
+            "deleteShader": 2,
+            "createBuffer": 2,
+            "createTexture": 1,
+            "drawElements": 2
+          }
+        },
+        {
+          "phase": "case-1",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 3,
+            "add:window:resize": 1,
+            "add:canvas:webglcontextlost": 1,
+            "add:canvas:webglcontextrestored": 1,
+            "add:window:focus": 1,
+            "add:document:visibilitychange": 1,
+            "remove:mediaquery:change": 3,
+            "remove:window:resize": 1,
+            "remove:canvas:webglcontextlost": 1,
+            "remove:canvas:webglcontextrestored": 1,
+            "remove:window:focus": 1,
+            "remove:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 1,
+            "createShader": 2,
+            "deleteShader": 2,
+            "createBuffer": 2,
+            "createTexture": 1,
+            "drawElements": 2,
+            "deleteBuffer": 2,
+            "deleteTexture": 1,
+            "deleteProgram": 1
+          }
+        },
+        {
+          "phase": "home-1",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 6,
+            "add:window:resize": 2,
+            "add:canvas:webglcontextlost": 2,
+            "add:canvas:webglcontextrestored": 2,
+            "add:window:focus": 2,
+            "add:document:visibilitychange": 2,
+            "remove:mediaquery:change": 3,
+            "remove:window:resize": 1,
+            "remove:canvas:webglcontextlost": 1,
+            "remove:canvas:webglcontextrestored": 1,
+            "remove:window:focus": 1,
+            "remove:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 2,
+            "createShader": 4,
+            "deleteShader": 4,
+            "createBuffer": 4,
+            "createTexture": 2,
+            "drawElements": 4,
+            "deleteBuffer": 2,
+            "deleteTexture": 1,
+            "deleteProgram": 1
+          }
+        },
+        {
+          "phase": "case-2",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 6,
+            "add:window:resize": 2,
+            "add:canvas:webglcontextlost": 2,
+            "add:canvas:webglcontextrestored": 2,
+            "add:window:focus": 2,
+            "add:document:visibilitychange": 2,
+            "remove:mediaquery:change": 6,
+            "remove:window:resize": 2,
+            "remove:canvas:webglcontextlost": 2,
+            "remove:canvas:webglcontextrestored": 2,
+            "remove:window:focus": 2,
+            "remove:document:visibilitychange": 2
+          },
+          "gpu": {
+            "createProgram": 2,
+            "createShader": 4,
+            "deleteShader": 4,
+            "createBuffer": 4,
+            "createTexture": 2,
+            "drawElements": 4,
+            "deleteBuffer": 4,
+            "deleteTexture": 2,
+            "deleteProgram": 2
+          }
+        },
+        {
+          "phase": "home-2",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 9,
+            "add:window:resize": 3,
+            "add:canvas:webglcontextlost": 3,
+            "add:canvas:webglcontextrestored": 3,
+            "add:window:focus": 3,
+            "add:document:visibilitychange": 3,
+            "remove:mediaquery:change": 6,
+            "remove:window:resize": 2,
+            "remove:canvas:webglcontextlost": 2,
+            "remove:canvas:webglcontextrestored": 2,
+            "remove:window:focus": 2,
+            "remove:document:visibilitychange": 2
+          },
+          "gpu": {
+            "createProgram": 3,
+            "createShader": 6,
+            "deleteShader": 6,
+            "createBuffer": 6,
+            "createTexture": 3,
+            "drawElements": 6,
+            "deleteBuffer": 4,
+            "deleteTexture": 2,
+            "deleteProgram": 2
+          }
+        },
+        {
+          "phase": "case-3",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 9,
+            "add:window:resize": 3,
+            "add:canvas:webglcontextlost": 3,
+            "add:canvas:webglcontextrestored": 3,
+            "add:window:focus": 3,
+            "add:document:visibilitychange": 3,
+            "remove:mediaquery:change": 9,
+            "remove:window:resize": 3,
+            "remove:canvas:webglcontextlost": 3,
+            "remove:canvas:webglcontextrestored": 3,
+            "remove:window:focus": 3,
+            "remove:document:visibilitychange": 3
+          },
+          "gpu": {
+            "createProgram": 3,
+            "createShader": 6,
+            "deleteShader": 6,
+            "createBuffer": 6,
+            "createTexture": 3,
+            "drawElements": 6,
+            "deleteBuffer": 6,
+            "deleteTexture": 3,
+            "deleteProgram": 3
+          }
+        },
+        {
+          "phase": "home-3",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 12,
+            "add:window:resize": 4,
+            "add:canvas:webglcontextlost": 4,
+            "add:canvas:webglcontextrestored": 4,
+            "add:window:focus": 4,
+            "add:document:visibilitychange": 4,
+            "remove:mediaquery:change": 9,
+            "remove:window:resize": 3,
+            "remove:canvas:webglcontextlost": 3,
+            "remove:canvas:webglcontextrestored": 3,
+            "remove:window:focus": 3,
+            "remove:document:visibilitychange": 3
+          },
+          "gpu": {
+            "createProgram": 4,
+            "createShader": 8,
+            "deleteShader": 8,
+            "createBuffer": 8,
+            "createTexture": 4,
+            "drawElements": 8,
+            "deleteBuffer": 6,
+            "deleteTexture": 3,
+            "deleteProgram": 3
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "reduce",
+      "samples": [
+        {
+          "phase": "initial-home",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 3,
+            "add:window:resize": 1,
+            "add:canvas:webglcontextlost": 1,
+            "add:canvas:webglcontextrestored": 1,
+            "add:window:focus": 1,
+            "add:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 1,
+            "createShader": 2,
+            "deleteShader": 2,
+            "createBuffer": 2,
+            "createTexture": 1,
+            "drawElements": 2
+          }
+        },
+        {
+          "phase": "case-1",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 3,
+            "add:window:resize": 1,
+            "add:canvas:webglcontextlost": 1,
+            "add:canvas:webglcontextrestored": 1,
+            "add:window:focus": 1,
+            "add:document:visibilitychange": 1,
+            "remove:mediaquery:change": 3,
+            "remove:window:resize": 1,
+            "remove:canvas:webglcontextlost": 1,
+            "remove:canvas:webglcontextrestored": 1,
+            "remove:window:focus": 1,
+            "remove:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 1,
+            "createShader": 2,
+            "deleteShader": 2,
+            "createBuffer": 2,
+            "createTexture": 1,
+            "drawElements": 2,
+            "deleteBuffer": 2,
+            "deleteTexture": 1,
+            "deleteProgram": 1
+          }
+        },
+        {
+          "phase": "home-1",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 6,
+            "add:window:resize": 2,
+            "add:canvas:webglcontextlost": 2,
+            "add:canvas:webglcontextrestored": 2,
+            "add:window:focus": 2,
+            "add:document:visibilitychange": 2,
+            "remove:mediaquery:change": 3,
+            "remove:window:resize": 1,
+            "remove:canvas:webglcontextlost": 1,
+            "remove:canvas:webglcontextrestored": 1,
+            "remove:window:focus": 1,
+            "remove:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 2,
+            "createShader": 4,
+            "deleteShader": 4,
+            "createBuffer": 4,
+            "createTexture": 2,
+            "drawElements": 4,
+            "deleteBuffer": 2,
+            "deleteTexture": 1,
+            "deleteProgram": 1
+          }
+        },
+        {
+          "phase": "case-2",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 6,
+            "add:window:resize": 2,
+            "add:canvas:webglcontextlost": 2,
+            "add:canvas:webglcontextrestored": 2,
+            "add:window:focus": 2,
+            "add:document:visibilitychange": 2,
+            "remove:mediaquery:change": 6,
+            "remove:window:resize": 2,
+            "remove:canvas:webglcontextlost": 2,
+            "remove:canvas:webglcontextrestored": 2,
+            "remove:window:focus": 2,
+            "remove:document:visibilitychange": 2
+          },
+          "gpu": {
+            "createProgram": 2,
+            "createShader": 4,
+            "deleteShader": 4,
+            "createBuffer": 4,
+            "createTexture": 2,
+            "drawElements": 4,
+            "deleteBuffer": 4,
+            "deleteTexture": 2,
+            "deleteProgram": 2
+          }
+        },
+        {
+          "phase": "home-2",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 9,
+            "add:window:resize": 3,
+            "add:canvas:webglcontextlost": 3,
+            "add:canvas:webglcontextrestored": 3,
+            "add:window:focus": 3,
+            "add:document:visibilitychange": 3,
+            "remove:mediaquery:change": 6,
+            "remove:window:resize": 2,
+            "remove:canvas:webglcontextlost": 2,
+            "remove:canvas:webglcontextrestored": 2,
+            "remove:window:focus": 2,
+            "remove:document:visibilitychange": 2
+          },
+          "gpu": {
+            "createProgram": 3,
+            "createShader": 6,
+            "deleteShader": 6,
+            "createBuffer": 6,
+            "createTexture": 3,
+            "drawElements": 6,
+            "deleteBuffer": 4,
+            "deleteTexture": 2,
+            "deleteProgram": 2
+          }
+        },
+        {
+          "phase": "case-3",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 9,
+            "add:window:resize": 3,
+            "add:canvas:webglcontextlost": 3,
+            "add:canvas:webglcontextrestored": 3,
+            "add:window:focus": 3,
+            "add:document:visibilitychange": 3,
+            "remove:mediaquery:change": 9,
+            "remove:window:resize": 3,
+            "remove:canvas:webglcontextlost": 3,
+            "remove:canvas:webglcontextrestored": 3,
+            "remove:window:focus": 3,
+            "remove:document:visibilitychange": 3
+          },
+          "gpu": {
+            "createProgram": 3,
+            "createShader": 6,
+            "deleteShader": 6,
+            "createBuffer": 6,
+            "createTexture": 3,
+            "drawElements": 6,
+            "deleteBuffer": 6,
+            "deleteTexture": 3,
+            "deleteProgram": 3
+          }
+        },
+        {
+          "phase": "home-3",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 12,
+            "add:window:resize": 4,
+            "add:canvas:webglcontextlost": 4,
+            "add:canvas:webglcontextrestored": 4,
+            "add:window:focus": 4,
+            "add:document:visibilitychange": 4,
+            "remove:mediaquery:change": 9,
+            "remove:window:resize": 3,
+            "remove:canvas:webglcontextlost": 3,
+            "remove:canvas:webglcontextrestored": 3,
+            "remove:window:focus": 3,
+            "remove:document:visibilitychange": 3
+          },
+          "gpu": {
+            "createProgram": 4,
+            "createShader": 8,
+            "deleteShader": 8,
+            "createBuffer": 8,
+            "createTexture": 4,
+            "drawElements": 8,
+            "deleteBuffer": 6,
+            "deleteTexture": 3,
+            "deleteProgram": 3
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "mode": "no-preference",
+      "samples": [
+        {
+          "phase": "initial-home",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 3,
+            "add:window:resize": 1,
+            "add:canvas:webglcontextlost": 1,
+            "add:canvas:webglcontextrestored": 1,
+            "add:window:focus": 1,
+            "add:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 1,
+            "createShader": 2,
+            "deleteShader": 2,
+            "createBuffer": 2,
+            "createTexture": 1,
+            "drawElements": 2
+          }
+        },
+        {
+          "phase": "case-1",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 3,
+            "add:window:resize": 1,
+            "add:canvas:webglcontextlost": 1,
+            "add:canvas:webglcontextrestored": 1,
+            "add:window:focus": 1,
+            "add:document:visibilitychange": 1,
+            "remove:mediaquery:change": 3,
+            "remove:window:resize": 1,
+            "remove:canvas:webglcontextlost": 1,
+            "remove:canvas:webglcontextrestored": 1,
+            "remove:window:focus": 1,
+            "remove:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 1,
+            "createShader": 2,
+            "deleteShader": 2,
+            "createBuffer": 2,
+            "createTexture": 1,
+            "drawElements": 2,
+            "deleteBuffer": 2,
+            "deleteTexture": 1,
+            "deleteProgram": 1
+          }
+        },
+        {
+          "phase": "home-1",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 6,
+            "add:window:resize": 2,
+            "add:canvas:webglcontextlost": 2,
+            "add:canvas:webglcontextrestored": 2,
+            "add:window:focus": 2,
+            "add:document:visibilitychange": 2,
+            "remove:mediaquery:change": 3,
+            "remove:window:resize": 1,
+            "remove:canvas:webglcontextlost": 1,
+            "remove:canvas:webglcontextrestored": 1,
+            "remove:window:focus": 1,
+            "remove:document:visibilitychange": 1
+          },
+          "gpu": {
+            "createProgram": 2,
+            "createShader": 4,
+            "deleteShader": 4,
+            "createBuffer": 4,
+            "createTexture": 2,
+            "drawElements": 4,
+            "deleteBuffer": 2,
+            "deleteTexture": 1,
+            "deleteProgram": 1
+          }
+        },
+        {
+          "phase": "case-2",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 6,
+            "add:window:resize": 2,
+            "add:canvas:webglcontextlost": 2,
+            "add:canvas:webglcontextrestored": 2,
+            "add:window:focus": 2,
+            "add:document:visibilitychange": 2,
+            "remove:mediaquery:change": 6,
+            "remove:window:resize": 2,
+            "remove:canvas:webglcontextlost": 2,
+            "remove:canvas:webglcontextrestored": 2,
+            "remove:window:focus": 2,
+            "remove:document:visibilitychange": 2
+          },
+          "gpu": {
+            "createProgram": 2,
+            "createShader": 4,
+            "deleteShader": 4,
+            "createBuffer": 4,
+            "createTexture": 2,
+            "drawElements": 4,
+            "deleteBuffer": 4,
+            "deleteTexture": 2,
+            "deleteProgram": 2
+          }
+        },
+        {
+          "phase": "home-2",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 9,
+            "add:window:resize": 3,
+            "add:canvas:webglcontextlost": 3,
+            "add:canvas:webglcontextrestored": 3,
+            "add:window:focus": 3,
+            "add:document:visibilitychange": 3,
+            "remove:mediaquery:change": 6,
+            "remove:window:resize": 2,
+            "remove:canvas:webglcontextlost": 2,
+            "remove:canvas:webglcontextrestored": 2,
+            "remove:window:focus": 2,
+            "remove:document:visibilitychange": 2
+          },
+          "gpu": {
+            "createProgram": 3,
+            "createShader": 6,
+            "deleteShader": 6,
+            "createBuffer": 6,
+            "createTexture": 3,
+            "drawElements": 6,
+            "deleteBuffer": 4,
+            "deleteTexture": 2,
+            "deleteProgram": 2
+          }
+        },
+        {
+          "phase": "case-3",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 9,
+            "add:window:resize": 3,
+            "add:canvas:webglcontextlost": 3,
+            "add:canvas:webglcontextrestored": 3,
+            "add:window:focus": 3,
+            "add:document:visibilitychange": 3,
+            "remove:mediaquery:change": 9,
+            "remove:window:resize": 3,
+            "remove:canvas:webglcontextlost": 3,
+            "remove:canvas:webglcontextrestored": 3,
+            "remove:window:focus": 3,
+            "remove:document:visibilitychange": 3
+          },
+          "gpu": {
+            "createProgram": 3,
+            "createShader": 6,
+            "deleteShader": 6,
+            "createBuffer": 6,
+            "createTexture": 3,
+            "drawElements": 6,
+            "deleteBuffer": 6,
+            "deleteTexture": 3,
+            "deleteProgram": 3
+          }
+        },
+        {
+          "phase": "home-3",
+          "listeners": {
+            "add:document:resize": 1,
+            "add:document:change": 2,
+            "add:mediaquery:change": 12,
+            "add:window:resize": 4,
+            "add:canvas:webglcontextlost": 4,
+            "add:canvas:webglcontextrestored": 4,
+            "add:window:focus": 4,
+            "add:document:visibilitychange": 4,
+            "remove:mediaquery:change": 9,
+            "remove:window:resize": 3,
+            "remove:canvas:webglcontextlost": 3,
+            "remove:canvas:webglcontextrestored": 3,
+            "remove:window:focus": 3,
+            "remove:document:visibilitychange": 3
+          },
+          "gpu": {
+            "createProgram": 4,
+            "createShader": 8,
+            "deleteShader": 8,
+            "createBuffer": 8,
+            "createTexture": 4,
+            "drawElements": 8,
+            "deleteBuffer": 6,
+            "deleteTexture": 3,
+            "deleteProgram": 3
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Original listeners snapshot only, no teardown proof",
+    "Headless tab switching did not produce hidden visibility",
+    "Call counts do not establish unique live listeners"
+  ]
+}

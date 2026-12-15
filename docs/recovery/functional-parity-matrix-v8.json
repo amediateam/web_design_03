@@ -1,0 +1,46 @@
+{
+  "verified": [
+    [
+      "route availability",
+      "V4/V7"
+    ],
+    [
+      "typography and DPR subset",
+      "V7 920 comparisons"
+    ],
+    [
+      "testimonial selection",
+      "V5"
+    ],
+    [
+      "mobile opening",
+      "V7"
+    ],
+    [
+      "local context restore",
+      "V8"
+    ],
+    [
+      "local own resource cleanup",
+      "V8"
+    ]
+  ],
+  "holds": [
+    "original preloader",
+    "original menu closing",
+    "Lenis behavior",
+    "GSAP exact motion",
+    "Swiper cube geometry",
+    "sphere/tile/explode",
+    "visibility transition",
+    "original disposal",
+    "memory root",
+    "full visual parity"
+  ],
+  "independent": [
+    "keyboard/ARIA",
+    "neutral WebGL preview",
+    "no original media",
+    "no reproduction of missing-video exception"
+  ]
+}
