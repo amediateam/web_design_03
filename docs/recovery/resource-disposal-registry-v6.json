@@ -200,5 +200,21 @@
     "disconnect resize observer",
     "remove event listeners",
     "cancel pending frame"
-  ]
+  ],
+  "localImplementation": {
+    "status": "IMPLEMENTED_PENDING_TEST",
+    "resources": [
+      "2 vertex/index buffers",
+      "1 procedural texture",
+      "1 program",
+      "2 shaders deleted after link"
+    ],
+    "cleanup": [
+      "ResizeObserver.disconnect",
+      "remove resize/context listeners",
+      "cancel pending rAF",
+      "delete buffers/texture/program"
+    ],
+    "test": "scene_compare.py"
+  }
 }

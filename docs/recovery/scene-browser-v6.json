@@ -1,0 +1,2041 @@
+{
+  "run": 49470390105,
+  "profiles": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "mode": "no-preference",
+      "http": 200,
+      "errors": 0,
+      "observations": [
+        {
+          "phase": "startup",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1440,
+                "height": 900,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1440,
+                  900
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 26,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 156
+            },
+            "raf": 23,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "settled",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1440,
+                "height": 900,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1440,
+                  900
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1560
+            },
+            "raf": 187,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-center",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1440,
+                "height": 900,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1440,
+                  900
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1638
+            },
+            "raf": 201,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-move",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1440,
+                "height": 900,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1440,
+                  900
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1872
+            },
+            "raf": 237,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-away",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1440,
+                "height": 900,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1440,
+                  900
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1911
+            },
+            "raf": 243,
+            "reduced": false,
+            "bodyOverflow": "visible"
+          }
+        },
+        {
+          "phase": "resize",
+          "data": {
+            "viewport": [
+              1420,
+              880
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1420,
+                880
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1420,
+                "height": 880,
+                "rect": [
+                  0,
+                  0,
+                  1420,
+                  880
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1420,
+                  880
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1911
+            },
+            "raf": 283,
+            "reduced": false,
+            "bodyOverflow": "visible"
+          }
+        },
+        {
+          "phase": "scroll",
+          "data": {
+            "viewport": [
+              1420,
+              880
+            ],
+            "dpr": 1,
+            "scrollY": 1200,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                -1200,
+                1420,
+                880
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 1420,
+                "height": 880,
+                "rect": [
+                  0,
+                  -1200,
+                  1420,
+                  880
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  1420,
+                  880
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1911
+            },
+            "raf": 313,
+            "reduced": false,
+            "bodyOverflow": "visible"
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 2,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "observations": [
+        {
+          "phase": "startup",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2880,
+                "height": 1800,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2880,
+                  1800
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 26,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 156
+            },
+            "raf": 20,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "settled",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2880,
+                "height": 1800,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2880,
+                  1800
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1287
+            },
+            "raf": 158,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-center",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2880,
+                "height": 1800,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2880,
+                  1800
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1365
+            },
+            "raf": 168,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-move",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2880,
+                "height": 1800,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2880,
+                  1800
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1560
+            },
+            "raf": 193,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-away",
+          "data": {
+            "viewport": [
+              1440,
+              900
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1440,
+                900
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2880,
+                "height": 1800,
+                "rect": [
+                  0,
+                  0,
+                  1440,
+                  900
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2880,
+                  1800
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1599
+            },
+            "raf": 203,
+            "reduced": true,
+            "bodyOverflow": "visible"
+          }
+        },
+        {
+          "phase": "resize",
+          "data": {
+            "viewport": [
+              1420,
+              880
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                1420,
+                880
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2840,
+                "height": 1760,
+                "rect": [
+                  0,
+                  0,
+                  1420,
+                  880
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2840,
+                  1760
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1599
+            },
+            "raf": 349,
+            "reduced": true,
+            "bodyOverflow": "visible"
+          }
+        },
+        {
+          "phase": "scroll",
+          "data": {
+            "viewport": [
+              1420,
+              880
+            ],
+            "dpr": 2,
+            "scrollY": 1200,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                -1200,
+                1420,
+                880
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 2840,
+                "height": 1760,
+                "rect": [
+                  0,
+                  -1200,
+                  1420,
+                  880
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  2840,
+                  1760
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": true,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "default",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": true,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 35,
+              "createBuffer": 156,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 1599
+            },
+            "raf": 428,
+            "reduced": true,
+            "bodyOverflow": "visible"
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 2,
+      "mode": "no-preference",
+      "http": 200,
+      "errors": 0,
+      "observations": [
+        {
+          "phase": "startup",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 585,
+                "height": 1266,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  585,
+                  1266
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 104
+            },
+            "raf": 24,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "settled",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 585,
+                "height": 1266,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  585,
+                  1266
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 7176
+            },
+            "raf": 1008,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-center",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 585,
+                "height": 1266,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  585,
+                  1266
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 7774
+            },
+            "raf": 1078,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-move",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 585,
+                "height": 1266,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  585,
+                  1266
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 8372
+            },
+            "raf": 1149,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-away",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 585,
+                "height": 1266,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  585,
+                  1266
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 8398
+            },
+            "raf": 1152,
+            "reduced": false,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "resize",
+          "data": {
+            "viewport": [
+              370,
+              824
+            ],
+            "dpr": 2,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                370,
+                824
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 555,
+                "height": 1236,
+                "rect": [
+                  0,
+                  0,
+                  370,
+                  824
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  555,
+                  1236
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 10322
+            },
+            "raf": 1457,
+            "reduced": false,
+            "bodyOverflow": "visible"
+          }
+        },
+        {
+          "phase": "scroll",
+          "data": {
+            "viewport": [
+              370,
+              824
+            ],
+            "dpr": 2,
+            "scrollY": 1200,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                -1200,
+                370,
+                824
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 555,
+                "height": 1236,
+                "rect": [
+                  0,
+                  -1200,
+                  370,
+                  824
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  555,
+                  1236
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 10374
+            },
+            "raf": 1640,
+            "reduced": false,
+            "bodyOverflow": "visible"
+          }
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "dpr": 1,
+      "mode": "reduce",
+      "http": 200,
+      "errors": 0,
+      "observations": [
+        {
+          "phase": "startup",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 390,
+                "height": 844,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  390,
+                  844
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 104
+            },
+            "raf": 24,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "settled",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 390,
+                "height": 844,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  390,
+                  844
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 7150
+            },
+            "raf": 1005,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-center",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 390,
+                "height": 844,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  390,
+                  844
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 7722
+            },
+            "raf": 1072,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-move",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 390,
+                "height": 844,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  390,
+                  844
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 8320
+            },
+            "raf": 1143,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "pointer-away",
+          "data": {
+            "viewport": [
+              390,
+              844
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                390,
+                844
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 390,
+                "height": 844,
+                "rect": [
+                  0,
+                  0,
+                  390,
+                  844
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  390,
+                  844
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 8346
+            },
+            "raf": 1146,
+            "reduced": true,
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "phase": "resize",
+          "data": {
+            "viewport": [
+              370,
+              824
+            ],
+            "dpr": 1,
+            "scrollY": 0,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                0,
+                370,
+                824
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 370,
+                "height": 824,
+                "rect": [
+                  0,
+                  0,
+                  370,
+                  824
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  370,
+                  824
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 10244
+            },
+            "raf": 1447,
+            "reduced": true,
+            "bodyOverflow": "visible"
+          }
+        },
+        {
+          "phase": "scroll",
+          "data": {
+            "viewport": [
+              370,
+              824
+            ],
+            "dpr": 1,
+            "scrollY": 1200,
+            "three": "128",
+            "root": {
+              "rect": [
+                0,
+                -1200,
+                370,
+                824
+              ],
+              "children": 4
+            },
+            "canvases": [
+              {
+                "width": 370,
+                "height": 824,
+                "rect": [
+                  0,
+                  -1200,
+                  370,
+                  824
+                ],
+                "visibility": "visible",
+                "pointerEvents": "auto",
+                "cursor": "grab",
+                "root": true
+              }
+            ],
+            "contexts": [
+              {
+                "type": "webgl2",
+                "lost": false,
+                "drawingBuffer": [
+                  370,
+                  824
+                ],
+                "attributes": {
+                  "alpha": true,
+                  "antialias": false,
+                  "depth": true,
+                  "desynchronized": false,
+                  "failIfMajorPerformanceCaveat": false,
+                  "powerPreference": "low-power",
+                  "premultipliedAlpha": true,
+                  "preserveDrawingBuffer": false,
+                  "stencil": true,
+                  "xrCompatible": false
+                },
+                "maxTextureSize": 8192
+              }
+            ],
+            "calls": {
+              "createTexture": 28,
+              "createBuffer": 104,
+              "createProgram": 1,
+              "createShader": 2,
+              "deleteShader": 2,
+              "drawElements": 10270
+            },
+            "raf": 1624,
+            "reduced": true,
+            "bodyOverflow": "visible"
+          }
+        }
+      ]
+    }
+  ]
+}
