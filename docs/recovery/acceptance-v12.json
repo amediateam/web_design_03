@@ -1,0 +1,270 @@
+{
+  "status": "RC3_OPT_IN_LOCAL_PREVIEW_ACCEPTED_FULL_PARITY_HOLD",
+  "baseline": "cafc77521c8dd90b606dbf3a1fe022dc00599b2f",
+  "auditedCode": "7d24b7bb53ac52c97e283645f8fd97a7f070cf0c",
+  "run": 49481341186,
+  "jobs": [
+    {
+      "id": 152325320943,
+      "name": "probe (motion)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321258,
+      "name": "probe (responsive-reso)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321273,
+      "name": "probe (runtime)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321287,
+      "name": "probe (responsive-touch)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321319,
+      "name": "probe (responsive-home)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321323,
+      "name": "probe (clock)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321331,
+      "name": "probe (design)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321341,
+      "name": "probe (lcp-baseline)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321347,
+      "name": "probe (candidate-desktop)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321348,
+      "name": "probe (baseline-mobile)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321359,
+      "name": "probe (baseline-desktop)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321367,
+      "name": "probe (responsive-gotbit)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321377,
+      "name": "probe (candidate-mobile)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321384,
+      "name": "probe (lcp-candidate)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321434,
+      "name": "probe (content)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321447,
+      "name": "probe (scene)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321448,
+      "name": "probe (responsive-dpr)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321465,
+      "name": "probe (responsive-elmento)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321499,
+      "name": "probe (security)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321502,
+      "name": "probe (motion-mobile)",
+      "conclusion": "success"
+    },
+    {
+      "id": 152325321540,
+      "name": "probe (motion-desktop)",
+      "conclusion": "success"
+    }
+  ],
+  "regression": {
+    "checks": 950,
+    "comparisons": 920,
+    "total": 1870,
+    "summary": [
+      {
+        "name": "probe (motion)",
+        "job": 152325320943,
+        "tag": "MOTION_COMPARE",
+        "checks": 72,
+        "comparisons": 0,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (responsive-reso)",
+        "job": 152325321258,
+        "tag": "LOCAL_RESPONSIVE_SUMMARY",
+        "checks": 60,
+        "comparisons": 150,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (runtime)",
+        "job": 152325321273,
+        "tag": "RUNTIME_LOCAL",
+        "checks": 72,
+        "comparisons": 0,
+        "failures": [],
+        "mismatches": [],
+        "contextLoss": "PASS"
+      },
+      {
+        "name": "probe (responsive-touch)",
+        "job": 152325321287,
+        "tag": "LOCAL_RESPONSIVE_SUMMARY",
+        "checks": 60,
+        "comparisons": 64,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (responsive-home)",
+        "job": 152325321319,
+        "tag": "LOCAL_RESPONSIVE_SUMMARY",
+        "checks": 90,
+        "comparisons": 210,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (design)",
+        "job": 152325321331,
+        "tag": "DESIGN_COMPARE",
+        "checks": 150,
+        "comparisons": 0,
+        "failures": [],
+        "mismatches": 0
+      },
+      {
+        "name": "probe (responsive-gotbit)",
+        "job": 152325321367,
+        "tag": "LOCAL_RESPONSIVE_SUMMARY",
+        "checks": 60,
+        "comparisons": 150,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (content)",
+        "job": 152325321434,
+        "tag": "CONTENT_COMPARE",
+        "checks": 80,
+        "comparisons": 0,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (scene)",
+        "job": 152325321447,
+        "tag": "SCENE_COMPARE",
+        "checks": 84,
+        "comparisons": 0,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (responsive-dpr)",
+        "job": 152325321448,
+        "tag": "LOCAL_RESPONSIVE_SUMMARY",
+        "checks": 84,
+        "comparisons": 196,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (responsive-elmento)",
+        "job": 152325321465,
+        "tag": "LOCAL_RESPONSIVE_SUMMARY",
+        "checks": 60,
+        "comparisons": 150,
+        "failures": [],
+        "mismatches": []
+      },
+      {
+        "name": "probe (security)",
+        "job": 152325321499,
+        "tag": "RELEASE_V10",
+        "checks": 78,
+        "comparisons": 0,
+        "failures": [],
+        "mismatches": [],
+        "auditCounts": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        }
+      }
+    ]
+  },
+  "additional": {
+    "originalTransformTrials": 10,
+    "meshRecords": 325,
+    "rendererTrials": 20,
+    "rendererChecks": 280,
+    "motionTrials": 10,
+    "motionChecks": 50,
+    "lighthouseTrials": 10
+  },
+  "decisions": {
+    "cameraFacingOrientation": "PASS_OBSERVED_PROFILES",
+    "dimensionOrder": "PASS_OBSERVED_PROFILES",
+    "quaternionGroupModel": "PASS_FOR_MEASURED_QUATERNIONS",
+    "groupPointerDynamics": "HOLD_ORIGINAL_LAW",
+    "selection": "PASS_NEUTRAL_ONLY",
+    "expandCollapse": "PASS_NEUTRAL_ONLY_ORIGINAL_EXPLODE_HOLD",
+    "startup": "OBSERVED_ORIGINAL_EXACT_TIMINGS_HOLD",
+    "renderer": "ACCEPTED_OPT_IN",
+    "lcp": "FAIL_2500_MS_BUDGET",
+    "fullVisualParity": "HOLD",
+    "publicRelease": "HOLD"
+  },
+  "integrity": {
+    "baselineBlobs": 219,
+    "unchanged": 216,
+    "changed": [
+      "src/features/content/home-sections.tsx",
+      "src/styles/scene-recovery.css",
+      "tsconfig.json"
+    ],
+    "absent": [],
+    "main": "475c724a9616976eac9a3bad201dad34b3aa3154"
+  }
+}
