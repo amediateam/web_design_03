@@ -7,3 +7,6 @@ All four visual jobs PASS; eight full-page pairs captured, with numeric diffs on
 
 ## Performance and heap baseline
 20 Lighthouse and 20 bundle profiles complete. All route median LCP >2500ms; CLS and TBT within provisional budgets. Home aria-allowed-role failure in 5/5 Lighthouse runs. Four heap profiles, eight snapshots; navigation delta 632595/628247 bytes, idle delta 304 bytes each; code delta 603668/600808 bytes. Dominator paths include DevTools and Playwright injected code. Idle and navigation durations unequal in first analysis, causal attribution HOLD. Matched CDP-only control run 49474665389 queued. Candidate commit 9ef6259 includes two independent changes (tabpanel element semantics and unchanged-size draw dedupe); four-variant CI run 49474582266 queued; neither optimization accepted or improvement claimed before results. Original parity and LCP budget HOLD/FAIL respectively. Full baseline metadata stored in docs/recovery. Main unchanged; no public deployment.
+
+## V10 closure
+Both candidate fixes accepted for accessibility and draw-count metrics, no LCP gain proven. Controlled 49474582266 PASS. Matched CDP-only 49474665389 PASS acquisition, 500928/502888 bytes growth in repeat; root cause HOLD. See V10 evidence archives.

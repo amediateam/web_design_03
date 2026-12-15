@@ -1,0 +1,88 @@
+{
+  "release": "RC1-preview",
+  "base": "1c85f15844fad69e8ce485d5ca758307e8a2be1c",
+  "status": "PARTIAL_ACCEPTANCE",
+  "verified": [
+    {
+      "gate": "V9 controlled variants",
+      "run": 49474582266,
+      "status": "PASS",
+      "checks": 624
+    },
+    {
+      "gate": "ARIA defect",
+      "status": "PASS",
+      "before": "5/5 failed",
+      "after": "0/5 failures"
+    },
+    {
+      "gate": "Draw count",
+      "status": "PASS",
+      "before": 2,
+      "after": 1
+    },
+    {
+      "gate": "V9 matched memory acquisition",
+      "run": 49474665389,
+      "status": "PASS"
+    },
+    {
+      "gate": "V9 combined application CI",
+      "commit": "9ef6259fbbbfb236aa9875b0068ce8946f00a16b",
+      "status": "PASS_11_WORKFLOWS"
+    }
+  ],
+  "pending": [
+    "V10 LCP chain and 20 measurements",
+    "V10 visual paired audit",
+    "V10 security and preview SEO",
+    "Final source manifest verification"
+  ],
+  "holds": [
+    {
+      "id": "GAP-01",
+      "description": "Original application source and sourcemaps",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-02",
+      "description": "Rights to original media/text/fonts/shaders",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-03",
+      "description": "Full visual/geometry parity",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-04",
+      "description": "GSAP/Lenis/Swiper exact behavior",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-05",
+      "description": "Sphere/tile/explode/preloader",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-06",
+      "description": "Memory retention root cause",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-07",
+      "description": "LCP budget four routes",
+      "status": "FAIL_BASELINE"
+    },
+    {
+      "id": "GAP-08",
+      "description": "Real hardware/cross-browser/hosting security",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-09",
+      "description": "Public SEO and deployment authorization",
+      "status": "HOLD"
+    }
+  ]
+}

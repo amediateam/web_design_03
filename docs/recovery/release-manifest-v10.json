@@ -1,0 +1,875 @@
+{
+  "type": "historical-baseline-manifest",
+  "baseCommit": "1c85f15844fad69e8ce485d5ca758307e8a2be1c",
+  "tree": "f66fb782860c9a2f646a31d817a9e72c84ab0997",
+  "mainAtCheck": "475c724a9616976eac9a3bad201dad34b3aa3154",
+  "hashAlgorithm": "Git blob SHA (not SHA-256)",
+  "blobs": [
+    {
+      "path": ".github/workflows/bootstrap.yml",
+      "sha": "5828e23b1e267f7b14425f40f7a547ba7c4be534",
+      "size": 1702
+    },
+    {
+      "path": ".github/workflows/recovery-ast.yml",
+      "sha": "634533f82d4e10b1e496c16fd16c8c5d860f9d39",
+      "size": 662
+    },
+    {
+      "path": ".github/workflows/recovery-browser.yml",
+      "sha": "301877475546d432117d68e289e7b76c287ba41f",
+      "size": 806
+    },
+    {
+      "path": ".github/workflows/recovery-bundle-v9.yml",
+      "sha": "849b3823118856d80d28f5ec71eca7c2cd1e6cd0",
+      "size": 1332
+    },
+    {
+      "path": ".github/workflows/recovery-content-compare.yml",
+      "sha": "0b416aaf596c94ce136d6cd7041829b30a45ebcc",
+      "size": 1502
+    },
+    {
+      "path": ".github/workflows/recovery-content.yml",
+      "sha": "f70da508cd8d89759b37485537ddd82d8ef1f794",
+      "size": 841
+    },
+    {
+      "path": ".github/workflows/recovery-design-compare.yml",
+      "sha": "3e930d5655faa2ee1af49e847a85ff42cf6c1996",
+      "size": 1508
+    },
+    {
+      "path": ".github/workflows/recovery-design.yml",
+      "sha": "7985c185d5b222457fff16a09465eae5063dab00",
+      "size": 1376
+    },
+    {
+      "path": ".github/workflows/recovery-error-root.yml",
+      "sha": "4950f27d8f4abd3e8dd329a50bb1d29df85dac5c",
+      "size": 991
+    },
+    {
+      "path": ".github/workflows/recovery-inventory.yml",
+      "sha": "fce981a175d8ab89d5195082f2d2a69b06aa9d24",
+      "size": 1420
+    },
+    {
+      "path": ".github/workflows/recovery-local-clock.yml",
+      "sha": "ed848cd960615ff1832452c5f383e77f5b4389ea",
+      "size": 1421
+    },
+    {
+      "path": ".github/workflows/recovery-matched-v9.yml",
+      "sha": "74cd2614cbbc162202f0fb7aab56aa30dcc1c6e1",
+      "size": 1600
+    },
+    {
+      "path": ".github/workflows/recovery-motion-compare.yml",
+      "sha": "216eadcb6a9d4637fcaaf92bb65c1a7cab21afbf",
+      "size": 1548
+    },
+    {
+      "path": ".github/workflows/recovery-motion.yml",
+      "sha": "603789d77ab6b3c61ce154a32e943893a34e00d4",
+      "size": 1360
+    },
+    {
+      "path": ".github/workflows/recovery-opt-v9.yml",
+      "sha": "7af09d5df81bed16c00b12ef0fb021cf75e3ae7c",
+      "size": 2542
+    },
+    {
+      "path": ".github/workflows/recovery-responsive-local.yml",
+      "sha": "51d8af3821b77cfa112d2d8a0999bed0a4a66638",
+      "size": 1616
+    },
+    {
+      "path": ".github/workflows/recovery-responsive.yml",
+      "sha": "387771c0fab2e17bbdc9dbfe81ae89ae6060e99d",
+      "size": 979
+    },
+    {
+      "path": ".github/workflows/recovery-runtime-extra.yml",
+      "sha": "e7a5f4203e478370fd0bdb9d539e65b70e35e9e8",
+      "size": 1641
+    },
+    {
+      "path": ".github/workflows/recovery-runtime-local.yml",
+      "sha": "241abc7ba4a0f3642c2b318533054579b626dff4",
+      "size": 1455
+    },
+    {
+      "path": ".github/workflows/recovery-runtime.yml",
+      "sha": "1cc9d74a44fbdea2042a6d1c455b301b735751a5",
+      "size": 940
+    },
+    {
+      "path": ".github/workflows/recovery-scene-compare.yml",
+      "sha": "3622eaf3bdbee57e7dd58155f077368303d75742",
+      "size": 1525
+    },
+    {
+      "path": ".github/workflows/recovery-scene.yml",
+      "sha": "be19d4d082f732e15f6fe01440ab061a99ac0a69",
+      "size": 1350
+    },
+    {
+      "path": ".github/workflows/recovery-v9.yml",
+      "sha": "d82de4295b221b99328aff7457da8bb737e9856d",
+      "size": 2263
+    },
+    {
+      "path": ".gitignore",
+      "sha": "a5841615512f4cca7f424a7df3ca80c3a5ae13af",
+      "size": 154
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "419975016cc3db40614cb149e6b64bc518736a4f",
+      "size": 1028
+    },
+    {
+      "path": "README.md",
+      "sha": "e215bc4ccf138bbc38ad58ad57e92135484b3c0f",
+      "size": 1450
+    },
+    {
+      "path": "RECOVERY_V1.md",
+      "sha": "d310a20d5f9f1ba790702ec0adfc990b79b58793",
+      "size": 3518
+    },
+    {
+      "path": "RECOVERY_V2.md",
+      "sha": "9682765b87e80f6b4f65b2466bd05907747f8688",
+      "size": 4869
+    },
+    {
+      "path": "RECOVERY_V3.md",
+      "sha": "4a3776f08ae57b17c34461f62d2fe2bad92aa311",
+      "size": 2367
+    },
+    {
+      "path": "RECOVERY_V4.md",
+      "sha": "1e87afe4ebdf90bc091b3491e5808d042838fd42",
+      "size": 2265
+    },
+    {
+      "path": "RECOVERY_V5.md",
+      "sha": "7b6ca8b1333fbaaa32c4f1ef3f913e53d7777f4b",
+      "size": 2879
+    },
+    {
+      "path": "RECOVERY_V6.md",
+      "sha": "ebc38e5410d8cde2155775701a860dc671d322f6",
+      "size": 3553
+    },
+    {
+      "path": "RECOVERY_V7.md",
+      "sha": "17cea3e02266e5683e7fce4b22ce5331038dceca",
+      "size": 2205
+    },
+    {
+      "path": "RECOVERY_V8.md",
+      "sha": "5b47fefd13afcd673d1be077cb47b423e00b8dcf",
+      "size": 1627
+    },
+    {
+      "path": "RECOVERY_V9.md",
+      "sha": "31b5c70b0872496cd74d99f7eb731f3305ec5e04",
+      "size": 2558
+    },
+    {
+      "path": "docs/recovery/acceptance-gates-v7.json",
+      "sha": "06d1894a11efaf1a3bc85ce796f2fe10c78a0dea",
+      "size": 782
+    },
+    {
+      "path": "docs/recovery/acceptance-gates-v9.json",
+      "sha": "b51c0170e2ee1b404c1e05969308f1b5f25e5df5",
+      "size": 572
+    },
+    {
+      "path": "docs/recovery/asset-manifest-v4.json",
+      "sha": "bbbbad424fc6b2d79dd0b18c401f04c8f76878d5",
+      "size": 107284
+    },
+    {
+      "path": "docs/recovery/ast-v2-first-run.json",
+      "sha": "d1e688c146fc6bacd718545910b9b244c397eb11",
+      "size": 111685
+    },
+    {
+      "path": "docs/recovery/ast-v2-revised.json",
+      "sha": "3b9fcf8d7af9929bab524cc976bef708783e7752",
+      "size": 148847
+    },
+    {
+      "path": "docs/recovery/breakpoint-matrix-v7.json",
+      "sha": "56e22203aafec1aae7da389ba8926739178bf2d5",
+      "size": 35603
+    },
+    {
+      "path": "docs/recovery/browser-v2.json",
+      "sha": "09c872f343efad9eafd0b218a5d5dcd03004837c",
+      "size": 15715
+    },
+    {
+      "path": "docs/recovery/bundle-baseline-v9.json",
+      "sha": "84a79d75c51894ab5c4e6fd2e6b8db7b5bc687fe",
+      "size": 56314
+    },
+    {
+      "path": "docs/recovery/canvas-dpr-policy-v7.json",
+      "sha": "26cec6f5e31dc12e186b03fd65da7cb5d049e212",
+      "size": 8338
+    },
+    {
+      "path": "docs/recovery/component-hierarchy-v4.md",
+      "sha": "0ad54bb7c0cad370c9972a5364846ad7aaebc65f",
+      "size": 673
+    },
+    {
+      "path": "docs/recovery/component-map.md",
+      "sha": "0fe008735cb36f53b6b4815e17351358ce7f04cd",
+      "size": 889
+    },
+    {
+      "path": "docs/recovery/component-style-map-v3.md",
+      "sha": "9fc470cfbd8ac84f66305578b11b265ede8f6c40",
+      "size": 1186
+    },
+    {
+      "path": "docs/recovery/content-recovery-map-v4.json",
+      "sha": "fd61f6ce9388f4652e2faac636aeadb7acccbf12",
+      "size": 6310
+    },
+    {
+      "path": "docs/recovery/content-summary-v4.json",
+      "sha": "28b0eee273ee6ffce09ee71314cfc31f63adf2d1",
+      "size": 17000
+    },
+    {
+      "path": "docs/recovery/design-browser-v3.json",
+      "sha": "3d9f6e14dcc8519c975c7c970e8a9cba7b7b1349",
+      "size": 99266
+    },
+    {
+      "path": "docs/recovery/design-static-summary-v3.json",
+      "sha": "c858944b6ad6bbb2beb9cc5f7fa3bf4dcc25ce2c",
+      "size": 8201
+    },
+    {
+      "path": "docs/recovery/design-token-registry-v3.json",
+      "sha": "30dff32e6b861f207468d8f661ad5a9451d96aa5",
+      "size": 4465
+    },
+    {
+      "path": "docs/recovery/dom-structure-map-v3.json",
+      "sha": "4b15b7540088df5531c148ea3a2663b182ff8d11",
+      "size": 4898
+    },
+    {
+      "path": "docs/recovery/error-root-cause-registry-v8.json",
+      "sha": "6e6c960225b25ac854b05a60376552a2e35d2afa",
+      "size": 3777
+    },
+    {
+      "path": "docs/recovery/event-lifecycle-map-v8.json",
+      "sha": "0947383e02811de3fb2348f5fb74cb8c24cea7c3",
+      "size": 52373
+    },
+    {
+      "path": "docs/recovery/evidence-inventory-v1.json",
+      "sha": "8fd0f49095805bf3819776e7535fc8836020645b",
+      "size": 17674
+    },
+    {
+      "path": "docs/recovery/functional-parity-matrix-v8.json",
+      "sha": "905d5a6d2ec1766ba753323d5804303180fe109b",
+      "size": 791
+    },
+    {
+      "path": "docs/recovery/geometry-map-v6.json",
+      "sha": "66f432a41be552538b05815d4f1c1e9183314cec",
+      "size": 1782
+    },
+    {
+      "path": "docs/recovery/heap-analysis-v9.json",
+      "sha": "77ac52ce1323b3003202c43e4264ca6613c6d8c7",
+      "size": 154521
+    },
+    {
+      "path": "docs/recovery/interaction-state-machine-v5.json",
+      "sha": "269a8ad01a667f42984bbef57e332d6a477286b7",
+      "size": 2366
+    },
+    {
+      "path": "docs/recovery/material-texture-registry-v6.json",
+      "sha": "c560fd833424adf56007a040cf559c564edc7371",
+      "size": 1739
+    },
+    {
+      "path": "docs/recovery/media-dependency-graph-v4.json",
+      "sha": "cfa04fa81293a9c6776d2c42f0ea8eb01787ec30",
+      "size": 83973
+    },
+    {
+      "path": "docs/recovery/mobile-interaction-map-v7.json",
+      "sha": "25ca4e5145a01f864427e87a86a2e6f0f63294f3",
+      "size": 1774
+    },
+    {
+      "path": "docs/recovery/motion-browser-v5.json",
+      "sha": "c94b5f3ab1aa13d791e9855f3d3475d8ebf21a46",
+      "size": 248170
+    },
+    {
+      "path": "docs/recovery/motion-dependency-graph-v5.json",
+      "sha": "dd24ffb80642f547c8e76ff7fe336ddfe11c9890",
+      "size": 8226
+    },
+    {
+      "path": "docs/recovery/motion-static-v5.json",
+      "sha": "cb8e136f8a146ffd60bf83662b72164f8839200a",
+      "size": 59302
+    },
+    {
+      "path": "docs/recovery/motion-token-registry-v5.json",
+      "sha": "82eac812db34dd268b820003fbf2f95b0f111b35",
+      "size": 16693
+    },
+    {
+      "path": "docs/recovery/optimization-register-v9.json",
+      "sha": "3e1cd786846cdd80c056c1cce7a18bee25f67916",
+      "size": 891
+    },
+    {
+      "path": "docs/recovery/page-structure-registry-v4.json",
+      "sha": "b98d8af58a252052a395d011c1c157a24ea72f81",
+      "size": 60398
+    },
+    {
+      "path": "docs/recovery/performance-baseline-v9.json",
+      "sha": "618a86fe59572accf4780348f23b42a37fd84b71",
+      "size": 51866
+    },
+    {
+      "path": "docs/recovery/performance-budget-v9.json",
+      "sha": "9815820dca94056558aa9b869c96fcb504bb48ba",
+      "size": 1480
+    },
+    {
+      "path": "docs/recovery/regression-suite-v8.json",
+      "sha": "52b01f9596db1a0e7e0ffd5125ce61a291dff2c3",
+      "size": 46153
+    },
+    {
+      "path": "docs/recovery/render-lifecycle-map-v6.json",
+      "sha": "6ee1da3a598f962a9afec79c05d662881357e61a",
+      "size": 6533
+    },
+    {
+      "path": "docs/recovery/resource-disposal-registry-v6.json",
+      "sha": "2f30dfad6bade7c6aadb213c1554033d3e96036c",
+      "size": 4472
+    },
+    {
+      "path": "docs/recovery/responsive-evidence-v7.json",
+      "sha": "c237779b850eae76fa33b0bffb0662f935f9f1ca",
+      "size": 171303
+    },
+    {
+      "path": "docs/recovery/responsive-token-registry-v7.json",
+      "sha": "505a624ad56a733007f6ba03de2c730ad20d2ee9",
+      "size": 1692
+    },
+    {
+      "path": "docs/recovery/route-map.json",
+      "sha": "6660bce0b2515627c3f2af14eeff4341bcf61711",
+      "size": 1035
+    },
+    {
+      "path": "docs/recovery/runtime-behavior-registry-v8.json",
+      "sha": "662eaa9998c746557063634a7d45b0c24b9dcc0d",
+      "size": 140955
+    },
+    {
+      "path": "docs/recovery/runtime-errors-v8.json",
+      "sha": "ae2fe1f4049104edeed8bbc2fcad31a703413fda",
+      "size": 1874
+    },
+    {
+      "path": "docs/recovery/scene-browser-v6.json",
+      "sha": "4e7406b03711d81a01ba878ddbb134ef366b8663",
+      "size": 54647
+    },
+    {
+      "path": "docs/recovery/scene-interaction-state-v6.json",
+      "sha": "b81a69ae0e91cafd423ee2e87268cd87ac8d3243",
+      "size": 14382
+    },
+    {
+      "path": "docs/recovery/scene-registry-v6.json",
+      "sha": "0a753b15a20332b485280fa71a23b990081d904a",
+      "size": 17426
+    },
+    {
+      "path": "docs/recovery/scene-static-v6.json",
+      "sha": "c1430977b9cf231f629651f538dc76fd894fdeed",
+      "size": 77206
+    },
+    {
+      "path": "docs/recovery/subsystem-map-v2.md",
+      "sha": "4f7d9d01acc29ae330feb89b567ff9ce45ba30c4",
+      "size": 1164
+    },
+    {
+      "path": "docs/recovery/timeline-map-v5.json",
+      "sha": "a48f44f9e825652826ed4348e70bc0ccfb3a35af",
+      "size": 6871
+    },
+    {
+      "path": "docs/recovery/trigger-registry-v5.json",
+      "sha": "950918718dbdbb550e30edd697af1c8f76a397f4",
+      "size": 4036
+    },
+    {
+      "path": "docs/recovery/visual-difference-registry-v9.json",
+      "sha": "0a4b8d8f3a7be1ee762961df8ac0b94e7ee3eb7b",
+      "size": 114321
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha": "05e726d1b4201bc8c7716d2b058279676582e8c0",
+      "size": 465
+    },
+    {
+      "path": "next.config.ts",
+      "sha": "a48134d7ad0c6caf12fc6ba58979acaa2b8d7723",
+      "size": 589
+    },
+    {
+      "path": "package-lock.json",
+      "sha": "7ac75de57042b1e74ef8323e4fb3df05e32e3963",
+      "size": 233114
+    },
+    {
+      "path": "package.json",
+      "sha": "b9e0554a7a07bbea1312fed3d800f8070cf4c660",
+      "size": 544
+    },
+    {
+      "path": "public/file.svg",
+      "sha": "004145cddf3f9db91b57b9cb596683c8eb420862",
+      "size": 391
+    },
+    {
+      "path": "public/globe.svg",
+      "sha": "567f17b0d7c7fb662c16d4357dd74830caf2dccb",
+      "size": 1035
+    },
+    {
+      "path": "public/next.svg",
+      "sha": "5174b28c565c285e3e312ec5178be64fbeca8398",
+      "size": 1375
+    },
+    {
+      "path": "public/vercel.svg",
+      "sha": "77053960334e2e34dc584dea8019925c3b4ccca9",
+      "size": 128
+    },
+    {
+      "path": "public/window.svg",
+      "sha": "b2b2a44f6ebc70c450043c05a002e7a93ba5d651",
+      "size": 385
+    },
+    {
+      "path": "scripts/recovery/analyze-ast.mjs",
+      "sha": "6533216fb974b553e788a19b62a694d3bfa2aa6d",
+      "size": 8876
+    },
+    {
+      "path": "scripts/recovery/analyze-ast.test.mjs",
+      "sha": "62d97a1a626ec81cad30eb90768fb1f2139a4174",
+      "size": 1196
+    },
+    {
+      "path": "scripts/recovery/browser_probe.py",
+      "sha": "337ee277bcd839c2afd2abc194e6fa0fb29124a8",
+      "size": 2999
+    },
+    {
+      "path": "scripts/recovery/bundle_v9.py",
+      "sha": "d6964fdf0fd8bf81767d224b306b90dabbb4982a",
+      "size": 3691
+    },
+    {
+      "path": "scripts/recovery/content_audit.py",
+      "sha": "0a5798ceac98ba3910b836d9c6edc0aa88d28e2a",
+      "size": 8211
+    },
+    {
+      "path": "scripts/recovery/content_compare.py",
+      "sha": "f4550a0ec0b353e2ea8b8000f0d96b32c9b65879",
+      "size": 4609
+    },
+    {
+      "path": "scripts/recovery/content_test.py",
+      "sha": "1d3ab0e851d0092dc5c6c7c0245c36234b9dc38f",
+      "size": 1310
+    },
+    {
+      "path": "scripts/recovery/deep_ast.py",
+      "sha": "c2eb1ba0381d09ed5a7d77574b148d1d09edc280",
+      "size": 5344
+    },
+    {
+      "path": "scripts/recovery/design_browser.py",
+      "sha": "c0eece2ce9bff653046a48d68a9e45a711e336b9",
+      "size": 3972
+    },
+    {
+      "path": "scripts/recovery/design_compare.py",
+      "sha": "efee9b09e154a57f60d989e788fac0789e58d5e1",
+      "size": 3417
+    },
+    {
+      "path": "scripts/recovery/design_static.py",
+      "sha": "a76ba71d4f03c85e4178af073939a1024cdf832d",
+      "size": 5917
+    },
+    {
+      "path": "scripts/recovery/design_test.py",
+      "sha": "0e8c8061c057199a6e5b2ac3bfc6eb45ceb62521",
+      "size": 1121
+    },
+    {
+      "path": "scripts/recovery/error_ast.mjs",
+      "sha": "6faaa732fe7ed1feb4147baca47f71d2afd0b674",
+      "size": 2514
+    },
+    {
+      "path": "scripts/recovery/error_root_cause.py",
+      "sha": "060aea2950eec431517fa289fe5de8211a726959",
+      "size": 3282
+    },
+    {
+      "path": "scripts/recovery/heap_v9.py",
+      "sha": "81848155b7f15ece9be520ec3e08fe3be7b45542",
+      "size": 5360
+    },
+    {
+      "path": "scripts/recovery/inventory.py",
+      "sha": "43018530c98fb98a49232a44022ae6a990d42284",
+      "size": 9463
+    },
+    {
+      "path": "scripts/recovery/local_clock_probe.py",
+      "sha": "1dacbf6c839ce0ea90c8d57a22eeaaa7439bdf10",
+      "size": 1630
+    },
+    {
+      "path": "scripts/recovery/matched_v9.py",
+      "sha": "14abc5e350b256acb586a819de36ec045018e6d0",
+      "size": 3441
+    },
+    {
+      "path": "scripts/recovery/motion_ast.mjs",
+      "sha": "a0d36f1705fc8f2457a088a7ef96031535c8865d",
+      "size": 5353
+    },
+    {
+      "path": "scripts/recovery/motion_ast.test.mjs",
+      "sha": "1ee8d32d7c39f52bb6b692bf73a22f6cd93d823b",
+      "size": 1007
+    },
+    {
+      "path": "scripts/recovery/motion_browser.py",
+      "sha": "0bca21c98d02405eec459f7b7f6d13e98df51cb7",
+      "size": 4218
+    },
+    {
+      "path": "scripts/recovery/motion_compare.py",
+      "sha": "e19d93abbf354f3b106a79315cb3ac2b1a7d7ebb",
+      "size": 3718
+    },
+    {
+      "path": "scripts/recovery/motion_static.py",
+      "sha": "e6707a26e5554a4dbe4581dcb426257a3abad4f8",
+      "size": 2062
+    },
+    {
+      "path": "scripts/recovery/opt_v9.py",
+      "sha": "b012b00491dcbd20946338c24faf6bbe2265d1ee",
+      "size": 2331
+    },
+    {
+      "path": "scripts/recovery/perf_v9.py",
+      "sha": "53b90951ff2169cfd87640dda138017fabf48a26",
+      "size": 2338
+    },
+    {
+      "path": "scripts/recovery/responsive_local.py",
+      "sha": "153783e56ab188dc0321dfcee0f7e2bf739b40b1",
+      "size": 8775
+    },
+    {
+      "path": "scripts/recovery/responsive_original.py",
+      "sha": "209ef5882758986292da3b82bc43db88cfb3e693",
+      "size": 6864
+    },
+    {
+      "path": "scripts/recovery/runtime_extra.py",
+      "sha": "398f8687b35109efe7e28d19f0931cd39f22c1b3",
+      "size": 4794
+    },
+    {
+      "path": "scripts/recovery/runtime_local.py",
+      "sha": "df0a726efa185cf31b55ab440786828f51d92eb9",
+      "size": 6901
+    },
+    {
+      "path": "scripts/recovery/runtime_original.py",
+      "sha": "896e16e2cf29c7d221901f42d394754db82c0fda",
+      "size": 6367
+    },
+    {
+      "path": "scripts/recovery/scene-math.test.mjs",
+      "sha": "ab980780672a8cbd2280cd3af97c2b4c48913147",
+      "size": 1054
+    },
+    {
+      "path": "scripts/recovery/scene_ast.mjs",
+      "sha": "2aa7a614aba5ea3638b2020d25d26bd0f8e00a37",
+      "size": 4507
+    },
+    {
+      "path": "scripts/recovery/scene_ast.test.mjs",
+      "sha": "196095f1434ebc32dff21742e4eec8150b54591a",
+      "size": 979
+    },
+    {
+      "path": "scripts/recovery/scene_browser.py",
+      "sha": "098d6160a0e672865a50586577c5ad019ac0b4fa",
+      "size": 4330
+    },
+    {
+      "path": "scripts/recovery/scene_compare.py",
+      "sha": "d54ba18363dadc1353d0c6c6db81d843d39a8fcb",
+      "size": 5075
+    },
+    {
+      "path": "scripts/recovery/scene_static.py",
+      "sha": "e08f55287cd325821f1cebc26b9685e3a30ca86d",
+      "size": 1353
+    },
+    {
+      "path": "scripts/recovery/smoke.py",
+      "sha": "0b9750991c01f30fefc0272aeae6048dcdc69ba7",
+      "size": 1311
+    },
+    {
+      "path": "scripts/recovery/studio-time.test.mjs",
+      "sha": "b9d0574606534beefe897733e0c433da492837c0",
+      "size": 1003
+    },
+    {
+      "path": "scripts/recovery/testimonial-motion.test.mjs",
+      "sha": "1ee0926ca5dca9b70667655b89963c04c8b4d8d0",
+      "size": 807
+    },
+    {
+      "path": "scripts/recovery/visual_v9.py",
+      "sha": "55866b59fecbbef12591304bc83499d69adb85da",
+      "size": 3882
+    },
+    {
+      "path": "src/app/favicon.ico",
+      "sha": "af98450595e8b8efd9e505cddc5ed705b665a4d8",
+      "size": 15086
+    },
+    {
+      "path": "src/app/globals.css",
+      "sha": "9e0abf1cbd5c73ad42c594b3c9784998a699a0a8",
+      "size": 223
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "sha": "c08396a5db9b2e58c26f1bd947c940da1fba3ff5",
+      "size": 439
+    },
+    {
+      "path": "src/app/not-found.tsx",
+      "sha": "7161c34ab32906e45e81a6c1b58c088ee5860275",
+      "size": 268
+    },
+    {
+      "path": "src/app/page.tsx",
+      "sha": "ad9851888c1945a592e25dde4cedc57c7cf6e547",
+      "size": 305
+    },
+    {
+      "path": "src/app/projects/[slug]/page.tsx",
+      "sha": "09737644baa6b71b99da858d86777e82b654374d",
+      "size": 1323
+    },
+    {
+      "path": "src/components/content/collection-placeholder.tsx",
+      "sha": "7cd9e8a7a9aac47dfdf51f2022fafa01f2a72f8f",
+      "size": 467
+    },
+    {
+      "path": "src/components/content/media-placeholder.tsx",
+      "sha": "c0d66873318f6d53007260d37da183383db73e5c",
+      "size": 409
+    },
+    {
+      "path": "src/components/layout/site-footer.tsx",
+      "sha": "a87b431e53982dae8f8f9b904a631cd7718cd652",
+      "size": 461
+    },
+    {
+      "path": "src/components/layout/site-header.tsx",
+      "sha": "4b5e7a96187d35153dc9f7816c7ed3fd6c5a20a7",
+      "size": 1774
+    },
+    {
+      "path": "src/components/layout/studio-clocks.tsx",
+      "sha": "76713c20de6acc1c49aad325824de380d32bde5e",
+      "size": 614
+    },
+    {
+      "path": "src/components/sections/pending-section.tsx",
+      "sha": "0668682d12cc0003c4f854060247b0b0c44bd837",
+      "size": 229
+    },
+    {
+      "path": "src/components/sections/project-grid.tsx",
+      "sha": "c887d269240ff193dc82b8c928ea4c33eaba90b6",
+      "size": 351
+    },
+    {
+      "path": "src/components/sections/studio-intro.tsx",
+      "sha": "33d8003201ac9c55a46dd796a65189fa16736ffe",
+      "size": 398
+    },
+    {
+      "path": "src/config/site.ts",
+      "sha": "070a9b9f171a12b1b888d19f12adfaf508fb2342",
+      "size": 108
+    },
+    {
+      "path": "src/features/content/case-block.tsx",
+      "sha": "e78c2c013246ae7595fcac6d792ca37bbb371d29",
+      "size": 948
+    },
+    {
+      "path": "src/features/content/home-sections.tsx",
+      "sha": "957073bb7fb4a79fec4d95b533a7f7f3e0062716",
+      "size": 1606
+    },
+    {
+      "path": "src/features/content/structure.ts",
+      "sha": "fc103d24898ea6c008a79e26be7b3d322e9fecc8",
+      "size": 6037
+    },
+    {
+      "path": "src/features/motion/testimonial-motion.ts",
+      "sha": "0ef64d4ef321c6d31057e247eb6e75c2144a6d63",
+      "size": 792
+    },
+    {
+      "path": "src/features/motion/testimonial-tabs.tsx",
+      "sha": "3da9486fe5aa7b809ebd1d479919ba0ee444e62b",
+      "size": 1943
+    },
+    {
+      "path": "src/features/projects/catalog.ts",
+      "sha": "48bac6d002d33eed2fb8c9eb90345e506d50de26",
+      "size": 454
+    },
+    {
+      "path": "src/features/projects/project-card.tsx",
+      "sha": "17920137f7cb492646ecfc36de621e2361a31225",
+      "size": 370
+    },
+    {
+      "path": "src/features/scene/neutral-renderer.ts",
+      "sha": "64d4901f9d24fc6642d05feb8db58a78e17f92ec",
+      "size": 3900
+    },
+    {
+      "path": "src/features/scene/scene-math.ts",
+      "sha": "66e795ab4528b59adc047c0e687455dbaf51f610",
+      "size": 1516
+    },
+    {
+      "path": "src/features/scene/scene-preview.tsx",
+      "sha": "fc2d237d1e2a00450163985ac6154bfa1a9896fb",
+      "size": 2839
+    },
+    {
+      "path": "src/hooks/README.md",
+      "sha": "4afb919f0b9aa56a3182998dabd76784c8d22975",
+      "size": 108
+    },
+    {
+      "path": "src/hooks/use-current-minute.ts",
+      "sha": "e0f098c4a22aad49c402078a03db753d3bda7a2a",
+      "size": 753
+    },
+    {
+      "path": "src/hooks/use-reduced-motion.ts",
+      "sha": "d581fbe87270320db1b4d43bedcf8793bc38ed05",
+      "size": 539
+    },
+    {
+      "path": "src/lib/routes.ts",
+      "sha": "83e9eb216fd256364c40e34127831e4e9e1e3b11",
+      "size": 104
+    },
+    {
+      "path": "src/lib/studio-time.ts",
+      "sha": "5992302d00c705af4bc836f346093bc90ef83e67",
+      "size": 474
+    },
+    {
+      "path": "src/services/README.md",
+      "sha": "0fb64049b3bd7f394016ef5b5e5e1dd805febb9f",
+      "size": 117
+    },
+    {
+      "path": "src/styles/content-recovery.css",
+      "sha": "35c78431efae59391fad76819aed2ee61c7c2157",
+      "size": 2199
+    },
+    {
+      "path": "src/styles/design-tokens.css",
+      "sha": "d89719dc66441aef33bc48cd72612fd542c88a6f",
+      "size": 1178
+    },
+    {
+      "path": "src/styles/navigation-recovery.css",
+      "sha": "9099d74748ab4273dc85bb52eb7307a17bea2ac3",
+      "size": 1009
+    },
+    {
+      "path": "src/styles/recovery.css",
+      "sha": "c92aa8cc7bd0065d9c54841b84def9caab204e6b",
+      "size": 2985
+    },
+    {
+      "path": "src/styles/scene-recovery.css",
+      "sha": "149b01161b303207f80250abae10f7d57235d7a4",
+      "size": 659
+    },
+    {
+      "path": "tsconfig.json",
+      "sha": "cf9c65d3e0676a0169374d827f7abb97497789ef",
+      "size": 670
+    }
+  ],
+  "note": "Manifest binds the pre-V10 tree, not a self-referential final commit. Final RC manifest to bind audited code commit."
+}

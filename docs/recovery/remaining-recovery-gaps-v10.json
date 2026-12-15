@@ -1,0 +1,50 @@
+{
+  "status": "OPEN",
+  "items": [
+    {
+      "id": "GAP-01",
+      "description": "Original application source and sourcemaps",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-02",
+      "description": "Rights to original media/text/fonts/shaders",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-03",
+      "description": "Full visual/geometry parity",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-04",
+      "description": "GSAP/Lenis/Swiper exact behavior",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-05",
+      "description": "Sphere/tile/explode/preloader",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-06",
+      "description": "Memory retention root cause",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-07",
+      "description": "LCP budget four routes",
+      "status": "FAIL_BASELINE"
+    },
+    {
+      "id": "GAP-08",
+      "description": "Real hardware/cross-browser/hosting security",
+      "status": "HOLD"
+    },
+    {
+      "id": "GAP-09",
+      "description": "Public SEO and deployment authorization",
+      "status": "HOLD"
+    }
+  ]
+}

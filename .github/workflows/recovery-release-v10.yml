@@ -1,0 +1,57 @@
+name: Recovery V10 release acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['src/**','next.config.ts','scripts/recovery/lcp_v10.py','scripts/recovery/release_v10.py','.github/workflows/recovery-release-v10.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acceptance:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [lcp-home,lcp-elmento,lcp-gotbit,lcp-reso,release,visual-home,visual-elmento,visual-gotbit,visual-reso]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: python -m pip install playwright==1.56.0 pillow==11.3.0
+      - run: python -m playwright install --with-deps chromium
+      - if: startsWith(matrix.group, 'lcp-')
+        run: npm install --prefix /tmp/v10-lighthouse lighthouse@12.6.0
+      - name: Release audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm run start -- --hostname 127.0.0.1 --port 3000 >/tmp/v10-next.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          group="${{ matrix.group }}"
+          case "$group" in
+            lcp-*) export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+                   export LIGHTHOUSE_CLI=/tmp/v10-lighthouse/node_modules/lighthouse/cli/index.js
+                   python scripts/recovery/lcp_v10.py "${group#lcp-}" ;;
+            visual-*) python scripts/recovery/visual_v9.py "${group#visual-}" ;;
+            release) python scripts/recovery/release_v10.py ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-${{ matrix.group }}
+          path: recovery-output/*.json
+          if-no-files-found: warn
