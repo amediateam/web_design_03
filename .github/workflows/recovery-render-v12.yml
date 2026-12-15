@@ -2,7 +2,7 @@ name: Recovery V12 isolated renderer and RC regression
 on:
   push:
     branches: [recovery/production-audit]
-    paths: ['scripts/recovery/render_v12.py','.github/workflows/recovery-render-v12.yml']
+    paths: ['scripts/recovery/render_v12.py','scripts/recovery/render_motion_v12.py','.github/workflows/recovery-render-v12.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        group: [baseline-desktop,baseline-mobile,candidate-desktop,candidate-mobile,lcp-baseline,lcp-candidate,design,content,clock,motion,scene,runtime,responsive-home,responsive-elmento,responsive-gotbit,responsive-reso,responsive-dpr,responsive-touch,security]
+        group: [baseline-desktop,baseline-mobile,candidate-desktop,candidate-mobile,lcp-baseline,lcp-candidate,motion-desktop,motion-mobile,design,content,clock,motion,scene,runtime,responsive-home,responsive-elmento,responsive-gotbit,responsive-reso,responsive-dpr,responsive-touch,security]
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -57,6 +57,7 @@ jobs:
           done
           case "$group" in
             baseline-*|candidate-*) python scripts/recovery/render_v12.py "${group%-*}" "${group##*-}" ;;
+            motion-*) python scripts/recovery/render_motion_v12.py "${group##*-}" ;;
             lcp-*) export CHROME_PATH="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
                    export LIGHTHOUSE_CLI=/tmp/v12-lighthouse/node_modules/lighthouse/cli/index.js
                    python scripts/recovery/lcp_v10.py home ;;
