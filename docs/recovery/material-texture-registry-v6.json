@@ -1,0 +1,94 @@
+{
+  "status": "STATIC_OBSERVED",
+  "records": [
+    {
+      "id": "C37426",
+      "api": "THREE.TextureLoader",
+      "owner": null,
+      "loc": [
+        37426,
+        37451,
+        1054,
+        17
+      ],
+      "args": []
+    },
+    {
+      "id": "C37557",
+      "api": "THREE.ShaderMaterial",
+      "owner": "makeTileMaterial",
+      "loc": [
+        37557,
+        39163,
+        1058,
+        13
+      ],
+      "args": [
+        {
+          "kind": "object",
+          "keys": [
+            "transparent",
+            "side",
+            "depthWrite",
+            "uniforms",
+            "vertexShader",
+            "fragmentShader"
+          ],
+          "options": [
+            {
+              "key": "transparent",
+              "kind": "literal",
+              "value": true
+            },
+            {
+              "key": "side",
+              "kind": "three-constant",
+              "value": "THREE.DoubleSide"
+            },
+            {
+              "key": "depthWrite",
+              "kind": "literal",
+              "value": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C42788",
+      "api": "THREE.CanvasTexture",
+      "owner": "loadOneTile",
+      "loc": [
+        42788,
+        42825,
+        1191,
+        19
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "C42961",
+      "api": "THREE.VideoTexture",
+      "owner": "loadOneTile",
+      "loc": [
+        42961,
+        42988,
+        1195,
+        19
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    }
+  ],
+  "rights": "HOLD",
+  "shaderSource": "NOT_RETAINED"
+}

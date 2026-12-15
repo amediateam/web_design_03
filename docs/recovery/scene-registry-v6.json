@@ -1,0 +1,1034 @@
+{
+  "run": 49470390105,
+  "summary": {
+    "constructors": 21,
+    "calls": 115,
+    "functions": 18,
+    "assignments": 14,
+    "edges": 88,
+    "apis": {
+      "THREE.Scene": 1,
+      "THREE.PerspectiveCamera": 1,
+      "THREE.WebGLRenderer": 1,
+      "THREE.Group": 1,
+      "THREE.TextureLoader": 1,
+      "THREE.ShaderMaterial": 1,
+      "THREE.Vector2": 2,
+      "THREE.Vector3": 6,
+      "THREE.PlaneGeometry": 1,
+      "THREE.Mesh": 1,
+      "THREE.CanvasTexture": 1,
+      "THREE.VideoTexture": 1,
+      "THREE.Quaternion": 2,
+      "THREE.Raycaster": 1
+    }
+  },
+  "constructors": [
+    {
+      "id": "C36374",
+      "api": "THREE.Scene",
+      "owner": null,
+      "loc": [
+        36374,
+        36391,
+        1035,
+        16
+      ],
+      "args": []
+    },
+    {
+      "id": "C36410",
+      "api": "THREE.PerspectiveCamera",
+      "owner": null,
+      "loc": [
+        36410,
+        36457,
+        1036,
+        17
+      ],
+      "args": [
+        {
+          "kind": "literal",
+          "value": 60
+        },
+        {
+          "kind": "expression",
+          "type": "BinaryExpression"
+        },
+        {
+          "kind": "literal",
+          "value": 1
+        },
+        {
+          "kind": "literal",
+          "value": 2000
+        }
+      ]
+    },
+    {
+      "id": "C36950",
+      "api": "THREE.WebGLRenderer",
+      "owner": null,
+      "loc": [
+        36950,
+        37141,
+        1041,
+        19
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "ConditionalExpression"
+        }
+      ]
+    },
+    {
+      "id": "C37365",
+      "api": "THREE.Group",
+      "owner": null,
+      "loc": [
+        37365,
+        37382,
+        1051,
+        16
+      ],
+      "args": []
+    },
+    {
+      "id": "C37426",
+      "api": "THREE.TextureLoader",
+      "owner": null,
+      "loc": [
+        37426,
+        37451,
+        1054,
+        17
+      ],
+      "args": []
+    },
+    {
+      "id": "C37557",
+      "api": "THREE.ShaderMaterial",
+      "owner": "makeTileMaterial",
+      "loc": [
+        37557,
+        39163,
+        1058,
+        13
+      ],
+      "args": [
+        {
+          "kind": "object",
+          "keys": [
+            "transparent",
+            "side",
+            "depthWrite",
+            "uniforms",
+            "vertexShader",
+            "fragmentShader"
+          ],
+          "options": [
+            {
+              "key": "transparent",
+              "kind": "literal",
+              "value": true
+            },
+            {
+              "key": "side",
+              "kind": "three-constant",
+              "value": "THREE.DoubleSide"
+            },
+            {
+              "key": "depthWrite",
+              "kind": "literal",
+              "value": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C37881",
+      "api": "THREE.Vector2",
+      "owner": "makeTileMaterial",
+      "loc": [
+        37881,
+        37906,
+        1067,
+        29
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "C39420",
+      "api": "THREE.Vector3",
+      "owner": null,
+      "loc": [
+        39420,
+        39517,
+        1099,
+        16
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "BinaryExpression"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "BinaryExpression"
+        }
+      ]
+    },
+    {
+      "id": "C39663",
+      "api": "THREE.PlaneGeometry",
+      "owner": null,
+      "loc": [
+        39663,
+        39706,
+        1106,
+        16
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "MemberExpression"
+        },
+        {
+          "kind": "expression",
+          "type": "MemberExpression"
+        },
+        {
+          "kind": "literal",
+          "value": 8
+        },
+        {
+          "kind": "literal",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "C39725",
+      "api": "THREE.Mesh",
+      "owner": null,
+      "loc": [
+        39725,
+        39749,
+        1107,
+        17
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "C42788",
+      "api": "THREE.CanvasTexture",
+      "owner": "loadOneTile",
+      "loc": [
+        42788,
+        42825,
+        1191,
+        19
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "C42961",
+      "api": "THREE.VideoTexture",
+      "owner": "loadOneTile",
+      "loc": [
+        42961,
+        42988,
+        1195,
+        19
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "C77399",
+      "api": "THREE.Quaternion",
+      "owner": null,
+      "loc": [
+        77399,
+        77421,
+        2119,
+        20
+      ],
+      "args": []
+    },
+    {
+      "id": "C77439",
+      "api": "THREE.Vector3",
+      "owner": null,
+      "loc": [
+        77439,
+        77465,
+        2120,
+        16
+      ],
+      "args": [
+        {
+          "kind": "literal",
+          "value": 1
+        },
+        {
+          "kind": "literal",
+          "value": 0
+        },
+        {
+          "kind": "literal",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "C77481",
+      "api": "THREE.Vector3",
+      "owner": null,
+      "loc": [
+        77481,
+        77507,
+        2121,
+        14
+      ],
+      "args": [
+        {
+          "kind": "literal",
+          "value": 0
+        },
+        {
+          "kind": "literal",
+          "value": 1
+        },
+        {
+          "kind": "literal",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "C77522",
+      "api": "THREE.Quaternion",
+      "owner": null,
+      "loc": [
+        77522,
+        77544,
+        2122,
+        13
+      ],
+      "args": []
+    },
+    {
+      "id": "C77566",
+      "api": "THREE.Raycaster",
+      "owner": null,
+      "loc": [
+        77566,
+        77587,
+        2123,
+        20
+      ],
+      "args": []
+    },
+    {
+      "id": "C77603",
+      "api": "THREE.Vector2",
+      "owner": null,
+      "loc": [
+        77603,
+        77622,
+        2124,
+        14
+      ],
+      "args": []
+    },
+    {
+      "id": "C80161",
+      "api": "THREE.Vector3",
+      "owner": null,
+      "loc": [
+        80161,
+        80180,
+        2206,
+        19
+      ],
+      "args": []
+    },
+    {
+      "id": "C85081",
+      "api": "THREE.Vector3",
+      "owner": "animate",
+      "loc": [
+        85081,
+        85192,
+        2304,
+        25
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "UnaryExpression"
+        },
+        {
+          "kind": "expression",
+          "type": "CallExpression"
+        },
+        {
+          "kind": "literal",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "id": "C85983",
+      "api": "THREE.Vector3",
+      "owner": "animate",
+      "loc": [
+        85983,
+        86002,
+        2331,
+        21
+      ],
+      "args": []
+    }
+  ],
+  "functions": [
+    {
+      "name": "pauseExtraMobileVideos",
+      "loc": [
+        10999,
+        11380,
+        329,
+        6
+      ]
+    },
+    {
+      "name": "makeTileMaterial",
+      "loc": [
+        37500,
+        39170,
+        1057,
+        4
+      ]
+    },
+    {
+      "name": "loadOneTile",
+      "loc": [
+        41392,
+        44370,
+        1155,
+        4
+      ]
+    },
+    {
+      "name": "loadRemainingTiles",
+      "loc": [
+        44492,
+        44630,
+        1247,
+        4
+      ]
+    },
+    {
+      "name": "usePreloaderFallback",
+      "loc": [
+        57829,
+        59227,
+        1570,
+        4
+      ]
+    },
+    {
+      "name": "checkPreloaderMediaReady",
+      "loc": [
+        59235,
+        59655,
+        1616,
+        4
+      ]
+    },
+    {
+      "name": "maybeStartPreloaderCards",
+      "loc": [
+        67391,
+        67612,
+        1836,
+        4
+      ]
+    },
+    {
+      "name": "startExplode",
+      "loc": [
+        72489,
+        74798,
+        1983,
+        4
+      ]
+    },
+    {
+      "name": "updatePausedState",
+      "loc": [
+        76124,
+        76275,
+        2073,
+        4
+      ]
+    },
+    {
+      "name": "setAutoPaused",
+      "loc": [
+        76280,
+        76363,
+        2078,
+        4
+      ]
+    },
+    {
+      "name": "setManualPaused",
+      "loc": [
+        76368,
+        76455,
+        2082,
+        4
+      ]
+    },
+    {
+      "name": "setPointer",
+      "loc": [
+        78314,
+        78593,
+        2152,
+        4
+      ]
+    },
+    {
+      "name": "pickMesh",
+      "loc": [
+        78598,
+        78780,
+        2159,
+        4
+      ]
+    },
+    {
+      "name": "updatePerfPause",
+      "loc": [
+        82176,
+        83059,
+        2223,
+        4
+      ]
+    },
+    {
+      "name": "animate",
+      "loc": [
+        83067,
+        88493,
+        2251,
+        4
+      ]
+    },
+    {
+      "name": "resumeAnimate",
+      "loc": [
+        88498,
+        88608,
+        2389,
+        4
+      ]
+    },
+    {
+      "name": "pause",
+      "loc": [
+        88888,
+        88940,
+        2406,
+        13
+      ]
+    },
+    {
+      "name": "resume",
+      "loc": [
+        88956,
+        89009,
+        2409,
+        14
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "measureTabs",
+      "to": "M2556",
+      "kind": "owner"
+    },
+    {
+      "from": "centerTab",
+      "to": "M3327",
+      "kind": "owner"
+    },
+    {
+      "from": "centerTab",
+      "to": "M3386",
+      "kind": "owner"
+    },
+    {
+      "from": "resetTabFiller",
+      "to": "M3900",
+      "kind": "owner"
+    },
+    {
+      "from": "updateActiveTab",
+      "to": "M4151",
+      "kind": "owner"
+    },
+    {
+      "from": "updateActiveTab",
+      "to": "M4288",
+      "kind": "owner"
+    },
+    {
+      "from": "stabilizeTeamImages",
+      "to": "M10723",
+      "kind": "owner"
+    },
+    {
+      "from": "loadVideo",
+      "to": "M11697",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterVideoLazyLoad",
+      "to": "M12235",
+      "kind": "owner"
+    },
+    {
+      "from": "targetFor",
+      "to": "M15155",
+      "kind": "owner"
+    },
+    {
+      "from": "targetFor",
+      "to": "M15207",
+      "kind": "owner"
+    },
+    {
+      "from": "tick",
+      "to": "M15696",
+      "kind": "owner"
+    },
+    {
+      "from": "startLoop",
+      "to": "M15787",
+      "kind": "owner"
+    },
+    {
+      "from": "initTeamSwiper",
+      "to": "M16866",
+      "kind": "owner"
+    },
+    {
+      "from": "initTeamSwiper",
+      "to": "M16963",
+      "kind": "owner"
+    },
+    {
+      "from": "destroyTeamSwiper",
+      "to": "M18220",
+      "kind": "owner"
+    },
+    {
+      "from": "observeTeamSection",
+      "to": "M18902",
+      "kind": "owner"
+    },
+    {
+      "from": "observeTeamSection",
+      "to": "M19325",
+      "kind": "owner"
+    },
+    {
+      "from": "getRootSize",
+      "to": "M36081",
+      "kind": "owner"
+    },
+    {
+      "from": "makeTileMaterial",
+      "to": "C37557",
+      "kind": "owner"
+    },
+    {
+      "from": "makeTileMaterial",
+      "to": "C37881",
+      "kind": "owner"
+    },
+    {
+      "from": "makeTileMaterial",
+      "to": "M37938",
+      "kind": "owner"
+    },
+    {
+      "from": "loadOneTile",
+      "to": "M42551",
+      "kind": "owner"
+    },
+    {
+      "from": "loadOneTile",
+      "to": "C42788",
+      "kind": "owner"
+    },
+    {
+      "from": "loadOneTile",
+      "to": "C42961",
+      "kind": "owner"
+    },
+    {
+      "from": "loadOneTile",
+      "to": "M43866",
+      "kind": "owner"
+    },
+    {
+      "from": "loadOneTile",
+      "to": "M43901",
+      "kind": "owner"
+    },
+    {
+      "from": "buildMediaEl",
+      "to": "M55186",
+      "kind": "owner"
+    },
+    {
+      "from": "usePreloaderFallback",
+      "to": "M58194",
+      "kind": "owner"
+    },
+    {
+      "from": "check",
+      "to": "M61758",
+      "kind": "owner"
+    },
+    {
+      "from": "waitForFlipMediaDisplayReady",
+      "to": "M61802",
+      "kind": "owner"
+    },
+    {
+      "from": "finishIntroAfterLastCard",
+      "to": "M63760",
+      "kind": "owner"
+    },
+    {
+      "from": "finishIntroAfterLastCard",
+      "to": "M63804",
+      "kind": "owner"
+    },
+    {
+      "from": "setPointer",
+      "to": "M78356",
+      "kind": "owner"
+    },
+    {
+      "from": "pickMesh",
+      "to": "M78626",
+      "kind": "owner"
+    },
+    {
+      "from": "pickMesh",
+      "to": "M78683",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M83171",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "C85081",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M85804",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "C85983",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M86119",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M86808",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M86862",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M86939",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M87360",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M87407",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M87875",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M87932",
+      "kind": "owner"
+    },
+    {
+      "from": "animate",
+      "to": "M88456",
+      "kind": "owner"
+    },
+    {
+      "from": "resumeAnimate",
+      "to": "M88563",
+      "kind": "owner"
+    },
+    {
+      "from": "initMenu",
+      "to": "M90028",
+      "kind": "owner"
+    },
+    {
+      "from": "initMenuMobile",
+      "to": "M90896",
+      "kind": "owner"
+    },
+    {
+      "from": "onEnter",
+      "to": "M91154",
+      "kind": "owner"
+    },
+    {
+      "from": "onEnter",
+      "to": "M91202",
+      "kind": "owner"
+    },
+    {
+      "from": "onEnter",
+      "to": "M91251",
+      "kind": "owner"
+    },
+    {
+      "from": "onLeaveBack",
+      "to": "M91341",
+      "kind": "owner"
+    },
+    {
+      "from": "onLeaveBack",
+      "to": "M91386",
+      "kind": "owner"
+    },
+    {
+      "from": "onLeaveBack",
+      "to": "M91438",
+      "kind": "owner"
+    },
+    {
+      "from": "updateCursorPosition",
+      "to": "M93255",
+      "kind": "owner"
+    },
+    {
+      "from": "onMouseEnter",
+      "to": "M93683",
+      "kind": "owner"
+    },
+    {
+      "from": "onMouseEnter",
+      "to": "M93839",
+      "kind": "owner"
+    },
+    {
+      "from": "handleScroll",
+      "to": "M94514",
+      "kind": "owner"
+    },
+    {
+      "from": "initTextAnimations",
+      "to": "M95795",
+      "kind": "owner"
+    },
+    {
+      "from": "updateCenterActive",
+      "to": "M97432",
+      "kind": "owner"
+    },
+    {
+      "from": "updateCenterActive",
+      "to": "M97668",
+      "kind": "owner"
+    },
+    {
+      "from": "initMobileMarquee",
+      "to": "M98674",
+      "kind": "owner"
+    },
+    {
+      "from": "initMobileMarquee",
+      "to": "M99066",
+      "kind": "owner"
+    },
+    {
+      "from": "initMobileMarquee",
+      "to": "M99127",
+      "kind": "owner"
+    },
+    {
+      "from": "destroyMobileMarquee",
+      "to": "M101366",
+      "kind": "owner"
+    },
+    {
+      "from": "destroyMobileMarquee",
+      "to": "M101525",
+      "kind": "owner"
+    },
+    {
+      "from": "handleActiveClass",
+      "to": "M103216",
+      "kind": "owner"
+    },
+    {
+      "from": "handleActiveClass",
+      "to": "M103265",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M105138",
+      "kind": "owner"
+    },
+    {
+      "from": "createMedia",
+      "to": "M105794",
+      "kind": "owner"
+    },
+    {
+      "from": "createAutoSpawner",
+      "to": "M107064",
+      "kind": "owner"
+    },
+    {
+      "from": "spawnLoop",
+      "to": "M107226",
+      "kind": "owner"
+    },
+    {
+      "from": "createAutoSpawner",
+      "to": "M108045",
+      "kind": "owner"
+    },
+    {
+      "from": "destroy",
+      "to": "M108275",
+      "kind": "owner"
+    },
+    {
+      "from": "destroy",
+      "to": "M108302",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M108518",
+      "kind": "owner"
+    },
+    {
+      "from": "onMove",
+      "to": "M109687",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M109873",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M109950",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M110006",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M110090",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M110156",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M110217",
+      "kind": "owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "M110360",
+      "kind": "owner"
+    }
+  ]
+}

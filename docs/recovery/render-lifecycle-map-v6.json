@@ -1,0 +1,361 @@
+{
+  "status": "STATIC_CANDIDATES",
+  "records": [
+    {
+      "id": "M15696",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "tick",
+      "event": null,
+      "loc": [
+        15696,
+        15723,
+        468,
+        34
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M15787",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "startLoop",
+      "event": null,
+      "loc": [
+        15787,
+        15814,
+        471,
+        22
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M16866",
+      "api": "cancelAnimationFrame",
+      "method": "cancelAnimationFrame",
+      "owner": "initTeamSwiper",
+      "event": null,
+      "loc": [
+        16866,
+        16891,
+        510,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M35995",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": null,
+      "event": null,
+      "loc": [
+        35995,
+        36036,
+        1023,
+        4
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M37147",
+      "api": "renderer.setPixelRatio",
+      "method": "setPixelRatio",
+      "owner": null,
+      "event": null,
+      "loc": [
+        37147,
+        37224,
+        1046,
+        4
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "CallExpression"
+        }
+      ]
+    },
+    {
+      "id": "M37230",
+      "api": "renderer.setSize",
+      "method": "setSize",
+      "owner": null,
+      "event": null,
+      "loc": [
+        37230,
+        37252,
+        1047,
+        4
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M61758",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "check",
+      "event": null,
+      "loc": [
+        61758,
+        61786,
+        1681,
+        13
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M61802",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "waitForFlipMediaDisplayReady",
+      "event": null,
+      "loc": [
+        61802,
+        61830,
+        1683,
+        6
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M63760",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "finishIntroAfterLastCard",
+      "event": null,
+      "loc": [
+        63760,
+        63903,
+        1743,
+        6
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "FunctionExpression"
+        }
+      ]
+    },
+    {
+      "id": "M63804",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "finishIntroAfterLastCard",
+      "event": null,
+      "loc": [
+        63804,
+        63893,
+        1744,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "FunctionExpression"
+        }
+      ]
+    },
+    {
+      "id": "M83171",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "animate",
+      "event": null,
+      "loc": [
+        83171,
+        83201,
+        2256,
+        15
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M88456",
+      "api": "renderer.render",
+      "method": "render",
+      "owner": "animate",
+      "event": null,
+      "loc": [
+        88456,
+        88486,
+        2387,
+        6
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M88563",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "resumeAnimate",
+      "event": null,
+      "loc": [
+        88563,
+        88593,
+        2391,
+        17
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M88779",
+      "api": "camera.updateProjectionMatrix",
+      "method": "updateProjectionMatrix",
+      "owner": null,
+      "event": null,
+      "loc": [
+        88779,
+        88810,
+        2401,
+        6
+      ],
+      "args": []
+    },
+    {
+      "id": "M88818",
+      "api": "renderer.setSize",
+      "method": "setSize",
+      "owner": null,
+      "event": null,
+      "loc": [
+        88818,
+        88840,
+        2402,
+        6
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M94514",
+      "api": "requestAnimationFrame",
+      "method": "requestAnimationFrame",
+      "owner": "handleScroll",
+      "event": null,
+      "loc": [
+        94514,
+        94635,
+        2586,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "ArrowFunctionExpression"
+        }
+      ]
+    }
+  ],
+  "assignments": [
+    {
+      "target": "videoTextures.vi.needsUpdate",
+      "owner": "animate",
+      "loc": [
+        84605,
+        84641,
+        2288,
+        14
+      ],
+      "value": {
+        "kind": "literal",
+        "value": true
+      }
+    },
+    {
+      "target": "videoTextures.vi.needsUpdate",
+      "owner": "animate",
+      "loc": [
+        84798,
+        84834,
+        2295,
+        10
+      ],
+      "value": {
+        "kind": "literal",
+        "value": true
+      }
+    },
+    {
+      "target": "camera.aspect",
+      "owner": null,
+      "loc": [
+        88750,
+        88771,
+        2400,
+        6
+      ],
+      "value": {
+        "kind": "expression",
+        "type": "BinaryExpression"
+      }
+    }
+  ],
+  "runtime": "HOLD"
+}

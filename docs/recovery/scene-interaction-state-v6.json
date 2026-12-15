@@ -1,0 +1,665 @@
+{
+  "status": "CANDIDATE",
+  "machines": [
+    {
+      "name": "preloader",
+      "states": [
+        "loading",
+        "preview",
+        "exit",
+        "fallback"
+      ],
+      "evidence": [
+        {
+          "name": "usePreloaderFallback",
+          "loc": [
+            57829,
+            59227,
+            1570,
+            4
+          ]
+        },
+        {
+          "name": "checkPreloaderMediaReady",
+          "loc": [
+            59235,
+            59655,
+            1616,
+            4
+          ]
+        },
+        {
+          "name": "maybeStartPreloaderCards",
+          "loc": [
+            67391,
+            67612,
+            1836,
+            4
+          ]
+        },
+        {
+          "name": "startExplode",
+          "loc": [
+            72489,
+            74798,
+            1983,
+            4
+          ]
+        }
+      ],
+      "equivalence": "HOLD"
+    },
+    {
+      "name": "pointer",
+      "states": [
+        "idle",
+        "pointer active",
+        "candidate intersection"
+      ],
+      "evidence": [
+        {
+          "id": "M7302",
+          "api": "tabsWrapper.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchstart",
+          "loc": [
+            7302,
+            7536,
+            212,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M7547",
+          "api": "tabsWrapper.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchmove",
+          "loc": [
+            7547,
+            7940,
+            222,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M7951",
+          "api": "tabsWrapper.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchend",
+          "loc": [
+            7951,
+            8342,
+            235,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M40451",
+          "api": "document.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchstart",
+          "loc": [
+            40451,
+            40521,
+            1133,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "once"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M78626",
+          "api": "raycaster.setFromCamera",
+          "method": "setFromCamera",
+          "owner": "pickMesh",
+          "event": null,
+          "loc": [
+            78626,
+            78664,
+            2160,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M78683",
+          "api": "raycaster.intersectObjects",
+          "method": "intersectObjects",
+          "owner": "pickMesh",
+          "event": null,
+          "loc": [
+            78683,
+            78723,
+            2161,
+            17
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "literal",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": "M79737",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mousedown",
+          "loc": [
+            79737,
+            79792,
+            2197,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M79798",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mousemove",
+          "loc": [
+            79798,
+            79840,
+            2198,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M79846",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mouseup",
+          "loc": [
+            79846,
+            79884,
+            2199,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M79913",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchstart",
+          "loc": [
+            79913,
+            79988,
+            2201,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M79996",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchmove",
+          "loc": [
+            79996,
+            80071,
+            2202,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M80079",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchend",
+          "loc": [
+            80079,
+            80131,
+            2203,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M94712",
+          "api": "wrap.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mousemove",
+          "loc": [
+            94712,
+            94759,
+            2593,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M94993",
+          "api": "wrap.removeEventListener",
+          "method": "removeEventListener",
+          "owner": null,
+          "event": "mousemove",
+          "loc": [
+            94993,
+            95043,
+            2599,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M109873",
+          "api": "footerRoot.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            109873,
+            109942,
+            3093,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "once"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M109950",
+          "api": "footerRoot.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            109950,
+            109998,
+            3094,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110006",
+          "api": "footerRoot.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110006,
+            110058,
+            3095,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110090",
+          "api": "footerRoot.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110090,
+            110146,
+            3098,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110156",
+          "api": "footerRoot.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110156,
+            110207,
+            3099,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110217",
+          "api": "footerRoot.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110217,
+            110272,
+            3100,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        }
+      ],
+      "equivalence": "HOLD"
+    },
+    {
+      "name": "render",
+      "states": [
+        "running",
+        "paused",
+        "resumed"
+      ],
+      "evidence": [
+        {
+          "name": "pauseExtraMobileVideos",
+          "loc": [
+            10999,
+            11380,
+            329,
+            6
+          ]
+        },
+        {
+          "name": "updatePausedState",
+          "loc": [
+            76124,
+            76275,
+            2073,
+            4
+          ]
+        },
+        {
+          "name": "setAutoPaused",
+          "loc": [
+            76280,
+            76363,
+            2078,
+            4
+          ]
+        },
+        {
+          "name": "setManualPaused",
+          "loc": [
+            76368,
+            76455,
+            2082,
+            4
+          ]
+        },
+        {
+          "name": "updatePerfPause",
+          "loc": [
+            82176,
+            83059,
+            2223,
+            4
+          ]
+        },
+        {
+          "name": "animate",
+          "loc": [
+            83067,
+            88493,
+            2251,
+            4
+          ]
+        },
+        {
+          "name": "resumeAnimate",
+          "loc": [
+            88498,
+            88608,
+            2389,
+            4
+          ]
+        },
+        {
+          "name": "pause",
+          "loc": [
+            88888,
+            88940,
+            2406,
+            13
+          ]
+        },
+        {
+          "name": "resume",
+          "loc": [
+            88956,
+            89009,
+            2409,
+            14
+          ]
+        }
+      ],
+      "equivalence": "HOLD"
+    }
+  ]
+}

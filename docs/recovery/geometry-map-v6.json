@@ -1,0 +1,106 @@
+{
+  "status": "STATIC_OBSERVED",
+  "camera": [
+    {
+      "id": "C36410",
+      "api": "THREE.PerspectiveCamera",
+      "owner": null,
+      "loc": [
+        36410,
+        36457,
+        1036,
+        17
+      ],
+      "args": [
+        {
+          "kind": "literal",
+          "value": 60
+        },
+        {
+          "kind": "expression",
+          "type": "BinaryExpression"
+        },
+        {
+          "kind": "literal",
+          "value": 1
+        },
+        {
+          "kind": "literal",
+          "value": 2000
+        }
+      ]
+    }
+  ],
+  "geometry": [
+    {
+      "id": "C37365",
+      "api": "THREE.Group",
+      "owner": null,
+      "loc": [
+        37365,
+        37382,
+        1051,
+        16
+      ],
+      "args": []
+    },
+    {
+      "id": "C39663",
+      "api": "THREE.PlaneGeometry",
+      "owner": null,
+      "loc": [
+        39663,
+        39706,
+        1106,
+        16
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "MemberExpression"
+        },
+        {
+          "kind": "expression",
+          "type": "MemberExpression"
+        },
+        {
+          "kind": "literal",
+          "value": 8
+        },
+        {
+          "kind": "literal",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "C39725",
+      "api": "THREE.Mesh",
+      "owner": null,
+      "loc": [
+        39725,
+        39749,
+        1107,
+        17
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "sphere radius",
+    "tile count",
+    "width and height",
+    "camera placement",
+    "tile positions",
+    "explode positions"
+  ]
+}

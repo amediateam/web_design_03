@@ -1,0 +1,3546 @@
+{
+  "run": 49470390105,
+  "job": 152288969710,
+  "sha256": "eebcbb9f4b967fb9b5e2b6022b842d619bef5440d11c56c00993e844e6a8f258",
+  "units": [
+    {
+      "constructors": [
+        {
+          "id": "C36374",
+          "api": "THREE.Scene",
+          "owner": null,
+          "loc": [
+            36374,
+            36391,
+            1035,
+            16
+          ],
+          "args": []
+        },
+        {
+          "id": "C36410",
+          "api": "THREE.PerspectiveCamera",
+          "owner": null,
+          "loc": [
+            36410,
+            36457,
+            1036,
+            17
+          ],
+          "args": [
+            {
+              "kind": "literal",
+              "value": 60
+            },
+            {
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "kind": "literal",
+              "value": 1
+            },
+            {
+              "kind": "literal",
+              "value": 2000
+            }
+          ]
+        },
+        {
+          "id": "C36950",
+          "api": "THREE.WebGLRenderer",
+          "owner": null,
+          "loc": [
+            36950,
+            37141,
+            1041,
+            19
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "ConditionalExpression"
+            }
+          ]
+        },
+        {
+          "id": "C37365",
+          "api": "THREE.Group",
+          "owner": null,
+          "loc": [
+            37365,
+            37382,
+            1051,
+            16
+          ],
+          "args": []
+        },
+        {
+          "id": "C37426",
+          "api": "THREE.TextureLoader",
+          "owner": null,
+          "loc": [
+            37426,
+            37451,
+            1054,
+            17
+          ],
+          "args": []
+        },
+        {
+          "id": "C37557",
+          "api": "THREE.ShaderMaterial",
+          "owner": "makeTileMaterial",
+          "loc": [
+            37557,
+            39163,
+            1058,
+            13
+          ],
+          "args": [
+            {
+              "kind": "object",
+              "keys": [
+                "transparent",
+                "side",
+                "depthWrite",
+                "uniforms",
+                "vertexShader",
+                "fragmentShader"
+              ],
+              "options": [
+                {
+                  "key": "transparent",
+                  "kind": "literal",
+                  "value": true
+                },
+                {
+                  "key": "side",
+                  "kind": "three-constant",
+                  "value": "THREE.DoubleSide"
+                },
+                {
+                  "key": "depthWrite",
+                  "kind": "literal",
+                  "value": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "C37881",
+          "api": "THREE.Vector2",
+          "owner": "makeTileMaterial",
+          "loc": [
+            37881,
+            37906,
+            1067,
+            29
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "C39420",
+          "api": "THREE.Vector3",
+          "owner": null,
+          "loc": [
+            39420,
+            39517,
+            1099,
+            16
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "BinaryExpression"
+            }
+          ]
+        },
+        {
+          "id": "C39663",
+          "api": "THREE.PlaneGeometry",
+          "owner": null,
+          "loc": [
+            39663,
+            39706,
+            1106,
+            16
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "MemberExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "MemberExpression"
+            },
+            {
+              "kind": "literal",
+              "value": 8
+            },
+            {
+              "kind": "literal",
+              "value": 6
+            }
+          ]
+        },
+        {
+          "id": "C39725",
+          "api": "THREE.Mesh",
+          "owner": null,
+          "loc": [
+            39725,
+            39749,
+            1107,
+            17
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "C42788",
+          "api": "THREE.CanvasTexture",
+          "owner": "loadOneTile",
+          "loc": [
+            42788,
+            42825,
+            1191,
+            19
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "C42961",
+          "api": "THREE.VideoTexture",
+          "owner": "loadOneTile",
+          "loc": [
+            42961,
+            42988,
+            1195,
+            19
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "C77399",
+          "api": "THREE.Quaternion",
+          "owner": null,
+          "loc": [
+            77399,
+            77421,
+            2119,
+            20
+          ],
+          "args": []
+        },
+        {
+          "id": "C77439",
+          "api": "THREE.Vector3",
+          "owner": null,
+          "loc": [
+            77439,
+            77465,
+            2120,
+            16
+          ],
+          "args": [
+            {
+              "kind": "literal",
+              "value": 1
+            },
+            {
+              "kind": "literal",
+              "value": 0
+            },
+            {
+              "kind": "literal",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "C77481",
+          "api": "THREE.Vector3",
+          "owner": null,
+          "loc": [
+            77481,
+            77507,
+            2121,
+            14
+          ],
+          "args": [
+            {
+              "kind": "literal",
+              "value": 0
+            },
+            {
+              "kind": "literal",
+              "value": 1
+            },
+            {
+              "kind": "literal",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "C77522",
+          "api": "THREE.Quaternion",
+          "owner": null,
+          "loc": [
+            77522,
+            77544,
+            2122,
+            13
+          ],
+          "args": []
+        },
+        {
+          "id": "C77566",
+          "api": "THREE.Raycaster",
+          "owner": null,
+          "loc": [
+            77566,
+            77587,
+            2123,
+            20
+          ],
+          "args": []
+        },
+        {
+          "id": "C77603",
+          "api": "THREE.Vector2",
+          "owner": null,
+          "loc": [
+            77603,
+            77622,
+            2124,
+            14
+          ],
+          "args": []
+        },
+        {
+          "id": "C80161",
+          "api": "THREE.Vector3",
+          "owner": null,
+          "loc": [
+            80161,
+            80180,
+            2206,
+            19
+          ],
+          "args": []
+        },
+        {
+          "id": "C85081",
+          "api": "THREE.Vector3",
+          "owner": "animate",
+          "loc": [
+            85081,
+            85192,
+            2304,
+            25
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "UnaryExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "CallExpression"
+            },
+            {
+              "kind": "literal",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "id": "C85983",
+          "api": "THREE.Vector3",
+          "owner": "animate",
+          "loc": [
+            85983,
+            86002,
+            2331,
+            21
+          ],
+          "args": []
+        }
+      ],
+      "calls": [
+        {
+          "id": "M687",
+          "api": "tabsContainer.classList.add",
+          "method": "add",
+          "owner": null,
+          "event": null,
+          "loc": [
+            687,
+            732,
+            17,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M2556",
+          "api": "text.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "measureTabs",
+          "event": null,
+          "loc": [
+            2556,
+            2584,
+            65,
+            10
+          ],
+          "args": []
+        },
+        {
+          "id": "M3024",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "resize",
+          "loc": [
+            3024,
+            3151,
+            79,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M3327",
+          "api": "tabsWrapper.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "centerTab",
+          "event": null,
+          "loc": [
+            3327,
+            3362,
+            87,
+            26
+          ],
+          "args": []
+        },
+        {
+          "id": "M3386",
+          "api": "tab.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "centerTab",
+          "event": null,
+          "loc": [
+            3386,
+            3413,
+            88,
+            22
+          ],
+          "args": []
+        },
+        {
+          "id": "M3900",
+          "api": "filler.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "resetTabFiller",
+          "event": null,
+          "loc": [
+            3900,
+            3930,
+            101,
+            6
+          ],
+          "args": []
+        },
+        {
+          "id": "M4151",
+          "api": "tab.classList.add",
+          "method": "add",
+          "owner": "updateActiveTab",
+          "event": null,
+          "loc": [
+            4151,
+            4181,
+            109,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M4288",
+          "api": "tab.classList.remove",
+          "method": "remove",
+          "owner": "updateActiveTab",
+          "event": null,
+          "loc": [
+            4288,
+            4321,
+            114,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M5526",
+          "api": "tabsContainer.classList.add",
+          "method": "add",
+          "owner": null,
+          "event": null,
+          "loc": [
+            5526,
+            5566,
+            155,
+            27
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M5843",
+          "api": "tabsContainer.classList.remove",
+          "method": "remove",
+          "owner": null,
+          "event": null,
+          "loc": [
+            5843,
+            5886,
+            163,
+            27
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M6940",
+          "api": "autoplayObserver.observe",
+          "method": "observe",
+          "owner": null,
+          "event": null,
+          "loc": [
+            6940,
+            6973,
+            197,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M7025",
+          "api": "tab.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "click",
+          "loc": [
+            7025,
+            7113,
+            201,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M7302",
+          "api": "tabsWrapper.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchstart",
+          "loc": [
+            7302,
+            7536,
+            212,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M7547",
+          "api": "tabsWrapper.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchmove",
+          "loc": [
+            7547,
+            7940,
+            222,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M7951",
+          "api": "tabsWrapper.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchend",
+          "loc": [
+            7951,
+            8342,
+            235,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M10723",
+          "api": "obs.disconnect",
+          "method": "disconnect",
+          "owner": "stabilizeTeamImages",
+          "event": null,
+          "loc": [
+            10723,
+            10739,
+            318,
+            10
+          ],
+          "args": []
+        },
+        {
+          "id": "M11697",
+          "api": "video.load",
+          "method": "load",
+          "owner": "loadVideo",
+          "event": null,
+          "loc": [
+            11697,
+            11709,
+            348,
+            8
+          ],
+          "args": []
+        },
+        {
+          "id": "M12235",
+          "api": "video.load",
+          "method": "load",
+          "owner": "initFooterVideoLazyLoad",
+          "event": null,
+          "loc": [
+            12235,
+            12247,
+            362,
+            8
+          ],
+          "args": []
+        },
+        {
+          "id": "M15155",
+          "api": "teamBlock.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "targetFor",
+          "event": null,
+          "loc": [
+            15155,
+            15188,
+            453,
+            17
+          ],
+          "args": []
+        },
+        {
+          "id": "M15207",
+          "api": "image.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "targetFor",
+          "event": null,
+          "loc": [
+            15207,
+            15236,
+            454,
+            17
+          ],
+          "args": []
+        },
+        {
+          "id": "M15696",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "tick",
+          "event": null,
+          "loc": [
+            15696,
+            15723,
+            468,
+            34
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M15787",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "startLoop",
+          "event": null,
+          "loc": [
+            15787,
+            15814,
+            471,
+            22
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M16139",
+          "api": "floater.classList.add",
+          "method": "add",
+          "owner": null,
+          "event": null,
+          "loc": [
+            16139,
+            16174,
+            483,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M16417",
+          "api": "floater.classList.remove",
+          "method": "remove",
+          "owner": null,
+          "event": null,
+          "loc": [
+            16417,
+            16455,
+            495,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M16469",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "resize",
+          "loc": [
+            16469,
+            16586,
+            497,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M16866",
+          "api": "cancelAnimationFrame",
+          "method": "cancelAnimationFrame",
+          "owner": "initTeamSwiper",
+          "event": null,
+          "loc": [
+            16866,
+            16891,
+            510,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M16963",
+          "api": "floater.classList.add",
+          "method": "add",
+          "owner": "initTeamSwiper",
+          "event": null,
+          "loc": [
+            16963,
+            16998,
+            514,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M18220",
+          "api": "floater.classList.remove",
+          "method": "remove",
+          "owner": "destroyTeamSwiper",
+          "event": null,
+          "loc": [
+            18220,
+            18258,
+            559,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M18659",
+          "api": "teamVisibilityObserver.disconnect",
+          "method": "disconnect",
+          "owner": null,
+          "event": null,
+          "loc": [
+            18659,
+            18694,
+            568,
+            10
+          ],
+          "args": []
+        },
+        {
+          "id": "M18902",
+          "api": "teamVisibilityObserver.disconnect",
+          "method": "disconnect",
+          "owner": "observeTeamSection",
+          "event": null,
+          "loc": [
+            18902,
+            18937,
+            577,
+            34
+          ],
+          "args": []
+        },
+        {
+          "id": "M19325",
+          "api": "obs.observe",
+          "method": "observe",
+          "owner": "observeTeamSection",
+          "event": null,
+          "loc": [
+            19325,
+            19346,
+            589,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M35995",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": null,
+          "event": null,
+          "loc": [
+            35995,
+            36036,
+            1023,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M36081",
+          "api": "root.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "getRootSize",
+          "event": null,
+          "loc": [
+            36081,
+            36109,
+            1025,
+            14
+          ],
+          "args": []
+        },
+        {
+          "id": "M37147",
+          "api": "renderer.setPixelRatio",
+          "method": "setPixelRatio",
+          "owner": null,
+          "event": null,
+          "loc": [
+            37147,
+            37224,
+            1046,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "CallExpression"
+            }
+          ]
+        },
+        {
+          "id": "M37230",
+          "api": "renderer.setSize",
+          "method": "setSize",
+          "owner": null,
+          "event": null,
+          "loc": [
+            37230,
+            37252,
+            1047,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M37388",
+          "api": "scene.add",
+          "method": "add",
+          "owner": null,
+          "event": null,
+          "loc": [
+            37388,
+            37404,
+            1052,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M37938",
+          "api": "dirVec.clone",
+          "method": "clone",
+          "owner": "makeTileMaterial",
+          "event": null,
+          "loc": [
+            37938,
+            37952,
+            1068,
+            28
+          ],
+          "args": []
+        },
+        {
+          "id": "M40000",
+          "api": "group.add",
+          "method": "add",
+          "owner": null,
+          "event": null,
+          "loc": [
+            40000,
+            40015,
+            1115,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M40380",
+          "api": "document.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "click",
+          "loc": [
+            40380,
+            40445,
+            1132,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "once"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M40451",
+          "api": "document.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchstart",
+          "loc": [
+            40451,
+            40521,
+            1133,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "once"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M42551",
+          "api": "safariCanvas.getContext",
+          "method": "getContext",
+          "owner": "loadOneTile",
+          "event": null,
+          "loc": [
+            42551,
+            42580,
+            1186,
+            27
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M43866",
+          "api": "vid.load",
+          "method": "load",
+          "owner": "loadOneTile",
+          "event": null,
+          "loc": [
+            43866,
+            43876,
+            1222,
+            8
+          ],
+          "args": []
+        },
+        {
+          "id": "M43901",
+          "api": "loader.load",
+          "method": "load",
+          "owner": "loadOneTile",
+          "event": null,
+          "loc": [
+            43901,
+            44355,
+            1224,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "MemberExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "FunctionExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "FunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M55186",
+          "api": "el.load",
+          "method": "load",
+          "owner": "buildMediaEl",
+          "event": null,
+          "loc": [
+            55186,
+            55195,
+            1495,
+            8
+          ],
+          "args": []
+        },
+        {
+          "id": "M58194",
+          "api": "currentEl.load",
+          "method": "load",
+          "owner": "usePreloaderFallback",
+          "event": null,
+          "loc": [
+            58194,
+            58210,
+            1581,
+            10
+          ],
+          "args": []
+        },
+        {
+          "id": "M61758",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "check",
+          "event": null,
+          "loc": [
+            61758,
+            61786,
+            1681,
+            13
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M61802",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "waitForFlipMediaDisplayReady",
+          "event": null,
+          "loc": [
+            61802,
+            61830,
+            1683,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M63760",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "finishIntroAfterLastCard",
+          "event": null,
+          "loc": [
+            63760,
+            63903,
+            1743,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "FunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M63804",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "finishIntroAfterLastCard",
+          "event": null,
+          "loc": [
+            63804,
+            63893,
+            1744,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "FunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M76901",
+          "api": "document.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "visibilitychange",
+          "loc": [
+            76901,
+            77028,
+            2103,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "FunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M78356",
+          "api": "renderer.domElement.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "setPointer",
+          "event": null,
+          "loc": [
+            78356,
+            78399,
+            2153,
+            17
+          ],
+          "args": []
+        },
+        {
+          "id": "M78626",
+          "api": "raycaster.setFromCamera",
+          "method": "setFromCamera",
+          "owner": "pickMesh",
+          "event": null,
+          "loc": [
+            78626,
+            78664,
+            2160,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M78683",
+          "api": "raycaster.intersectObjects",
+          "method": "intersectObjects",
+          "owner": "pickMesh",
+          "event": null,
+          "loc": [
+            78683,
+            78723,
+            2161,
+            17
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "literal",
+              "value": false
+            }
+          ]
+        },
+        {
+          "id": "M79737",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mousedown",
+          "loc": [
+            79737,
+            79792,
+            2197,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M79798",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mousemove",
+          "loc": [
+            79798,
+            79840,
+            2198,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M79846",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mouseup",
+          "loc": [
+            79846,
+            79884,
+            2199,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M79913",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchstart",
+          "loc": [
+            79913,
+            79988,
+            2201,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M79996",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchmove",
+          "loc": [
+            79996,
+            80071,
+            2202,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "passive"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M80079",
+          "api": "renderer.domElement.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "touchend",
+          "loc": [
+            80079,
+            80131,
+            2203,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M83171",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            83171,
+            83201,
+            2256,
+            15
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M85804",
+          "api": "group.quaternion.copy",
+          "method": "copy",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            85804,
+            85836,
+            2326,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M86119",
+          "api": "dir.clone",
+          "method": "clone",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            86119,
+            86130,
+            2335,
+            15
+          ],
+          "args": []
+        },
+        {
+          "id": "M86808",
+          "api": "dir.clone",
+          "method": "clone",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            86808,
+            86819,
+            2349,
+            20
+          ],
+          "args": []
+        },
+        {
+          "id": "M86862",
+          "api": "mesh.position.set",
+          "method": "set",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            86862,
+            86927,
+            2350,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "BinaryExpression"
+            }
+          ]
+        },
+        {
+          "id": "M86939",
+          "api": "mesh.lookAt",
+          "method": "lookAt",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            86939,
+            86960,
+            2351,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M87360",
+          "api": "mesh.position.set",
+          "method": "set",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            87360,
+            87395,
+            2361,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "MemberExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "MemberExpression"
+            },
+            {
+              "kind": "expression",
+              "type": "MemberExpression"
+            }
+          ]
+        },
+        {
+          "id": "M87407",
+          "api": "mesh.lookAt",
+          "method": "lookAt",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            87407,
+            87428,
+            2362,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M87875",
+          "api": "rotatedDir.copy",
+          "method": "copy",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            87875,
+            87895,
+            2371,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M87932",
+          "api": "mesh.material.uniforms.tileDir.value.copy",
+          "method": "copy",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            87932,
+            87985,
+            2372,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M88456",
+          "api": "renderer.render",
+          "method": "render",
+          "owner": "animate",
+          "event": null,
+          "loc": [
+            88456,
+            88486,
+            2387,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M88563",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "resumeAnimate",
+          "event": null,
+          "loc": [
+            88563,
+            88593,
+            2391,
+            17
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M88637",
+          "api": "window.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "resize",
+          "loc": [
+            88637,
+            88848,
+            2396,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "FunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M88779",
+          "api": "camera.updateProjectionMatrix",
+          "method": "updateProjectionMatrix",
+          "owner": null,
+          "event": null,
+          "loc": [
+            88779,
+            88810,
+            2401,
+            6
+          ],
+          "args": []
+        },
+        {
+          "id": "M88818",
+          "api": "renderer.setSize",
+          "method": "setSize",
+          "owner": null,
+          "event": null,
+          "loc": [
+            88818,
+            88840,
+            2402,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M90028",
+          "api": "gsap.set",
+          "method": "set",
+          "owner": "initMenu",
+          "event": null,
+          "loc": [
+            90028,
+            90071,
+            2452,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "y",
+                "autoAlpha"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M90896",
+          "api": "menuInner.classList.add",
+          "method": "add",
+          "owner": "initMenuMobile",
+          "event": null,
+          "loc": [
+            90896,
+            90937,
+            2477,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91154",
+          "api": "logo.classList.remove",
+          "method": "remove",
+          "owner": "onEnter",
+          "event": null,
+          "loc": [
+            91154,
+            91192,
+            2486,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91202",
+          "api": "tgButton.classList.add",
+          "method": "add",
+          "owner": "onEnter",
+          "event": null,
+          "loc": [
+            91202,
+            91241,
+            2487,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91251",
+          "api": "menuInner.classList.remove",
+          "method": "remove",
+          "owner": "onEnter",
+          "event": null,
+          "loc": [
+            91251,
+            91295,
+            2488,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91341",
+          "api": "logo.classList.add",
+          "method": "add",
+          "owner": "onLeaveBack",
+          "event": null,
+          "loc": [
+            91341,
+            91376,
+            2491,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91386",
+          "api": "tgButton.classList.remove",
+          "method": "remove",
+          "owner": "onLeaveBack",
+          "event": null,
+          "loc": [
+            91386,
+            91428,
+            2492,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91438",
+          "api": "menuInner.classList.add",
+          "method": "add",
+          "owner": "onLeaveBack",
+          "event": null,
+          "loc": [
+            91438,
+            91479,
+            2493,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M91872",
+          "api": "mm.add",
+          "method": "add",
+          "owner": null,
+          "event": null,
+          "loc": [
+            91872,
+            95241,
+            2510,
+            2
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M93255",
+          "api": "wrap.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "updateCursorPosition",
+          "event": null,
+          "loc": [
+            93255,
+            93283,
+            2536,
+            21
+          ],
+          "args": []
+        },
+        {
+          "id": "M93683",
+          "api": "wrap.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "onMouseEnter",
+          "event": null,
+          "loc": [
+            93683,
+            93711,
+            2553,
+            21
+          ],
+          "args": []
+        },
+        {
+          "id": "M93839",
+          "api": "gsap.set",
+          "method": "set",
+          "owner": "onMouseEnter",
+          "event": null,
+          "loc": [
+            93839,
+            93871,
+            2557,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "x",
+                "y"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M94514",
+          "api": "requestAnimationFrame",
+          "method": "requestAnimationFrame",
+          "owner": "handleScroll",
+          "event": null,
+          "loc": [
+            94514,
+            94635,
+            2586,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M94712",
+          "api": "wrap.addEventListener",
+          "method": "addEventListener",
+          "owner": null,
+          "event": "mousemove",
+          "loc": [
+            94712,
+            94759,
+            2593,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M94993",
+          "api": "wrap.removeEventListener",
+          "method": "removeEventListener",
+          "owner": null,
+          "event": "mousemove",
+          "loc": [
+            94993,
+            95043,
+            2599,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M95795",
+          "api": "gsap.set",
+          "method": "set",
+          "owner": "initTextAnimations",
+          "event": null,
+          "loc": [
+            95795,
+            95835,
+            2632,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "opacity"
+              ],
+              "options": [
+                {
+                  "key": "opacity",
+                  "kind": "literal",
+                  "value": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "M97432",
+          "api": "swiper.el.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "updateCenterActive",
+          "event": null,
+          "loc": [
+            97432,
+            97465,
+            2684,
+            28
+          ],
+          "args": []
+        },
+        {
+          "id": "M97668",
+          "api": "slide.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "updateCenterActive",
+          "event": null,
+          "loc": [
+            97668,
+            97697,
+            2691,
+            18
+          ],
+          "args": []
+        },
+        {
+          "id": "M98674",
+          "api": "el.remove",
+          "method": "remove",
+          "owner": "initMobileMarquee",
+          "event": null,
+          "loc": [
+            98674,
+            98685,
+            2719,
+            25
+          ],
+          "args": []
+        },
+        {
+          "id": "M99066",
+          "api": "carousel.classList.add",
+          "method": "add",
+          "owner": "initMobileMarquee",
+          "event": null,
+          "loc": [
+            99066,
+            99119,
+            2729,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M99127",
+          "api": "content.classList.add",
+          "method": "add",
+          "owner": "initMobileMarquee",
+          "event": null,
+          "loc": [
+            99127,
+            99166,
+            2730,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M101366",
+          "api": "carousel.classList.remove",
+          "method": "remove",
+          "owner": "destroyMobileMarquee",
+          "event": null,
+          "loc": [
+            101366,
+            101422,
+            2798,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M101525",
+          "api": "content.classList.remove",
+          "method": "remove",
+          "owner": "destroyMobileMarquee",
+          "event": null,
+          "loc": [
+            101525,
+            101567,
+            2800,
+            21
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M103216",
+          "api": "card.classList.add",
+          "method": "add",
+          "owner": "handleActiveClass",
+          "event": null,
+          "loc": [
+            103216,
+            103248,
+            2848,
+            33
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M103265",
+          "api": "card.classList.remove",
+          "method": "remove",
+          "owner": "handleActiveClass",
+          "event": null,
+          "loc": [
+            103265,
+            103300,
+            2849,
+            15
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            }
+          ]
+        },
+        {
+          "id": "M105138",
+          "api": "document.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "visibilitychange",
+          "loc": [
+            105138,
+            105315,
+            2925,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M105794",
+          "api": "activeTimelines.add",
+          "method": "add",
+          "owner": "createMedia",
+          "event": null,
+          "loc": [
+            105794,
+            105817,
+            2945,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M107064",
+          "api": "io.observe",
+          "method": "observe",
+          "owner": "createAutoSpawner",
+          "event": null,
+          "loc": [
+            107064,
+            107086,
+            2995,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M107226",
+          "api": "footerRoot.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "spawnLoop",
+          "event": null,
+          "loc": [
+            107226,
+            107260,
+            3000,
+            21
+          ],
+          "args": []
+        },
+        {
+          "id": "M108045",
+          "api": "document.addEventListener",
+          "method": "addEventListener",
+          "owner": "createAutoSpawner",
+          "event": "visibilitychange",
+          "loc": [
+            108045,
+            108104,
+            3030,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M108275",
+          "api": "io.disconnect",
+          "method": "disconnect",
+          "owner": "destroy",
+          "event": null,
+          "loc": [
+            108275,
+            108290,
+            3040,
+            10
+          ],
+          "args": []
+        },
+        {
+          "id": "M108302",
+          "api": "document.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "destroy",
+          "event": "visibilitychange",
+          "loc": [
+            108302,
+            108364,
+            3041,
+            10
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M108518",
+          "api": "mm.add",
+          "method": "add",
+          "owner": "initFooterAnimation",
+          "event": null,
+          "loc": [
+            108518,
+            110353,
+            3049,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        },
+        {
+          "id": "M109687",
+          "api": "footerRoot.getBoundingClientRect",
+          "method": "getBoundingClientRect",
+          "owner": "onMove",
+          "event": null,
+          "loc": [
+            109687,
+            109721,
+            3084,
+            19
+          ],
+          "args": []
+        },
+        {
+          "id": "M109873",
+          "api": "footerRoot.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            109873,
+            109942,
+            3093,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "kind": "object",
+              "keys": [
+                "once"
+              ],
+              "options": []
+            }
+          ]
+        },
+        {
+          "id": "M109950",
+          "api": "footerRoot.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            109950,
+            109998,
+            3094,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110006",
+          "api": "footerRoot.addEventListener",
+          "method": "addEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110006,
+            110058,
+            3095,
+            6
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110090",
+          "api": "footerRoot.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110090,
+            110146,
+            3098,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110156",
+          "api": "footerRoot.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110156,
+            110207,
+            3099,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110217",
+          "api": "footerRoot.removeEventListener",
+          "method": "removeEventListener",
+          "owner": "initFooterAnimation",
+          "event": "mousemove",
+          "loc": [
+            110217,
+            110272,
+            3100,
+            8
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "Identifier"
+            }
+          ]
+        },
+        {
+          "id": "M110360",
+          "api": "mm.add",
+          "method": "add",
+          "owner": "initFooterAnimation",
+          "event": null,
+          "loc": [
+            110360,
+            110517,
+            3106,
+            4
+          ],
+          "args": [
+            {
+              "kind": "expression",
+              "type": "Literal"
+            },
+            {
+              "kind": "expression",
+              "type": "ArrowFunctionExpression"
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "name": "pauseExtraMobileVideos",
+          "loc": [
+            10999,
+            11380,
+            329,
+            6
+          ]
+        },
+        {
+          "name": "makeTileMaterial",
+          "loc": [
+            37500,
+            39170,
+            1057,
+            4
+          ]
+        },
+        {
+          "name": "loadOneTile",
+          "loc": [
+            41392,
+            44370,
+            1155,
+            4
+          ]
+        },
+        {
+          "name": "loadRemainingTiles",
+          "loc": [
+            44492,
+            44630,
+            1247,
+            4
+          ]
+        },
+        {
+          "name": "usePreloaderFallback",
+          "loc": [
+            57829,
+            59227,
+            1570,
+            4
+          ]
+        },
+        {
+          "name": "checkPreloaderMediaReady",
+          "loc": [
+            59235,
+            59655,
+            1616,
+            4
+          ]
+        },
+        {
+          "name": "maybeStartPreloaderCards",
+          "loc": [
+            67391,
+            67612,
+            1836,
+            4
+          ]
+        },
+        {
+          "name": "startExplode",
+          "loc": [
+            72489,
+            74798,
+            1983,
+            4
+          ]
+        },
+        {
+          "name": "updatePausedState",
+          "loc": [
+            76124,
+            76275,
+            2073,
+            4
+          ]
+        },
+        {
+          "name": "setAutoPaused",
+          "loc": [
+            76280,
+            76363,
+            2078,
+            4
+          ]
+        },
+        {
+          "name": "setManualPaused",
+          "loc": [
+            76368,
+            76455,
+            2082,
+            4
+          ]
+        },
+        {
+          "name": "setPointer",
+          "loc": [
+            78314,
+            78593,
+            2152,
+            4
+          ]
+        },
+        {
+          "name": "pickMesh",
+          "loc": [
+            78598,
+            78780,
+            2159,
+            4
+          ]
+        },
+        {
+          "name": "updatePerfPause",
+          "loc": [
+            82176,
+            83059,
+            2223,
+            4
+          ]
+        },
+        {
+          "name": "animate",
+          "loc": [
+            83067,
+            88493,
+            2251,
+            4
+          ]
+        },
+        {
+          "name": "resumeAnimate",
+          "loc": [
+            88498,
+            88608,
+            2389,
+            4
+          ]
+        },
+        {
+          "name": "pause",
+          "loc": [
+            88888,
+            88940,
+            2406,
+            13
+          ]
+        },
+        {
+          "name": "resume",
+          "loc": [
+            88956,
+            89009,
+            2409,
+            14
+          ]
+        }
+      ],
+      "assignments": [
+        {
+          "target": "tiles.i.material.needsUpdate",
+          "owner": "loadOneTile",
+          "loc": [
+            43260,
+            43296,
+            1202,
+            8
+          ],
+          "value": {
+            "kind": "literal",
+            "value": true
+          }
+        },
+        {
+          "target": "tiles.i.material.needsUpdate",
+          "owner": "loadOneTile",
+          "loc": [
+            44184,
+            44220,
+            1231,
+            12
+          ],
+          "value": {
+            "kind": "literal",
+            "value": true
+          }
+        },
+        {
+          "target": "smallMenuEl.style.opacity",
+          "owner": null,
+          "loc": [
+            52420,
+            52451,
+            1418,
+            6
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "menuEl.style.opacity",
+          "owner": "revealSmallMenu",
+          "loc": [
+            52928,
+            52954,
+            1433,
+            6
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "mobileTextWrap.style.opacity",
+          "owner": "showFirstCard",
+          "loc": [
+            68701,
+            68735,
+            1871,
+            12
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "mobileCardWrap.style.opacity",
+          "owner": "showFirstCard",
+          "loc": [
+            69129,
+            69163,
+            1878,
+            14
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "textLine1.style.opacity",
+          "owner": "startExplode",
+          "loc": [
+            73438,
+            73467,
+            2013,
+            8
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "textLine2.style.opacity",
+          "owner": "startExplode",
+          "loc": [
+            73477,
+            73506,
+            2014,
+            8
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "mobileLogo.style.opacity",
+          "owner": "startExplode",
+          "loc": [
+            73744,
+            73774,
+            2018,
+            8
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "cardInner.style.opacity",
+          "owner": "startExplode",
+          "loc": [
+            74222,
+            74251,
+            2041,
+            6
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "percentEl.style.opacity",
+          "owner": "startExplode",
+          "loc": [
+            74441,
+            74470,
+            2049,
+            8
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "Literal"
+          }
+        },
+        {
+          "target": "videoTextures.vi.needsUpdate",
+          "owner": "animate",
+          "loc": [
+            84605,
+            84641,
+            2288,
+            14
+          ],
+          "value": {
+            "kind": "literal",
+            "value": true
+          }
+        },
+        {
+          "target": "videoTextures.vi.needsUpdate",
+          "owner": "animate",
+          "loc": [
+            84798,
+            84834,
+            2295,
+            10
+          ],
+          "value": {
+            "kind": "literal",
+            "value": true
+          }
+        },
+        {
+          "target": "camera.aspect",
+          "owner": null,
+          "loc": [
+            88750,
+            88771,
+            2400,
+            6
+          ],
+          "value": {
+            "kind": "expression",
+            "type": "BinaryExpression"
+          }
+        }
+      ],
+      "edges": [
+        {
+          "from": "measureTabs",
+          "to": "M2556",
+          "kind": "owner"
+        },
+        {
+          "from": "centerTab",
+          "to": "M3327",
+          "kind": "owner"
+        },
+        {
+          "from": "centerTab",
+          "to": "M3386",
+          "kind": "owner"
+        },
+        {
+          "from": "resetTabFiller",
+          "to": "M3900",
+          "kind": "owner"
+        },
+        {
+          "from": "updateActiveTab",
+          "to": "M4151",
+          "kind": "owner"
+        },
+        {
+          "from": "updateActiveTab",
+          "to": "M4288",
+          "kind": "owner"
+        },
+        {
+          "from": "stabilizeTeamImages",
+          "to": "M10723",
+          "kind": "owner"
+        },
+        {
+          "from": "loadVideo",
+          "to": "M11697",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterVideoLazyLoad",
+          "to": "M12235",
+          "kind": "owner"
+        },
+        {
+          "from": "targetFor",
+          "to": "M15155",
+          "kind": "owner"
+        },
+        {
+          "from": "targetFor",
+          "to": "M15207",
+          "kind": "owner"
+        },
+        {
+          "from": "tick",
+          "to": "M15696",
+          "kind": "owner"
+        },
+        {
+          "from": "startLoop",
+          "to": "M15787",
+          "kind": "owner"
+        },
+        {
+          "from": "initTeamSwiper",
+          "to": "M16866",
+          "kind": "owner"
+        },
+        {
+          "from": "initTeamSwiper",
+          "to": "M16963",
+          "kind": "owner"
+        },
+        {
+          "from": "destroyTeamSwiper",
+          "to": "M18220",
+          "kind": "owner"
+        },
+        {
+          "from": "observeTeamSection",
+          "to": "M18902",
+          "kind": "owner"
+        },
+        {
+          "from": "observeTeamSection",
+          "to": "M19325",
+          "kind": "owner"
+        },
+        {
+          "from": "getRootSize",
+          "to": "M36081",
+          "kind": "owner"
+        },
+        {
+          "from": "makeTileMaterial",
+          "to": "C37557",
+          "kind": "owner"
+        },
+        {
+          "from": "makeTileMaterial",
+          "to": "C37881",
+          "kind": "owner"
+        },
+        {
+          "from": "makeTileMaterial",
+          "to": "M37938",
+          "kind": "owner"
+        },
+        {
+          "from": "loadOneTile",
+          "to": "M42551",
+          "kind": "owner"
+        },
+        {
+          "from": "loadOneTile",
+          "to": "C42788",
+          "kind": "owner"
+        },
+        {
+          "from": "loadOneTile",
+          "to": "C42961",
+          "kind": "owner"
+        },
+        {
+          "from": "loadOneTile",
+          "to": "M43866",
+          "kind": "owner"
+        },
+        {
+          "from": "loadOneTile",
+          "to": "M43901",
+          "kind": "owner"
+        },
+        {
+          "from": "buildMediaEl",
+          "to": "M55186",
+          "kind": "owner"
+        },
+        {
+          "from": "usePreloaderFallback",
+          "to": "M58194",
+          "kind": "owner"
+        },
+        {
+          "from": "check",
+          "to": "M61758",
+          "kind": "owner"
+        },
+        {
+          "from": "waitForFlipMediaDisplayReady",
+          "to": "M61802",
+          "kind": "owner"
+        },
+        {
+          "from": "finishIntroAfterLastCard",
+          "to": "M63760",
+          "kind": "owner"
+        },
+        {
+          "from": "finishIntroAfterLastCard",
+          "to": "M63804",
+          "kind": "owner"
+        },
+        {
+          "from": "setPointer",
+          "to": "M78356",
+          "kind": "owner"
+        },
+        {
+          "from": "pickMesh",
+          "to": "M78626",
+          "kind": "owner"
+        },
+        {
+          "from": "pickMesh",
+          "to": "M78683",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M83171",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "C85081",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M85804",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "C85983",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M86119",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M86808",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M86862",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M86939",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M87360",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M87407",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M87875",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M87932",
+          "kind": "owner"
+        },
+        {
+          "from": "animate",
+          "to": "M88456",
+          "kind": "owner"
+        },
+        {
+          "from": "resumeAnimate",
+          "to": "M88563",
+          "kind": "owner"
+        },
+        {
+          "from": "initMenu",
+          "to": "M90028",
+          "kind": "owner"
+        },
+        {
+          "from": "initMenuMobile",
+          "to": "M90896",
+          "kind": "owner"
+        },
+        {
+          "from": "onEnter",
+          "to": "M91154",
+          "kind": "owner"
+        },
+        {
+          "from": "onEnter",
+          "to": "M91202",
+          "kind": "owner"
+        },
+        {
+          "from": "onEnter",
+          "to": "M91251",
+          "kind": "owner"
+        },
+        {
+          "from": "onLeaveBack",
+          "to": "M91341",
+          "kind": "owner"
+        },
+        {
+          "from": "onLeaveBack",
+          "to": "M91386",
+          "kind": "owner"
+        },
+        {
+          "from": "onLeaveBack",
+          "to": "M91438",
+          "kind": "owner"
+        },
+        {
+          "from": "updateCursorPosition",
+          "to": "M93255",
+          "kind": "owner"
+        },
+        {
+          "from": "onMouseEnter",
+          "to": "M93683",
+          "kind": "owner"
+        },
+        {
+          "from": "onMouseEnter",
+          "to": "M93839",
+          "kind": "owner"
+        },
+        {
+          "from": "handleScroll",
+          "to": "M94514",
+          "kind": "owner"
+        },
+        {
+          "from": "initTextAnimations",
+          "to": "M95795",
+          "kind": "owner"
+        },
+        {
+          "from": "updateCenterActive",
+          "to": "M97432",
+          "kind": "owner"
+        },
+        {
+          "from": "updateCenterActive",
+          "to": "M97668",
+          "kind": "owner"
+        },
+        {
+          "from": "initMobileMarquee",
+          "to": "M98674",
+          "kind": "owner"
+        },
+        {
+          "from": "initMobileMarquee",
+          "to": "M99066",
+          "kind": "owner"
+        },
+        {
+          "from": "initMobileMarquee",
+          "to": "M99127",
+          "kind": "owner"
+        },
+        {
+          "from": "destroyMobileMarquee",
+          "to": "M101366",
+          "kind": "owner"
+        },
+        {
+          "from": "destroyMobileMarquee",
+          "to": "M101525",
+          "kind": "owner"
+        },
+        {
+          "from": "handleActiveClass",
+          "to": "M103216",
+          "kind": "owner"
+        },
+        {
+          "from": "handleActiveClass",
+          "to": "M103265",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M105138",
+          "kind": "owner"
+        },
+        {
+          "from": "createMedia",
+          "to": "M105794",
+          "kind": "owner"
+        },
+        {
+          "from": "createAutoSpawner",
+          "to": "M107064",
+          "kind": "owner"
+        },
+        {
+          "from": "spawnLoop",
+          "to": "M107226",
+          "kind": "owner"
+        },
+        {
+          "from": "createAutoSpawner",
+          "to": "M108045",
+          "kind": "owner"
+        },
+        {
+          "from": "destroy",
+          "to": "M108275",
+          "kind": "owner"
+        },
+        {
+          "from": "destroy",
+          "to": "M108302",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M108518",
+          "kind": "owner"
+        },
+        {
+          "from": "onMove",
+          "to": "M109687",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M109873",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M109950",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M110006",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M110090",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M110156",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M110217",
+          "kind": "owner"
+        },
+        {
+          "from": "initFooterAnimation",
+          "to": "M110360",
+          "kind": "owner"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "constructors": 21,
+    "calls": 115,
+    "functions": 18,
+    "assignments": 14,
+    "edges": 88,
+    "apis": {
+      "THREE.Scene": 1,
+      "THREE.PerspectiveCamera": 1,
+      "THREE.WebGLRenderer": 1,
+      "THREE.Group": 1,
+      "THREE.TextureLoader": 1,
+      "THREE.ShaderMaterial": 1,
+      "THREE.Vector2": 2,
+      "THREE.Vector3": 6,
+      "THREE.PlaneGeometry": 1,
+      "THREE.Mesh": 1,
+      "THREE.CanvasTexture": 1,
+      "THREE.VideoTexture": 1,
+      "THREE.Quaternion": 2,
+      "THREE.Raycaster": 1
+    }
+  }
+}

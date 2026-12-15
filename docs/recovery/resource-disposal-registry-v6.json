@@ -1,0 +1,204 @@
+{
+  "status": "HOLD_ORIGINAL",
+  "records": [
+    {
+      "id": "M10723",
+      "api": "obs.disconnect",
+      "method": "disconnect",
+      "owner": "stabilizeTeamImages",
+      "event": null,
+      "loc": [
+        10723,
+        10739,
+        318,
+        10
+      ],
+      "args": []
+    },
+    {
+      "id": "M16866",
+      "api": "cancelAnimationFrame",
+      "method": "cancelAnimationFrame",
+      "owner": "initTeamSwiper",
+      "event": null,
+      "loc": [
+        16866,
+        16891,
+        510,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M18659",
+      "api": "teamVisibilityObserver.disconnect",
+      "method": "disconnect",
+      "owner": null,
+      "event": null,
+      "loc": [
+        18659,
+        18694,
+        568,
+        10
+      ],
+      "args": []
+    },
+    {
+      "id": "M18902",
+      "api": "teamVisibilityObserver.disconnect",
+      "method": "disconnect",
+      "owner": "observeTeamSection",
+      "event": null,
+      "loc": [
+        18902,
+        18937,
+        577,
+        34
+      ],
+      "args": []
+    },
+    {
+      "id": "M94993",
+      "api": "wrap.removeEventListener",
+      "method": "removeEventListener",
+      "owner": null,
+      "event": "mousemove",
+      "loc": [
+        94993,
+        95043,
+        2599,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Literal"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M108275",
+      "api": "io.disconnect",
+      "method": "disconnect",
+      "owner": "destroy",
+      "event": null,
+      "loc": [
+        108275,
+        108290,
+        3040,
+        10
+      ],
+      "args": []
+    },
+    {
+      "id": "M108302",
+      "api": "document.removeEventListener",
+      "method": "removeEventListener",
+      "owner": "destroy",
+      "event": "visibilitychange",
+      "loc": [
+        108302,
+        108364,
+        3041,
+        10
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Literal"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M110090",
+      "api": "footerRoot.removeEventListener",
+      "method": "removeEventListener",
+      "owner": "initFooterAnimation",
+      "event": "mousemove",
+      "loc": [
+        110090,
+        110146,
+        3098,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Literal"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M110156",
+      "api": "footerRoot.removeEventListener",
+      "method": "removeEventListener",
+      "owner": "initFooterAnimation",
+      "event": "mousemove",
+      "loc": [
+        110156,
+        110207,
+        3099,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Literal"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    },
+    {
+      "id": "M110217",
+      "api": "footerRoot.removeEventListener",
+      "method": "removeEventListener",
+      "owner": "initFooterAnimation",
+      "event": "mousemove",
+      "loc": [
+        110217,
+        110272,
+        3100,
+        8
+      ],
+      "args": [
+        {
+          "kind": "expression",
+          "type": "Literal"
+        },
+        {
+          "kind": "expression",
+          "type": "Identifier"
+        }
+      ]
+    }
+  ],
+  "note": "No explicit renderer.dispose or forceContextLoss detected by this scoped AST analyzer; absence not proven globally. Selected cleanup candidates may belong to unrelated subsystems.",
+  "localPlan": [
+    "delete own buffers",
+    "delete own texture",
+    "delete own program and shaders",
+    "disconnect resize observer",
+    "remove event listeners",
+    "cancel pending frame"
+  ]
+}
