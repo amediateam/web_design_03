@@ -1,0 +1,62 @@
+{
+  "run": 49472730444,
+  "routes": [
+    {
+      "route": "/projects/gotbit",
+      "profiles": 15,
+      "error": {
+        "name": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'setAttribute')",
+        "message_sha256": "2d90c33f1873ac1c253cb0d9062b7d4ab6f51f5b3e2330a0bb0f998f5ff6e669",
+        "frames": [
+          {
+            "host": "www.relate.studio",
+            "path_sha256": "196d0aea7c134769b5a90e2e294b11f25f382bf5ab0eb89b39e8d126e09255d0",
+            "page_path": "/projects/gotbit",
+            "line": 485,
+            "column": 13
+          }
+        ]
+      },
+      "sameError": true
+    },
+    {
+      "route": "/projects/reso",
+      "profiles": 15,
+      "error": {
+        "name": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'setAttribute')",
+        "message_sha256": "2d90c33f1873ac1c253cb0d9062b7d4ab6f51f5b3e2330a0bb0f998f5ff6e669",
+        "frames": [
+          {
+            "host": "www.relate.studio",
+            "path_sha256": "f1b2736e4323262a3fc25d512526b22da7b0b67aedef10d832485189b0133933",
+            "page_path": "/projects/reso",
+            "line": 827,
+            "column": 13
+          }
+        ]
+      },
+      "sameError": true
+    },
+    {
+      "route": "/projects/elmento",
+      "profiles": 15,
+      "error": {
+        "name": "TypeError",
+        "message": "Cannot read properties of undefined (reading 'setAttribute')",
+        "message_sha256": "2d90c33f1873ac1c253cb0d9062b7d4ab6f51f5b3e2330a0bb0f998f5ff6e669",
+        "frames": [
+          {
+            "host": "www.relate.studio",
+            "path_sha256": "74e15257cc45f5a4a9bbfbfe8c4b4aa610577ef5725cfd405b07050e9910b3dc",
+            "page_path": "/projects/elmento",
+            "line": 861,
+            "column": 13
+          }
+        ]
+      },
+      "sameError": true
+    }
+  ]
+}

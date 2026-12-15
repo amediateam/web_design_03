@@ -1,0 +1,31 @@
+name: Recovery V8 stack root cause
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/error_ast.mjs','scripts/recovery/error_root_cause.py','docs/recovery/runtime-errors-v8.json','.github/workflows/recovery-error-root.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  correlate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/recovery/error_root_cause.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: root-cause-v8
+          path: recovery-output/root-cause-v8.json
+          if-no-files-found: warn
