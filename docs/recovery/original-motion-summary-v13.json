@@ -1,0 +1,1400 @@
+{
+  "run": 49482627004,
+  "summary": {
+    "desktop": [
+      {
+        "trial": 1,
+        "settledMs": 8717.300000000047,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 0,
+            "durationMs": 1812.6999999999534,
+            "angle": 0,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              288,
+              585
+            ],
+            "frames": 7,
+            "durationMs": 1123.9000000000233,
+            "angle": 0.0174011364914378,
+            "medianStep": 0.002500000000442889,
+            "medianRadSec": 0.14705882353456573,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              1152,
+              585
+            ],
+            "frames": 4,
+            "durationMs": 1353.8000000000466,
+            "angle": 0.009973463412411645,
+            "medianStep": 0.00250000000079816,
+            "medianRadSec": 0.00758725341722548,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 2,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              315
+            ],
+            "frames": 3,
+            "durationMs": 1317.4000000000233,
+            "angle": 0.0074990608198188995,
+            "medianStep": 0.0025000000015087034,
+            "medianRadSec": 0.0065325320133499025,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 3,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              720
+            ],
+            "frames": 3,
+            "durationMs": 1156.9000000000233,
+            "angle": 0.007496111069247687,
+            "medianStep": 0.0025000000025745175,
+            "medianRadSec": 0.006631299741576969,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 4,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 3,
+            "durationMs": 1416.2999999999302,
+            "angle": 0.007477650271634374,
+            "medianStep": 0.0025000000034626963,
+            "medianRadSec": 0.007267441870014712,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer-hold",
+            "frames": 6,
+            "durationMs": 1811.8000000000466,
+            "angle": 0.014726173693789407,
+            "medianStep": 0.0025000000038179677,
+            "medianRadSec": 0.007971938787685437,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 7,
+            "durationMs": 2026.0999999999767,
+            "angle": 0.017221645215054978,
+            "medianStep": 0.0025000000043508747,
+            "medianRadSec": 0.009324878792801217,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 1,
+            "durationMs": 1010.2000000000698,
+            "angle": 0.3721000000000282,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1806,
+            "angle": 1.4600096599955432e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 7,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 2,
+        "settledMs": 7890.400000000023,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 0,
+            "durationMs": 1810.6999999999534,
+            "angle": 0,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              288,
+              585
+            ],
+            "frames": 9,
+            "durationMs": 1121.1000000000931,
+            "angle": 0.02236104071805072,
+            "medianStep": 0.00250000000079816,
+            "medianRadSec": 0.16025641027365284,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              1152,
+              585
+            ],
+            "frames": 4,
+            "durationMs": 1199.5,
+            "angle": 0.009962353485863147,
+            "medianStep": 0.0025000000015087034,
+            "medianRadSec": 0.008865248232300367,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 2,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              315
+            ],
+            "frames": 4,
+            "durationMs": 1119,
+            "angle": 0.009984761175265786,
+            "medianStep": 0.0025000000018639747,
+            "medianRadSec": 0.008264462816079255,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 3,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              720
+            ],
+            "frames": 4,
+            "durationMs": 1157.1000000000931,
+            "angle": 0.00999962656129661,
+            "medianStep": 0.0025000000025745175,
+            "medianRadSec": 0.008941344787463255,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 4,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 5,
+            "durationMs": 1157.7000000000698,
+            "angle": 0.012481904916770545,
+            "medianStep": 0.002500000003107425,
+            "medianRadSec": 0.009238728761747703,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer-hold",
+            "frames": 6,
+            "durationMs": 1807.6000000000931,
+            "angle": 0.014850568731240296,
+            "medianStep": 0.002500000004528511,
+            "medianRadSec": 0.008596973881992372,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 7,
+            "durationMs": 2016.4000000000233,
+            "angle": 0.017155932298644545,
+            "medianStep": 0.002500000005594325,
+            "medianRadSec": 0.009255831196321252,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 1,
+            "durationMs": 1011.0999999999767,
+            "angle": 0.3721000000000438,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1436.8000000000466,
+            "angle": 1.8371385344770487e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 7,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 3,
+        "settledMs": 8336.800000000047,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 0,
+            "durationMs": 1806.2999999999302,
+            "angle": 0,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              288,
+              585
+            ],
+            "frames": 9,
+            "durationMs": 1133.1999999999534,
+            "angle": 0.022362458211662984,
+            "medianStep": 0.002500000000975796,
+            "medianRadSec": 0.15151515152046166,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              1152,
+              585
+            ],
+            "frames": 5,
+            "durationMs": 1275.3000000000466,
+            "angle": 0.01245987330720685,
+            "medianStep": 0.002500000002219246,
+            "medianRadSec": 0.010175010184039622,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 2,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              315
+            ],
+            "frames": 4,
+            "durationMs": 1327,
+            "angle": 0.009997260956484986,
+            "medianStep": 0.002500000002752153,
+            "medianRadSec": 0.00848032565384242,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 3,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              720
+            ],
+            "frames": 4,
+            "durationMs": 1150,
+            "angle": 0.009997088544798813,
+            "medianStep": 0.002500000003640332,
+            "medianRadSec": 0.008973438634747097,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 4,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 5,
+            "durationMs": 1156,
+            "angle": 0.012451831601394922,
+            "medianStep": 0.002500000004173239,
+            "medianRadSec": 0.009426847677879631,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer-hold",
+            "frames": 6,
+            "durationMs": 1811,
+            "angle": 0.014820261514571961,
+            "medianStep": 0.0025000000054166893,
+            "medianRadSec": 0.009697439895504137,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 7,
+            "durationMs": 2030.8000000000466,
+            "angle": 0.017183063599170056,
+            "medianStep": 0.0025000000066601395,
+            "medianRadSec": 0.009238728774880706,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 1,
+            "durationMs": 1008.8000000000466,
+            "angle": 0.3721000000000438,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1653.7999999999302,
+            "angle": 1.812804499357409e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 7,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 4,
+        "settledMs": 9151.5,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 0,
+            "durationMs": 1810,
+            "angle": 0,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              288,
+              585
+            ],
+            "frames": 9,
+            "durationMs": 1124.6999999999534,
+            "angle": 0.02241317324800949,
+            "medianStep": 0.002500000000975796,
+            "medianRadSec": 0.15432098769306857,
+            "radiusChange": [
+              0,
+              0,
+              2.9615421226480976e-11
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              1152,
+              585
+            ],
+            "frames": 5,
+            "durationMs": 1216.4000000000233,
+            "angle": 0.012482832843791246,
+            "medianStep": 0.002500000001686339,
+            "medianRadSec": 0.009321401945803165,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 2,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              315
+            ],
+            "frames": 5,
+            "durationMs": 1403.4000000000233,
+            "angle": 0.009999550687038486,
+            "medianStep": 0.002500000002396882,
+            "medianRadSec": 0.009307520485465431,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 3,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              720
+            ],
+            "frames": 4,
+            "durationMs": 1380.4000000000233,
+            "angle": 0.009977700559131946,
+            "medianStep": 0.002500000002219246,
+            "medianRadSec": 0.008400537641866403,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 4,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 4,
+            "durationMs": 1157,
+            "angle": 0.009952471150386452,
+            "medianStep": 0.002500000003640332,
+            "medianRadSec": 0.008805917587556252,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer-hold",
+            "frames": 7,
+            "durationMs": 1810,
+            "angle": 0.01712957913728409,
+            "medianStep": 0.002500000005061418,
+            "medianRadSec": 0.008944543843195846,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 7,
+            "durationMs": 2017.8999999999069,
+            "angle": 0.017251083698274147,
+            "medianStep": 0.002500000006482504,
+            "medianRadSec": 0.009211495972789965,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 1,
+            "durationMs": 1011.2000000000698,
+            "angle": 0.3721000000000486,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 2361.4000000000233,
+            "angle": 1.9082797281243954e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 7,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 5,
+        "settledMs": 8761.900000000023,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 0,
+            "durationMs": 1805.2999999999302,
+            "angle": 0,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              288,
+              585
+            ],
+            "frames": 9,
+            "durationMs": 1126.5,
+            "angle": 0.022399313951406586,
+            "medianStep": 0.00250000000079816,
+            "medianRadSec": 0.15243902441703291,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              1152,
+              585
+            ],
+            "frames": 4,
+            "durationMs": 1241.7000000000698,
+            "angle": 0.0099819496261301,
+            "medianStep": 0.0025000000018639747,
+            "medianRadSec": 0.008541168438211044,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 2,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              315
+            ],
+            "frames": 5,
+            "durationMs": 1120.5999999999767,
+            "angle": 0.01249854911790055,
+            "medianStep": 0.0025000000029297893,
+            "medianRadSec": 0.009314456044696964,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 3,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              720
+            ],
+            "frames": 4,
+            "durationMs": 1351.4000000000233,
+            "angle": 0.009990786223856145,
+            "medianStep": 0.0025000000039956034,
+            "medianRadSec": 0.008364001352799109,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 4,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 4,
+            "durationMs": 1141.3999999999069,
+            "angle": 0.009968038539921712,
+            "medianStep": 0.002500000004528511,
+            "medianRadSec": 0.00899280577168529,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "pointer-hold",
+            "frames": 7,
+            "durationMs": 1810.5999999999767,
+            "angle": 0.01715054852505362,
+            "medianStep": 0.0025000000057719607,
+            "medianRadSec": 0.008979885075012834,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 5,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              720,
+              495
+            ],
+            "frames": 7,
+            "durationMs": 2013.7000000000698,
+            "angle": 0.01719600909319087,
+            "medianStep": 0.0025000000059495963,
+            "medianRadSec": 0.009310986986776895,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 1,
+            "durationMs": 1008.6999999999534,
+            "angle": 0.3721000000000402,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 6,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1666.1999999999534,
+            "angle": 1.7631291696726137e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 7,
+            "triggerCount": 22
+          }
+        ]
+      }
+    ],
+    "mobile": [
+      {
+        "trial": 1,
+        "settledMs": 7331.699999999953,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 109,
+            "durationMs": 1813.4000000000233,
+            "angle": 0.26833718935320733,
+            "medianStep": 0.0025000000169630118,
+            "medianRadSec": 0.14970060006216626,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "touch-swipe",
+            "xy": [
+              [
+                117,
+                548.6
+              ],
+              [
+                273,
+                548.6
+              ]
+            ],
+            "frames": 139,
+            "durationMs": 2299.5,
+            "angle": 0.33398004194035763,
+            "medianStep": 0.002500000038812206,
+            "medianRadSec": 0.149700601605556,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              195,
+              464
+            ],
+            "frames": 122,
+            "durationMs": 2042.0999999999767,
+            "angle": 0.004999988027069314,
+            "medianStep": 5.040030039932671e-7,
+            "medianRadSec": 0.000030179820598483384,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 2,
+            "durationMs": 1009.5,
+            "angle": 5.040030039932671e-7,
+            "medianStep": 5.040030039932671e-7,
+            "medianRadSec": 0.00005419387139753253,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1585.9000000000233,
+            "angle": 5.040030039932671e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 2,
+        "settledMs": 7098.79999999993,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 109,
+            "durationMs": 1810.5999999999767,
+            "angle": 0.26854506561040964,
+            "medianStep": 0.002500000012166847,
+            "medianRadSec": 0.14970060006320984,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "touch-swipe",
+            "xy": [
+              [
+                117,
+                548.6
+              ],
+              [
+                273,
+                548.6
+              ]
+            ],
+            "frames": 137,
+            "durationMs": 2273.0999999999767,
+            "angle": 0.3336132268870363,
+            "medianStep": 0.00250000003490422,
+            "medianRadSec": 0.14970060113649017,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              195,
+              464
+            ],
+            "frames": 123,
+            "durationMs": 2043.9000000000233,
+            "angle": 0.004999985835836326,
+            "medianStep": 4.98688236793326e-7,
+            "medianRadSec": 0.00002986157106555189,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 3,
+            "durationMs": 1016.5,
+            "angle": 4.98688236793326e-7,
+            "medianStep": 4.98688236793326e-7,
+            "medianRadSec": 0.000055409804088147334,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1555.7000000000698,
+            "angle": 4.98688236793326e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 3,
+        "settledMs": 7027.5,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 109,
+            "durationMs": 1809.3000000000466,
+            "angle": 0.26617883276107934,
+            "medianStep": 0.002500000013587933,
+            "medianRadSec": 0.14970059991429369,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "touch-swipe",
+            "xy": [
+              [
+                117,
+                548.6
+              ],
+              [
+                273,
+                548.6
+              ]
+            ],
+            "frames": 137,
+            "durationMs": 2271.9000000000233,
+            "angle": 0.33126828422036597,
+            "medianStep": 0.0025000000340160418,
+            "medianRadSec": 0.1497006012960432,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              195,
+              464
+            ],
+            "frames": 122,
+            "durationMs": 2044.5,
+            "angle": 0.004999986076267149,
+            "medianStep": 4.951133646320162e-7,
+            "medianRadSec": 0.00002964750686427526,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 2,
+            "durationMs": 1013.4000000000233,
+            "angle": 4.951133646320162e-7,
+            "medianStep": 4.951133646320162e-7,
+            "medianRadSec": 0.000015472292644750504,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1561,
+            "angle": 4.951133646320162e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 4,
+        "settledMs": 7074,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 109,
+            "durationMs": 1809.6000000000931,
+            "angle": 0.2662041579167311,
+            "medianStep": 0.0025000000091470395,
+            "medianRadSec": 0.14970059971219316,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "touch-swipe",
+            "xy": [
+              [
+                117,
+                548.6
+              ],
+              [
+                273,
+                548.6
+              ]
+            ],
+            "frames": 136,
+            "durationMs": 2265.4000000000233,
+            "angle": 0.33123841005656474,
+            "medianStep": 0.002500000028331698,
+            "medianRadSec": 0.15060241115287723,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              195,
+              464
+            ],
+            "frames": 125,
+            "durationMs": 2054.8000000000466,
+            "angle": 0.00749994266862376,
+            "medianStep": 4.4802714521804273e-7,
+            "medianRadSec": 0.000026827972767622278,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 1,
+            "durationMs": 1007.2000000000698,
+            "angle": 4.4802714521804273e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1546.5,
+            "angle": 4.4802714521804273e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          }
+        ]
+      },
+      {
+        "trial": 5,
+        "settledMs": 7058.70000000007,
+        "errors": [],
+        "phases": [
+          {
+            "name": "idle",
+            "frames": 109,
+            "durationMs": 1811.5999999999767,
+            "angle": 0.26615387058718387,
+            "medianStep": 0.002500000010745761,
+            "medianRadSec": 0.14970059989197637,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "touch-swipe",
+            "xy": [
+              [
+                117,
+                548.6
+              ],
+              [
+                273,
+                548.6
+              ]
+            ],
+            "frames": 136,
+            "durationMs": 2274.5,
+            "angle": 0.3312989821827068,
+            "medianStep": 0.0025000000304633272,
+            "medianRadSec": 0.14970060098757396,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 0,
+            "triggerCount": 22
+          },
+          {
+            "name": "canvas-click",
+            "xy": [
+              195,
+              464
+            ],
+            "frames": 123,
+            "durationMs": 2039.6999999999534,
+            "angle": 0.004999985922966965,
+            "medianStep": 4.588009213906731e-7,
+            "medianRadSec": 0.000027473109065386374,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "scroll",
+            "frames": 3,
+            "durationMs": 1016.5,
+            "angle": 4.588009213906731e-7,
+            "medianStep": 4.588009213906731e-7,
+            "medianRadSec": 0.000047299064061121204,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          },
+          {
+            "name": "testimonial",
+            "frames": 0,
+            "durationMs": 1550.7999999999302,
+            "angle": 4.588009213906731e-7,
+            "medianStep": null,
+            "medianRadSec": null,
+            "radiusChange": [
+              0,
+              0,
+              0
+            ],
+            "rayCalls": 1,
+            "triggerCount": 22
+          }
+        ]
+      }
+    ]
+  },
+  "limitations": [
+    "Per-render samples; not complete update clock. Instrumented software GPU.",
+    "0.0025 rad active step observed; changing axis; damping/axis/selection semantics HOLD.",
+    "Mobile idle rotation and tap near-stop observed; no proof horizontal swipe adds rotation.",
+    "Case Lenis constructor present, no global instance; TypeError persists."
+  ]
+}
