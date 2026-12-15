@@ -1,0 +1,30 @@
+name: Recovery V12 original transform evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths: ['scripts/recovery/transforms_v12.py','.github/workflows/recovery-transforms-v12.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transforms:
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [desktop,mobile]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install playwright==1.56.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python scripts/recovery/transforms_v12.py ${{ matrix.profile }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v12-transforms-${{ matrix.profile }}
+          path: recovery-output/transforms-*-v12.json
+          if-no-files-found: warn
