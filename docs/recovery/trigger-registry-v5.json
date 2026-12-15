@@ -1,0 +1,193 @@
+{
+  "run": 49469709571,
+  "triggers": [
+    {
+      "call": "s0u0:90105",
+      "owner": "initMenu",
+      "kind": "direct",
+      "config": [
+        {
+          "key": "trigger",
+          "kind": "string-withheld"
+        },
+        {
+          "key": "start",
+          "kind": "literal",
+          "value": "bottom 80%"
+        },
+        {
+          "key": "endTrigger",
+          "kind": "string-withheld"
+        },
+        {
+          "key": "end",
+          "kind": "literal",
+          "value": "top bottom"
+        },
+        {
+          "key": "invalidateOnRefresh",
+          "kind": "literal",
+          "value": true
+        },
+        {
+          "key": "onEnter",
+          "kind": "callback"
+        },
+        {
+          "key": "onLeaveBack",
+          "kind": "callback"
+        },
+        {
+          "key": "onLeave",
+          "kind": "callback"
+        },
+        {
+          "key": "onEnterBack",
+          "kind": "callback"
+        }
+      ],
+      "status": "STATIC_ONLY"
+    },
+    {
+      "call": "s0u0:90946",
+      "owner": "initMenuMobile",
+      "kind": "direct",
+      "config": [
+        {
+          "key": "trigger",
+          "kind": "string-withheld"
+        },
+        {
+          "key": "start",
+          "kind": "literal",
+          "value": "bottom 40%"
+        },
+        {
+          "key": "endTrigger",
+          "kind": "string-withheld"
+        },
+        {
+          "key": "end",
+          "kind": "literal",
+          "value": "30% bottom"
+        },
+        {
+          "key": "invalidateOnRefresh",
+          "kind": "literal",
+          "value": true
+        },
+        {
+          "key": "onEnter",
+          "kind": "callback"
+        },
+        {
+          "key": "onLeaveBack",
+          "kind": "callback"
+        },
+        {
+          "key": "onLeave",
+          "kind": "callback"
+        },
+        {
+          "key": "onEnterBack",
+          "kind": "callback"
+        }
+      ],
+      "status": "STATIC_ONLY"
+    },
+    {
+      "call": "s0u0:95456",
+      "owner": "initTextAnimations",
+      "kind": "nested",
+      "config": {
+        "kind": "object",
+        "options": [
+          {
+            "key": "trigger",
+            "kind": "expression",
+            "type": "CallExpression"
+          },
+          {
+            "key": "start",
+            "kind": "literal",
+            "value": "top 70%"
+          },
+          {
+            "key": "end",
+            "kind": "literal",
+            "value": "top 40%"
+          },
+          {
+            "key": "scrub",
+            "kind": "literal",
+            "value": true
+          }
+        ]
+      },
+      "status": "STATIC_ONLY"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "kind": "nested",
+      "config": {
+        "kind": "object",
+        "options": [
+          {
+            "key": "trigger",
+            "kind": "expression",
+            "type": "Identifier"
+          },
+          {
+            "key": "start",
+            "kind": "literal",
+            "value": "top 70%"
+          }
+        ]
+      },
+      "status": "STATIC_ONLY"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "kind": "nested",
+      "config": {
+        "kind": "object",
+        "options": [
+          {
+            "key": "trigger",
+            "kind": "expression",
+            "type": "Identifier"
+          },
+          {
+            "key": "start",
+            "kind": "literal",
+            "value": "top 75%"
+          }
+        ]
+      },
+      "status": "STATIC_ONLY"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "kind": "nested",
+      "config": {
+        "kind": "object",
+        "options": [
+          {
+            "key": "trigger",
+            "kind": "expression",
+            "type": "Identifier"
+          },
+          {
+            "key": "start",
+            "kind": "literal",
+            "value": "top 82%"
+          }
+        ]
+      },
+      "status": "STATIC_ONLY"
+    }
+  ]
+}

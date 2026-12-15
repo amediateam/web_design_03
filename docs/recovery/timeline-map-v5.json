@@ -1,0 +1,320 @@
+{
+  "run": 49469709571,
+  "timelines": [
+    {
+      "id": "s0u0:95456",
+      "family": "gsap",
+      "callee": "gsap.timeline",
+      "owner": "initTextAnimations",
+      "loc": [
+        95456,
+        95621,
+        2615,
+        15
+      ],
+      "config": [
+        {
+          "index": 0,
+          "options": [],
+          "scrollTrigger": [
+            {
+              "kind": "object",
+              "options": [
+                {
+                  "key": "trigger",
+                  "kind": "expression",
+                  "type": "CallExpression"
+                },
+                {
+                  "key": "start",
+                  "kind": "literal",
+                  "value": "top 70%"
+                },
+                {
+                  "key": "end",
+                  "kind": "literal",
+                  "value": "top 40%"
+                },
+                {
+                  "key": "scrub",
+                  "kind": "literal",
+                  "value": true
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "position": null
+    },
+    {
+      "id": "s0u0:95632",
+      "family": "timeline-candidate",
+      "callee": "tl.from",
+      "owner": "initTextAnimations",
+      "loc": [
+        95632,
+        95778,
+        2624,
+        6
+      ],
+      "config": [
+        {
+          "index": 1,
+          "options": [
+            {
+              "key": "opacity",
+              "kind": "literal",
+              "value": 0.2
+            },
+            {
+              "key": "duration",
+              "kind": "literal",
+              "value": 0.2
+            },
+            {
+              "key": "ease",
+              "kind": "literal",
+              "value": "power1.out"
+            },
+            {
+              "key": "stagger",
+              "kind": "object",
+              "options": []
+            }
+          ],
+          "scrollTrigger": []
+        }
+      ],
+      "position": null
+    },
+    {
+      "id": "s0u0:105261",
+      "family": "timeline-candidate",
+      "callee": "tl.pause",
+      "owner": "initFooterAnimation",
+      "loc": [
+        105261,
+        105271,
+        2927,
+        29
+      ],
+      "config": [],
+      "position": null
+    },
+    {
+      "id": "s0u0:105621",
+      "family": "gsap",
+      "callee": "gsap.timeline",
+      "owner": "createMedia",
+      "loc": [
+        105621,
+        105786,
+        2938,
+        17
+      ],
+      "config": [
+        {
+          "index": 0,
+          "options": [
+            {
+              "key": "onComplete",
+              "kind": "callback"
+            }
+          ],
+          "scrollTrigger": []
+        }
+      ],
+      "position": null
+    },
+    {
+      "id": "s0u0:105756",
+      "family": "timeline-candidate",
+      "callee": "tl.kill",
+      "owner": "onComplete",
+      "loc": [
+        105756,
+        105765,
+        2942,
+        10
+      ],
+      "config": [],
+      "position": null
+    },
+    {
+      "id": "s0u0:105826",
+      "family": "timeline-candidate",
+      "callee": "tl.fromTo",
+      "owner": "createMedia",
+      "loc": [
+        105826,
+        106113,
+        2947,
+        6
+      ],
+      "config": [
+        {
+          "index": 1,
+          "options": [
+            {
+              "key": "xPercent",
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "key": "yPercent",
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "key": "scaleX",
+              "kind": "literal",
+              "value": 1.3
+            },
+            {
+              "key": "scaleY",
+              "kind": "literal",
+              "value": 1.3
+            }
+          ],
+          "scrollTrigger": []
+        },
+        {
+          "index": 2,
+          "options": [
+            {
+              "key": "scaleX",
+              "kind": "literal",
+              "value": 1
+            },
+            {
+              "key": "scaleY",
+              "kind": "literal",
+              "value": 1
+            },
+            {
+              "key": "ease",
+              "kind": "string-withheld"
+            },
+            {
+              "key": "duration",
+              "kind": "literal",
+              "value": 0.6
+            }
+          ],
+          "scrollTrigger": []
+        }
+      ],
+      "position": null
+    },
+    {
+      "id": "s0u0:106122",
+      "family": "timeline-candidate",
+      "callee": "tl.fromTo",
+      "owner": "createMedia",
+      "loc": [
+        106122,
+        106413,
+        2958,
+        6
+      ],
+      "config": [
+        {
+          "index": 1,
+          "options": [
+            {
+              "key": "x",
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "key": "y",
+              "kind": "expression",
+              "type": "Identifier"
+            },
+            {
+              "key": "rotation",
+              "kind": "expression",
+              "type": "BinaryExpression"
+            }
+          ],
+          "scrollTrigger": []
+        },
+        {
+          "index": 2,
+          "options": [
+            {
+              "key": "x",
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "key": "y",
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "key": "rotation",
+              "kind": "expression",
+              "type": "BinaryExpression"
+            },
+            {
+              "key": "ease",
+              "kind": "literal",
+              "value": "power4.out"
+            },
+            {
+              "key": "duration",
+              "kind": "literal",
+              "value": 1.5
+            }
+          ],
+          "scrollTrigger": []
+        }
+      ],
+      "position": "<"
+    },
+    {
+      "id": "s0u0:106422",
+      "family": "timeline-candidate",
+      "callee": "tl.to",
+      "owner": "createMedia",
+      "loc": [
+        106422,
+        106540,
+        2971,
+        6
+      ],
+      "config": [
+        {
+          "index": 1,
+          "options": [
+            {
+              "key": "duration",
+              "kind": "literal",
+              "value": 0.3
+            },
+            {
+              "key": "scale",
+              "kind": "literal",
+              "value": 0.5
+            },
+            {
+              "key": "delay",
+              "kind": "literal",
+              "value": 0.1
+            },
+            {
+              "key": "ease",
+              "kind": "literal",
+              "value": "back.in(1.5)"
+            }
+          ],
+          "scrollTrigger": []
+        }
+      ],
+      "position": null
+    }
+  ],
+  "confidence": "syntactic candidates; receiver scope not fully resolved"
+}

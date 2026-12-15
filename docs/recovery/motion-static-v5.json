@@ -1,0 +1,2153 @@
+{
+  "run": 49469709571,
+  "summary": {
+    "sources_matched": 5,
+    "units": 41,
+    "parse_fail": 0,
+    "calls": 40,
+    "families": {
+      "Swiper": 3,
+      "ScrollTrigger": 3,
+      "gsap": 24,
+      "SplitType": 1,
+      "timeline-candidate": 6,
+      "Lenis": 3
+    }
+  },
+  "sources": [
+    {
+      "url": "https://cdn.prod.website-files.com/64f5d4cc10cb604f0982d896/6ae9e62a0b5c3d0bee5882e2_animations-footer.txt",
+      "sha256": "eebcbb9f4b967fb9b5e2b6022b842d619bef5440d11c56c00993e844e6a8f258",
+      "digest_match": true,
+      "units": [
+        {
+          "label": "s0u0",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s0u0:4382",
+              "family": "Swiper",
+              "callee": "Swiper",
+              "owner": null,
+              "loc": [
+                4382,
+                5084,
+                119,
+                30
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "effect",
+                      "kind": "literal",
+                      "value": "cube"
+                    },
+                    {
+                      "key": "grabCursor",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "speed",
+                      "kind": "literal",
+                      "value": 600
+                    },
+                    {
+                      "key": "loop",
+                      "kind": "literal",
+                      "value": false
+                    },
+                    {
+                      "key": "cubeEffect",
+                      "kind": "object",
+                      "options": []
+                    },
+                    {
+                      "key": "autoplay",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "delay",
+                          "kind": "expression",
+                          "type": "Identifier"
+                        }
+                      ]
+                    },
+                    {
+                      "key": "on",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "init",
+                          "kind": "callback"
+                        },
+                        {
+                          "key": "slideChange",
+                          "kind": "callback"
+                        }
+                      ]
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:17437",
+              "family": "Swiper",
+              "callee": "Swiper",
+              "owner": "initTeamSwiper",
+              "loc": [
+                17437,
+                18041,
+                527,
+                19
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "slidesPerView",
+                      "kind": "literal",
+                      "value": "auto"
+                    },
+                    {
+                      "key": "centeredSlides",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "speed",
+                      "kind": "literal",
+                      "value": 450
+                    },
+                    {
+                      "key": "loop",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "loopAdditionalSlides",
+                      "kind": "literal",
+                      "value": 2
+                    },
+                    {
+                      "key": "roundLengths",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "watchSlidesProgress",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "observer",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "observeParents",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "spaceBetween",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "slidesOffsetBefore",
+                      "kind": "literal",
+                      "value": 2
+                    },
+                    {
+                      "key": "autoplay",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "delay",
+                          "kind": "literal",
+                          "value": 1400
+                        }
+                      ]
+                    },
+                    {
+                      "key": "on",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "init",
+                          "kind": "callback"
+                        },
+                        {
+                          "key": "slideChange",
+                          "kind": "callback"
+                        }
+                      ]
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:72394",
+              "family": "ScrollTrigger",
+              "callee": "ScrollTrigger.refresh",
+              "owner": null,
+              "loc": [
+                72394,
+                72417,
+                1978,
+                10
+              ],
+              "config": [],
+              "position": null
+            },
+            {
+              "id": "s0u0:90028",
+              "family": "gsap",
+              "callee": "gsap.set",
+              "owner": "initMenu",
+              "loc": [
+                90028,
+                90071,
+                2452,
+                4
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "autoAlpha",
+                      "kind": "literal",
+                      "value": 1
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:90105",
+              "family": "ScrollTrigger",
+              "callee": "ScrollTrigger.create",
+              "owner": "initMenu",
+              "loc": [
+                90105,
+                90576,
+                2455,
+                6
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [
+                    {
+                      "key": "trigger",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "start",
+                      "kind": "literal",
+                      "value": "bottom 80%"
+                    },
+                    {
+                      "key": "endTrigger",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "end",
+                      "kind": "literal",
+                      "value": "top bottom"
+                    },
+                    {
+                      "key": "invalidateOnRefresh",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "onEnter",
+                      "kind": "callback"
+                    },
+                    {
+                      "key": "onLeaveBack",
+                      "kind": "callback"
+                    },
+                    {
+                      "key": "onLeave",
+                      "kind": "callback"
+                    },
+                    {
+                      "key": "onEnterBack",
+                      "kind": "callback"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:90315",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onEnter",
+              "loc": [
+                90315,
+                90356,
+                2461,
+                23
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:90385",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onLeaveBack",
+              "loc": [
+                90385,
+                90428,
+                2462,
+                27
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:90453",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onLeave",
+              "loc": [
+                90453,
+                90496,
+                2463,
+                23
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:90525",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onEnterBack",
+              "loc": [
+                90525,
+                90566,
+                2464,
+                27
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:90946",
+              "family": "ScrollTrigger",
+              "callee": "ScrollTrigger.create",
+              "owner": "initMenuMobile",
+              "loc": [
+                90946,
+                91668,
+                2479,
+                4
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [
+                    {
+                      "key": "trigger",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "start",
+                      "kind": "literal",
+                      "value": "bottom 40%"
+                    },
+                    {
+                      "key": "endTrigger",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "end",
+                      "kind": "literal",
+                      "value": "30% bottom"
+                    },
+                    {
+                      "key": "invalidateOnRefresh",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "onEnter",
+                      "kind": "callback"
+                    },
+                    {
+                      "key": "onLeaveBack",
+                      "kind": "callback"
+                    },
+                    {
+                      "key": "onLeave",
+                      "kind": "callback"
+                    },
+                    {
+                      "key": "onEnterBack",
+                      "kind": "callback"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:91521",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onLeave",
+              "loc": [
+                91521,
+                91564,
+                2496,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:91610",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onEnterBack",
+              "loc": [
+                91610,
+                91651,
+                2499,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "y",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:91848",
+              "family": "gsap",
+              "callee": "gsap.matchMedia",
+              "owner": null,
+              "loc": [
+                91848,
+                91865,
+                2508,
+                11
+              ],
+              "config": [],
+              "position": null
+            },
+            {
+              "id": "s0u0:93411",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "updateCursorPosition",
+              "loc": [
+                93411,
+                93555,
+                2540,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "x",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    },
+                    {
+                      "key": "y",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.3
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "literal",
+                      "value": "power2.out"
+                    },
+                    {
+                      "key": "overwrite",
+                      "kind": "string-withheld"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:93839",
+              "family": "gsap",
+              "callee": "gsap.set",
+              "owner": "onMouseEnter",
+              "loc": [
+                93839,
+                93871,
+                2557,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "x",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    },
+                    {
+                      "key": "y",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:93881",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onMouseEnter",
+              "loc": [
+                93881,
+                94006,
+                2558,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "scale",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.3
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "literal",
+                      "value": "power2.out"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:94229",
+              "family": "gsap",
+              "callee": "gsap.to",
+              "owner": "onMouseLeave",
+              "loc": [
+                94229,
+                94356,
+                2574,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "scale",
+                      "kind": "literal",
+                      "value": 0.8
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.3
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "literal",
+                      "value": "power2.out"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:95300",
+              "family": "SplitType",
+              "callee": "SplitType",
+              "owner": "initTextAnimations",
+              "loc": [
+                95300,
+                95390,
+                2609,
+                20
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:95456",
+              "family": "gsap",
+              "callee": "gsap.timeline",
+              "owner": "initTextAnimations",
+              "loc": [
+                95456,
+                95621,
+                2615,
+                15
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [],
+                  "scrollTrigger": [
+                    {
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "trigger",
+                          "kind": "expression",
+                          "type": "CallExpression"
+                        },
+                        {
+                          "key": "start",
+                          "kind": "literal",
+                          "value": "top 70%"
+                        },
+                        {
+                          "key": "end",
+                          "kind": "literal",
+                          "value": "top 40%"
+                        },
+                        {
+                          "key": "scrub",
+                          "kind": "literal",
+                          "value": true
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:95632",
+              "family": "timeline-candidate",
+              "callee": "tl.from",
+              "owner": "initTextAnimations",
+              "loc": [
+                95632,
+                95778,
+                2624,
+                6
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 0.2
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.2
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "literal",
+                      "value": "power1.out"
+                    },
+                    {
+                      "key": "stagger",
+                      "kind": "object",
+                      "options": []
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:95795",
+              "family": "gsap",
+              "callee": "gsap.set",
+              "owner": "initTextAnimations",
+              "loc": [
+                95795,
+                95835,
+                2632,
+                4
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 1
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:99364",
+              "family": "Swiper",
+              "callee": "Swiper",
+              "owner": "initMobileMarquee",
+              "loc": [
+                99364,
+                101146,
+                2739,
+                22
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "slidesPerView",
+                      "kind": "literal",
+                      "value": "auto"
+                    },
+                    {
+                      "key": "spaceBetween",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    },
+                    {
+                      "key": "loop",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "grabCursor",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "speed",
+                      "kind": "literal",
+                      "value": 6000
+                    },
+                    {
+                      "key": "allowTouchMove",
+                      "kind": "literal",
+                      "value": true
+                    },
+                    {
+                      "key": "freeMode",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "enabled",
+                          "kind": "literal",
+                          "value": true
+                        }
+                      ]
+                    },
+                    {
+                      "key": "resistanceRatio",
+                      "kind": "literal",
+                      "value": 0.85
+                    },
+                    {
+                      "key": "autoplay",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "delay",
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      ]
+                    },
+                    {
+                      "key": "on",
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "init",
+                          "kind": "callback"
+                        }
+                      ]
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:103797",
+              "family": "gsap",
+              "callee": "gsap.fromTo",
+              "owner": "initSectionAnimations",
+              "loc": [
+                103797,
+                104046,
+                2867,
+                8
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "y",
+                      "kind": "literal",
+                      "value": 56
+                    }
+                  ],
+                  "scrollTrigger": []
+                },
+                {
+                  "index": 2,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "y",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 1.15
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    }
+                  ],
+                  "scrollTrigger": [
+                    {
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "trigger",
+                          "kind": "expression",
+                          "type": "Identifier"
+                        },
+                        {
+                          "key": "start",
+                          "kind": "literal",
+                          "value": "top 70%"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:104150",
+              "family": "gsap",
+              "callee": "gsap.fromTo",
+              "owner": "initSectionAnimations",
+              "loc": [
+                104150,
+                104384,
+                2883,
+                6
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "y",
+                      "kind": "literal",
+                      "value": 40
+                    }
+                  ],
+                  "scrollTrigger": []
+                },
+                {
+                  "index": 2,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "y",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    }
+                  ],
+                  "scrollTrigger": [
+                    {
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "trigger",
+                          "kind": "expression",
+                          "type": "Identifier"
+                        },
+                        {
+                          "key": "start",
+                          "kind": "literal",
+                          "value": "top 75%"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:104399",
+              "family": "gsap",
+              "callee": "gsap.utils.toArray",
+              "owner": "initSectionAnimations",
+              "loc": [
+                104399,
+                104437,
+                2896,
+                4
+              ],
+              "config": [],
+              "position": null
+            },
+            {
+              "id": "s0u0:104470",
+              "family": "gsap",
+              "callee": "gsap.fromTo",
+              "owner": "initSectionAnimations",
+              "loc": [
+                104470,
+                104735,
+                2897,
+                6
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "y",
+                      "kind": "literal",
+                      "value": 72
+                    },
+                    {
+                      "key": "scale",
+                      "kind": "literal",
+                      "value": 0.95
+                    }
+                  ],
+                  "scrollTrigger": []
+                },
+                {
+                  "index": 2,
+                  "options": [
+                    {
+                      "key": "opacity",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "y",
+                      "kind": "literal",
+                      "value": 0
+                    },
+                    {
+                      "key": "scale",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 1.1
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    }
+                  ],
+                  "scrollTrigger": [
+                    {
+                      "kind": "object",
+                      "options": [
+                        {
+                          "key": "trigger",
+                          "kind": "expression",
+                          "type": "Identifier"
+                        },
+                        {
+                          "key": "start",
+                          "kind": "literal",
+                          "value": "top 82%"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:105261",
+              "family": "timeline-candidate",
+              "callee": "tl.pause",
+              "owner": "initFooterAnimation",
+              "loc": [
+                105261,
+                105271,
+                2927,
+                29
+              ],
+              "config": [],
+              "position": null
+            },
+            {
+              "id": "s0u0:105621",
+              "family": "gsap",
+              "callee": "gsap.timeline",
+              "owner": "createMedia",
+              "loc": [
+                105621,
+                105786,
+                2938,
+                17
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [
+                    {
+                      "key": "onComplete",
+                      "kind": "callback"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:105756",
+              "family": "timeline-candidate",
+              "callee": "tl.kill",
+              "owner": "onComplete",
+              "loc": [
+                105756,
+                105765,
+                2942,
+                10
+              ],
+              "config": [],
+              "position": null
+            },
+            {
+              "id": "s0u0:105826",
+              "family": "timeline-candidate",
+              "callee": "tl.fromTo",
+              "owner": "createMedia",
+              "loc": [
+                105826,
+                106113,
+                2947,
+                6
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "xPercent",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    },
+                    {
+                      "key": "yPercent",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    },
+                    {
+                      "key": "scaleX",
+                      "kind": "literal",
+                      "value": 1.3
+                    },
+                    {
+                      "key": "scaleY",
+                      "kind": "literal",
+                      "value": 1.3
+                    }
+                  ],
+                  "scrollTrigger": []
+                },
+                {
+                  "index": 2,
+                  "options": [
+                    {
+                      "key": "scaleX",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "scaleY",
+                      "kind": "literal",
+                      "value": 1
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "string-withheld"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.6
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:106122",
+              "family": "timeline-candidate",
+              "callee": "tl.fromTo",
+              "owner": "createMedia",
+              "loc": [
+                106122,
+                106413,
+                2958,
+                6
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "x",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    },
+                    {
+                      "key": "y",
+                      "kind": "expression",
+                      "type": "Identifier"
+                    },
+                    {
+                      "key": "rotation",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    }
+                  ],
+                  "scrollTrigger": []
+                },
+                {
+                  "index": 2,
+                  "options": [
+                    {
+                      "key": "x",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    },
+                    {
+                      "key": "y",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    },
+                    {
+                      "key": "rotation",
+                      "kind": "expression",
+                      "type": "BinaryExpression"
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "literal",
+                      "value": "power4.out"
+                    },
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 1.5
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": "<"
+            },
+            {
+              "id": "s0u0:106422",
+              "family": "timeline-candidate",
+              "callee": "tl.to",
+              "owner": "createMedia",
+              "loc": [
+                106422,
+                106540,
+                2971,
+                6
+              ],
+              "config": [
+                {
+                  "index": 1,
+                  "options": [
+                    {
+                      "key": "duration",
+                      "kind": "literal",
+                      "value": 0.3
+                    },
+                    {
+                      "key": "scale",
+                      "kind": "literal",
+                      "value": 0.5
+                    },
+                    {
+                      "key": "delay",
+                      "kind": "literal",
+                      "value": 0.1
+                    },
+                    {
+                      "key": "ease",
+                      "kind": "literal",
+                      "value": "back.in(1.5)"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            },
+            {
+              "id": "s0u0:108408",
+              "family": "gsap",
+              "callee": "gsap.matchMedia",
+              "owner": "initFooterAnimation",
+              "loc": [
+                108408,
+                108425,
+                3046,
+                15
+              ],
+              "config": [],
+              "position": null
+            }
+          ],
+          "edges": [
+            {
+              "from": "initTeamSwiper",
+              "to": "s0u0:17437",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initMenu",
+              "to": "s0u0:90028",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initMenu",
+              "to": "s0u0:90105",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onEnter",
+              "to": "s0u0:90315",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onLeaveBack",
+              "to": "s0u0:90385",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onLeave",
+              "to": "s0u0:90453",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onEnterBack",
+              "to": "s0u0:90525",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initMenuMobile",
+              "to": "s0u0:90946",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onLeave",
+              "to": "s0u0:91521",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onEnterBack",
+              "to": "s0u0:91610",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "updateCursorPosition",
+              "to": "s0u0:93411",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onMouseEnter",
+              "to": "s0u0:93839",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onMouseEnter",
+              "to": "s0u0:93881",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onMouseLeave",
+              "to": "s0u0:94229",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initTextAnimations",
+              "to": "s0u0:95300",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initTextAnimations",
+              "to": "s0u0:95456",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initTextAnimations",
+              "to": "s0u0:95632",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initTextAnimations",
+              "to": "s0u0:95795",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initMobileMarquee",
+              "to": "s0u0:99364",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initSectionAnimations",
+              "to": "s0u0:103797",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initSectionAnimations",
+              "to": "s0u0:104150",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initSectionAnimations",
+              "to": "s0u0:104399",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initSectionAnimations",
+              "to": "s0u0:104470",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initFooterAnimation",
+              "to": "s0u0:105261",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "createMedia",
+              "to": "s0u0:105621",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "onComplete",
+              "to": "s0u0:105756",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "createMedia",
+              "to": "s0u0:105826",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "createMedia",
+              "to": "s0u0:106122",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "createMedia",
+              "to": "s0u0:106422",
+              "kind": "syntactic-owner"
+            },
+            {
+              "from": "initFooterAnimation",
+              "to": "s0u0:108408",
+              "kind": "syntactic-owner"
+            }
+          ],
+          "media": [
+            {
+              "query": "(max-width: 479px)",
+              "owner": null,
+              "loc": [
+                916,
+                955,
+                26,
+                21
+              ]
+            },
+            {
+              "query": "(min-width: 480px)",
+              "owner": null,
+              "loc": [
+                979,
+                1018,
+                27,
+                22
+              ]
+            },
+            {
+              "query": "(max-width: 767px)",
+              "owner": "initFooterVideoLazyLoad",
+              "loc": [
+                10906,
+                10945,
+                326,
+                21
+              ]
+            },
+            {
+              "query": "(max-width: 767px)",
+              "owner": null,
+              "loc": [
+                13572,
+                13611,
+                409,
+                21
+              ]
+            },
+            {
+              "query": "(min-width: 480px)",
+              "owner": null,
+              "loc": [
+                91872,
+                95241,
+                2510,
+                2
+              ]
+            },
+            {
+              "query": "(max-width: 479px)",
+              "owner": "initTickerAndSwiper",
+              "loc": [
+                96901,
+                96940,
+                2670,
+                21
+              ]
+            },
+            {
+              "query": "(min-width: 480px) and (pointer: fine)",
+              "owner": "initFooterAnimation",
+              "loc": [
+                108518,
+                110353,
+                3049,
+                4
+              ]
+            },
+            {
+              "query": "(prefers-reduced-motion: reduce)",
+              "owner": "initFooterAnimation",
+              "loc": [
+                108878,
+                108931,
+                3058,
+                27
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/",
+      "sha256": "90a1ad982f2aa82a8cb8bd14e1e49fde1977737ffcb0dc1b4fd7dafb49cde3c6",
+      "digest_match": true,
+      "units": [
+        {
+          "label": "s1u0",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u1",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u2",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u3",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u4",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s1u4:0",
+              "family": "gsap",
+              "callee": "gsap.registerPlugin",
+              "owner": null,
+              "loc": [
+                0,
+                48,
+                1,
+                0
+              ],
+              "config": [],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u5",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u6",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u7",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u8",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u9",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s1u10",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/elmento",
+      "sha256": "db58046484d845db9ca7fe8522aaecd524b8a698955915d6d61095a89e7eb1c2",
+      "digest_match": true,
+      "units": [
+        {
+          "label": "s2u0",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u1",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u2",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u3",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s2u3:0",
+              "family": "gsap",
+              "callee": "gsap.registerPlugin",
+              "owner": null,
+              "loc": [
+                0,
+                48,
+                1,
+                0
+              ],
+              "config": [],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u4",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u5",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u6",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u7",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s2u7:98",
+              "family": "Lenis",
+              "callee": "Lenis",
+              "owner": null,
+              "loc": [
+                98,
+                262,
+                5,
+                16
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [
+                    {
+                      "key": "lerp",
+                      "kind": "literal",
+                      "value": 0.2
+                    },
+                    {
+                      "key": "wheelMultiplier",
+                      "kind": "literal",
+                      "value": 0.9
+                    },
+                    {
+                      "key": "infinite",
+                      "kind": "literal",
+                      "value": false
+                    },
+                    {
+                      "key": "gestureOrientation",
+                      "kind": "literal",
+                      "value": "vertical"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u8",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s2u9",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/gotbit",
+      "sha256": "36a5d4f6861a7982d583edd212f9086362dfdf0cdffa7353facb53ca459bfa07",
+      "digest_match": true,
+      "units": [
+        {
+          "label": "s3u0",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u1",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u2",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u3",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s3u3:0",
+              "family": "gsap",
+              "callee": "gsap.registerPlugin",
+              "owner": null,
+              "loc": [
+                0,
+                48,
+                1,
+                0
+              ],
+              "config": [],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u4",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u5",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u6",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u7",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s3u7:98",
+              "family": "Lenis",
+              "callee": "Lenis",
+              "owner": null,
+              "loc": [
+                98,
+                262,
+                5,
+                16
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [
+                    {
+                      "key": "lerp",
+                      "kind": "literal",
+                      "value": 0.2
+                    },
+                    {
+                      "key": "wheelMultiplier",
+                      "kind": "literal",
+                      "value": 0.9
+                    },
+                    {
+                      "key": "infinite",
+                      "kind": "literal",
+                      "value": false
+                    },
+                    {
+                      "key": "gestureOrientation",
+                      "kind": "literal",
+                      "value": "vertical"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s3u8",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        }
+      ]
+    },
+    {
+      "url": "https://www.relate.studio/projects/reso",
+      "sha256": "3e355aefdcae286af587fc0e2880283defbd29a656e7b0eb3eecfbc568c89a0c",
+      "digest_match": true,
+      "units": [
+        {
+          "label": "s4u0",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u1",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u2",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u3",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s4u3:0",
+              "family": "gsap",
+              "callee": "gsap.registerPlugin",
+              "owner": null,
+              "loc": [
+                0,
+                48,
+                1,
+                0
+              ],
+              "config": [],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u4",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u5",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u6",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u7",
+          "status": "PASS",
+          "calls": [
+            {
+              "id": "s4u7:98",
+              "family": "Lenis",
+              "callee": "Lenis",
+              "owner": null,
+              "loc": [
+                98,
+                262,
+                5,
+                16
+              ],
+              "config": [
+                {
+                  "index": 0,
+                  "options": [
+                    {
+                      "key": "lerp",
+                      "kind": "literal",
+                      "value": 0.2
+                    },
+                    {
+                      "key": "wheelMultiplier",
+                      "kind": "literal",
+                      "value": 0.9
+                    },
+                    {
+                      "key": "infinite",
+                      "kind": "literal",
+                      "value": false
+                    },
+                    {
+                      "key": "gestureOrientation",
+                      "kind": "literal",
+                      "value": "vertical"
+                    }
+                  ],
+                  "scrollTrigger": []
+                }
+              ],
+              "position": null
+            }
+          ],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u8",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        },
+        {
+          "label": "s4u9",
+          "status": "PASS",
+          "calls": [],
+          "edges": [],
+          "media": []
+        }
+      ]
+    }
+  ]
+}

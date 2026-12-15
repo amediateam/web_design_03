@@ -1,0 +1,766 @@
+{
+  "run": 49469709571,
+  "tokens": [
+    {
+      "call": "s0u0:4382",
+      "owner": null,
+      "key": "arg1.effect",
+      "value": "cube",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:4382",
+      "owner": null,
+      "key": "arg1.grabCursor",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:4382",
+      "owner": null,
+      "key": "arg1.speed",
+      "value": 600,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:4382",
+      "owner": null,
+      "key": "arg1.loop",
+      "value": false,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.slidesPerView",
+      "value": "auto",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.centeredSlides",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.speed",
+      "value": 450,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.loop",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.loopAdditionalSlides",
+      "value": 2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.roundLengths",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.watchSlidesProgress",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.observer",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.observeParents",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.spaceBetween",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.slidesOffsetBefore",
+      "value": 2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:17437",
+      "owner": "initTeamSwiper",
+      "key": "arg1.autoplay.delay",
+      "value": 1400,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90028",
+      "owner": "initMenu",
+      "key": "arg1.autoAlpha",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90105",
+      "owner": "initMenu",
+      "key": "arg0.start",
+      "value": "bottom 80%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90105",
+      "owner": "initMenu",
+      "key": "arg0.end",
+      "value": "top bottom",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90105",
+      "owner": "initMenu",
+      "key": "arg0.invalidateOnRefresh",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90315",
+      "owner": "onEnter",
+      "key": "arg1.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90385",
+      "owner": "onLeaveBack",
+      "key": "arg1.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90453",
+      "owner": "onLeave",
+      "key": "arg1.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90525",
+      "owner": "onEnterBack",
+      "key": "arg1.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90946",
+      "owner": "initMenuMobile",
+      "key": "arg0.start",
+      "value": "bottom 40%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90946",
+      "owner": "initMenuMobile",
+      "key": "arg0.end",
+      "value": "30% bottom",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:90946",
+      "owner": "initMenuMobile",
+      "key": "arg0.invalidateOnRefresh",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:91521",
+      "owner": "onLeave",
+      "key": "arg1.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:91610",
+      "owner": "onEnterBack",
+      "key": "arg1.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:93411",
+      "owner": "updateCursorPosition",
+      "key": "arg1.duration",
+      "value": 0.3,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:93411",
+      "owner": "updateCursorPosition",
+      "key": "arg1.ease",
+      "value": "power2.out",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:93881",
+      "owner": "onMouseEnter",
+      "key": "arg1.opacity",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:93881",
+      "owner": "onMouseEnter",
+      "key": "arg1.scale",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:93881",
+      "owner": "onMouseEnter",
+      "key": "arg1.duration",
+      "value": 0.3,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:93881",
+      "owner": "onMouseEnter",
+      "key": "arg1.ease",
+      "value": "power2.out",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:94229",
+      "owner": "onMouseLeave",
+      "key": "arg1.opacity",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:94229",
+      "owner": "onMouseLeave",
+      "key": "arg1.scale",
+      "value": 0.8,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:94229",
+      "owner": "onMouseLeave",
+      "key": "arg1.duration",
+      "value": 0.3,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:94229",
+      "owner": "onMouseLeave",
+      "key": "arg1.ease",
+      "value": "power2.out",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95456",
+      "owner": "initTextAnimations",
+      "key": "arg0.scrollTrigger.start",
+      "value": "top 70%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95456",
+      "owner": "initTextAnimations",
+      "key": "arg0.scrollTrigger.end",
+      "value": "top 40%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95456",
+      "owner": "initTextAnimations",
+      "key": "arg0.scrollTrigger.scrub",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95632",
+      "owner": "initTextAnimations",
+      "key": "arg1.opacity",
+      "value": 0.2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95632",
+      "owner": "initTextAnimations",
+      "key": "arg1.duration",
+      "value": 0.2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95632",
+      "owner": "initTextAnimations",
+      "key": "arg1.ease",
+      "value": "power1.out",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:95795",
+      "owner": "initTextAnimations",
+      "key": "arg1.opacity",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.slidesPerView",
+      "value": "auto",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.loop",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.grabCursor",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.speed",
+      "value": 6000,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.allowTouchMove",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.freeMode.enabled",
+      "value": true,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.resistanceRatio",
+      "value": 0.85,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:99364",
+      "owner": "initMobileMarquee",
+      "key": "arg1.autoplay.delay",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "key": "arg1.opacity",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "key": "arg1.y",
+      "value": 56,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "key": "arg2.opacity",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "key": "arg2.y",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "key": "arg2.duration",
+      "value": 1.15,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:103797",
+      "owner": "initSectionAnimations",
+      "key": "arg2.scrollTrigger.start",
+      "value": "top 70%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "key": "arg1.opacity",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "key": "arg1.y",
+      "value": 40,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "key": "arg2.opacity",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "key": "arg2.y",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "key": "arg2.duration",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104150",
+      "owner": "initSectionAnimations",
+      "key": "arg2.scrollTrigger.start",
+      "value": "top 75%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg1.opacity",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg1.y",
+      "value": 72,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg1.scale",
+      "value": 0.95,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg2.opacity",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg2.y",
+      "value": 0,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg2.scale",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg2.duration",
+      "value": 1.1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:104470",
+      "owner": "initSectionAnimations",
+      "key": "arg2.scrollTrigger.start",
+      "value": "top 82%",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:105826",
+      "owner": "createMedia",
+      "key": "arg1.scaleX",
+      "value": 1.3,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:105826",
+      "owner": "createMedia",
+      "key": "arg1.scaleY",
+      "value": 1.3,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:105826",
+      "owner": "createMedia",
+      "key": "arg2.scaleX",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:105826",
+      "owner": "createMedia",
+      "key": "arg2.scaleY",
+      "value": 1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:105826",
+      "owner": "createMedia",
+      "key": "arg2.duration",
+      "value": 0.6,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:106122",
+      "owner": "createMedia",
+      "key": "arg2.ease",
+      "value": "power4.out",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:106122",
+      "owner": "createMedia",
+      "key": "arg2.duration",
+      "value": 1.5,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:106422",
+      "owner": "createMedia",
+      "key": "arg1.duration",
+      "value": 0.3,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:106422",
+      "owner": "createMedia",
+      "key": "arg1.scale",
+      "value": 0.5,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:106422",
+      "owner": "createMedia",
+      "key": "arg1.delay",
+      "value": 0.1,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s0u0:106422",
+      "owner": "createMedia",
+      "key": "arg1.ease",
+      "value": "back.in(1.5)",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s2u7:98",
+      "owner": null,
+      "key": "arg0.lerp",
+      "value": 0.2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s2u7:98",
+      "owner": null,
+      "key": "arg0.wheelMultiplier",
+      "value": 0.9,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s2u7:98",
+      "owner": null,
+      "key": "arg0.infinite",
+      "value": false,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s2u7:98",
+      "owner": null,
+      "key": "arg0.gestureOrientation",
+      "value": "vertical",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s3u7:98",
+      "owner": null,
+      "key": "arg0.lerp",
+      "value": 0.2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s3u7:98",
+      "owner": null,
+      "key": "arg0.wheelMultiplier",
+      "value": 0.9,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s3u7:98",
+      "owner": null,
+      "key": "arg0.infinite",
+      "value": false,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s3u7:98",
+      "owner": null,
+      "key": "arg0.gestureOrientation",
+      "value": "vertical",
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s4u7:98",
+      "owner": null,
+      "key": "arg0.lerp",
+      "value": 0.2,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s4u7:98",
+      "owner": null,
+      "key": "arg0.wheelMultiplier",
+      "value": 0.9,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s4u7:98",
+      "owner": null,
+      "key": "arg0.infinite",
+      "value": false,
+      "status": "STATIC_LITERAL"
+    },
+    {
+      "call": "s4u7:98",
+      "owner": null,
+      "key": "arg0.gestureOrientation",
+      "value": "vertical",
+      "status": "STATIC_LITERAL"
+    }
+  ],
+  "media": [
+    {
+      "query": "(max-width: 479px)",
+      "owner": null,
+      "loc": [
+        916,
+        955,
+        26,
+        21
+      ]
+    },
+    {
+      "query": "(min-width: 480px)",
+      "owner": null,
+      "loc": [
+        979,
+        1018,
+        27,
+        22
+      ]
+    },
+    {
+      "query": "(max-width: 767px)",
+      "owner": "initFooterVideoLazyLoad",
+      "loc": [
+        10906,
+        10945,
+        326,
+        21
+      ]
+    },
+    {
+      "query": "(max-width: 767px)",
+      "owner": null,
+      "loc": [
+        13572,
+        13611,
+        409,
+        21
+      ]
+    },
+    {
+      "query": "(min-width: 480px)",
+      "owner": null,
+      "loc": [
+        91872,
+        95241,
+        2510,
+        2
+      ]
+    },
+    {
+      "query": "(max-width: 479px)",
+      "owner": "initTickerAndSwiper",
+      "loc": [
+        96901,
+        96940,
+        2670,
+        21
+      ]
+    },
+    {
+      "query": "(min-width: 480px) and (pointer: fine)",
+      "owner": "initFooterAnimation",
+      "loc": [
+        108518,
+        110353,
+        3049,
+        4
+      ]
+    },
+    {
+      "query": "(prefers-reduced-motion: reduce)",
+      "owner": "initFooterAnimation",
+      "loc": [
+        108878,
+        108931,
+        3058,
+        27
+      ]
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "status": "HOLD_RUNTIME_EQUIVALENCE",
+  "machines": [
+    {
+      "id": "navigation",
+      "states": [
+        "before-trigger",
+        "within-trigger",
+        "after-trigger"
+      ],
+      "transitions": [
+        {
+          "event": "onEnter",
+          "candidate": "within-trigger"
+        },
+        {
+          "event": "onLeaveBack",
+          "candidate": "before-trigger"
+        },
+        {
+          "event": "onLeave",
+          "candidate": "after-trigger"
+        },
+        {
+          "event": "onEnterBack",
+          "candidate": "within-trigger"
+        }
+      ],
+      "evidence": [
+        "s0u0:90105",
+        "s0u0:90946"
+      ],
+      "note": "Callback presence observed; state names analytical, target geometry HOLD."
+    },
+    {
+      "id": "text-reveal",
+      "states": [
+        "unentered",
+        "scrubbing",
+        "after-trigger"
+      ],
+      "evidence": [
+        "s0u0:95456"
+      ],
+      "note": "Static scrub evidence only."
+    },
+    {
+      "id": "testimonials",
+      "states": [
+        "selected-slot",
+        "transitioning",
+        "settled"
+      ],
+      "evidence": [
+        "s0u0:4382"
+      ],
+      "note": "Swiper config observed; click transition pending browser evidence."
+    },
+    {
+      "id": "preloader",
+      "states": [
+        "loading",
+        "preview",
+        "exit",
+        "fallback"
+      ],
+      "evidence": "V2 named functions; ordering inferred",
+      "note": "No exact state transitions asserted."
+    },
+    {
+      "id": "team-marquee",
+      "states": [
+        "initial",
+        "active",
+        "paused",
+        "destroyed"
+      ],
+      "evidence": [
+        "s0u0:17437",
+        "s0u0:99364"
+      ],
+      "note": "Constructor config only, lifecycle HOLD."
+    },
+    {
+      "id": "footer-media",
+      "states": [
+        "spawn",
+        "animate",
+        "complete"
+      ],
+      "evidence": [
+        "s0u0:105621",
+        "s0u0:105826",
+        "s0u0:106122",
+        "s0u0:106422"
+      ],
+      "note": "Callback config observed, exact visual assets and geometry HOLD."
+    }
+  ]
+}

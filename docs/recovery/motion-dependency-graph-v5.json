@@ -1,0 +1,398 @@
+{
+  "run": 49469709571,
+  "calls": [
+    {
+      "id": "s0u0:4382",
+      "family": "Swiper",
+      "callee": "Swiper",
+      "owner": null
+    },
+    {
+      "id": "s0u0:17437",
+      "family": "Swiper",
+      "callee": "Swiper",
+      "owner": "initTeamSwiper"
+    },
+    {
+      "id": "s0u0:72394",
+      "family": "ScrollTrigger",
+      "callee": "ScrollTrigger.refresh",
+      "owner": null
+    },
+    {
+      "id": "s0u0:90028",
+      "family": "gsap",
+      "callee": "gsap.set",
+      "owner": "initMenu"
+    },
+    {
+      "id": "s0u0:90105",
+      "family": "ScrollTrigger",
+      "callee": "ScrollTrigger.create",
+      "owner": "initMenu"
+    },
+    {
+      "id": "s0u0:90315",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onEnter"
+    },
+    {
+      "id": "s0u0:90385",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onLeaveBack"
+    },
+    {
+      "id": "s0u0:90453",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onLeave"
+    },
+    {
+      "id": "s0u0:90525",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onEnterBack"
+    },
+    {
+      "id": "s0u0:90946",
+      "family": "ScrollTrigger",
+      "callee": "ScrollTrigger.create",
+      "owner": "initMenuMobile"
+    },
+    {
+      "id": "s0u0:91521",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onLeave"
+    },
+    {
+      "id": "s0u0:91610",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onEnterBack"
+    },
+    {
+      "id": "s0u0:91848",
+      "family": "gsap",
+      "callee": "gsap.matchMedia",
+      "owner": null
+    },
+    {
+      "id": "s0u0:93411",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "updateCursorPosition"
+    },
+    {
+      "id": "s0u0:93839",
+      "family": "gsap",
+      "callee": "gsap.set",
+      "owner": "onMouseEnter"
+    },
+    {
+      "id": "s0u0:93881",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onMouseEnter"
+    },
+    {
+      "id": "s0u0:94229",
+      "family": "gsap",
+      "callee": "gsap.to",
+      "owner": "onMouseLeave"
+    },
+    {
+      "id": "s0u0:95300",
+      "family": "SplitType",
+      "callee": "SplitType",
+      "owner": "initTextAnimations"
+    },
+    {
+      "id": "s0u0:95456",
+      "family": "gsap",
+      "callee": "gsap.timeline",
+      "owner": "initTextAnimations"
+    },
+    {
+      "id": "s0u0:95632",
+      "family": "timeline-candidate",
+      "callee": "tl.from",
+      "owner": "initTextAnimations"
+    },
+    {
+      "id": "s0u0:95795",
+      "family": "gsap",
+      "callee": "gsap.set",
+      "owner": "initTextAnimations"
+    },
+    {
+      "id": "s0u0:99364",
+      "family": "Swiper",
+      "callee": "Swiper",
+      "owner": "initMobileMarquee"
+    },
+    {
+      "id": "s0u0:103797",
+      "family": "gsap",
+      "callee": "gsap.fromTo",
+      "owner": "initSectionAnimations"
+    },
+    {
+      "id": "s0u0:104150",
+      "family": "gsap",
+      "callee": "gsap.fromTo",
+      "owner": "initSectionAnimations"
+    },
+    {
+      "id": "s0u0:104399",
+      "family": "gsap",
+      "callee": "gsap.utils.toArray",
+      "owner": "initSectionAnimations"
+    },
+    {
+      "id": "s0u0:104470",
+      "family": "gsap",
+      "callee": "gsap.fromTo",
+      "owner": "initSectionAnimations"
+    },
+    {
+      "id": "s0u0:105261",
+      "family": "timeline-candidate",
+      "callee": "tl.pause",
+      "owner": "initFooterAnimation"
+    },
+    {
+      "id": "s0u0:105621",
+      "family": "gsap",
+      "callee": "gsap.timeline",
+      "owner": "createMedia"
+    },
+    {
+      "id": "s0u0:105756",
+      "family": "timeline-candidate",
+      "callee": "tl.kill",
+      "owner": "onComplete"
+    },
+    {
+      "id": "s0u0:105826",
+      "family": "timeline-candidate",
+      "callee": "tl.fromTo",
+      "owner": "createMedia"
+    },
+    {
+      "id": "s0u0:106122",
+      "family": "timeline-candidate",
+      "callee": "tl.fromTo",
+      "owner": "createMedia"
+    },
+    {
+      "id": "s0u0:106422",
+      "family": "timeline-candidate",
+      "callee": "tl.to",
+      "owner": "createMedia"
+    },
+    {
+      "id": "s0u0:108408",
+      "family": "gsap",
+      "callee": "gsap.matchMedia",
+      "owner": "initFooterAnimation"
+    },
+    {
+      "id": "s1u4:0",
+      "family": "gsap",
+      "callee": "gsap.registerPlugin",
+      "owner": null
+    },
+    {
+      "id": "s2u3:0",
+      "family": "gsap",
+      "callee": "gsap.registerPlugin",
+      "owner": null
+    },
+    {
+      "id": "s2u7:98",
+      "family": "Lenis",
+      "callee": "Lenis",
+      "owner": null
+    },
+    {
+      "id": "s3u3:0",
+      "family": "gsap",
+      "callee": "gsap.registerPlugin",
+      "owner": null
+    },
+    {
+      "id": "s3u7:98",
+      "family": "Lenis",
+      "callee": "Lenis",
+      "owner": null
+    },
+    {
+      "id": "s4u3:0",
+      "family": "gsap",
+      "callee": "gsap.registerPlugin",
+      "owner": null
+    },
+    {
+      "id": "s4u7:98",
+      "family": "Lenis",
+      "callee": "Lenis",
+      "owner": null
+    }
+  ],
+  "edges": [
+    {
+      "from": "initTeamSwiper",
+      "to": "s0u0:17437",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initMenu",
+      "to": "s0u0:90028",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initMenu",
+      "to": "s0u0:90105",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onEnter",
+      "to": "s0u0:90315",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onLeaveBack",
+      "to": "s0u0:90385",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onLeave",
+      "to": "s0u0:90453",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onEnterBack",
+      "to": "s0u0:90525",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initMenuMobile",
+      "to": "s0u0:90946",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onLeave",
+      "to": "s0u0:91521",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onEnterBack",
+      "to": "s0u0:91610",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "updateCursorPosition",
+      "to": "s0u0:93411",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onMouseEnter",
+      "to": "s0u0:93839",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onMouseEnter",
+      "to": "s0u0:93881",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onMouseLeave",
+      "to": "s0u0:94229",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initTextAnimations",
+      "to": "s0u0:95300",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initTextAnimations",
+      "to": "s0u0:95456",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initTextAnimations",
+      "to": "s0u0:95632",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initTextAnimations",
+      "to": "s0u0:95795",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initMobileMarquee",
+      "to": "s0u0:99364",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initSectionAnimations",
+      "to": "s0u0:103797",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initSectionAnimations",
+      "to": "s0u0:104150",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initSectionAnimations",
+      "to": "s0u0:104399",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initSectionAnimations",
+      "to": "s0u0:104470",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "s0u0:105261",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "createMedia",
+      "to": "s0u0:105621",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "onComplete",
+      "to": "s0u0:105756",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "createMedia",
+      "to": "s0u0:105826",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "createMedia",
+      "to": "s0u0:106122",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "createMedia",
+      "to": "s0u0:106422",
+      "kind": "syntactic-owner"
+    },
+    {
+      "from": "initFooterAnimation",
+      "to": "s0u0:108408",
+      "kind": "syntactic-owner"
+    }
+  ],
+  "confidence": "syntactic ownership, not execution graph"
+}
